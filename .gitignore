@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+dev/
+# not yet published: needs the same review pass as sphere-packing-8
+fourier-intuition/
