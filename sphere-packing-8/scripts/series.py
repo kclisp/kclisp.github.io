@@ -24,7 +24,7 @@ E43 = mul(mul(E4, E4, N), E4, N); E62 = mul(E6, E6, N)
 Delta = [Fraction(x - y, 1728) for x, y in zip(E43, E62)]          # q - 24q^2 + ...
 Dq = Delta[1:] + [0]                                                # Delta / q
 iDq = inv(Dq, N)                                                    # q / Delta
-# weakly holomorphic: store as (lowest exponent, coeffs)
+# A series is a list of coefficients; the comment at each says which power comes first.
 def over_delta(num):   # num/Delta, num a q-series starting at q^0 -> returns coeffs from q^-1
     return mul(num, iDq, N)
 phim4 = over_delta(mul(E4, E4, N))                    # = 1728 E4^2/(E4^3-E6^2) = E4^2/Delta
@@ -50,30 +50,39 @@ U, W, T4 = p4(th00), p4(th01), p4(t10)      # theta00^4, theta01^4, theta10^4 / 
 U2, W2, T42 = mul(U, U, NS), mul(W, W, NS), mul(T4, T4, NS)
 iU2, iW2, iT42 = inv(U2, NS), inv(W2, NS), inv(T42, NS)
 V = [0] + T4[:-1]                            # theta10^4 as s-series
-def shift_down2(a): return a  # helper marker: a/s^2 handled by index offset (coeffs start at s^-2)
 # psi_I = 128 (U+W)/V^2 + 128 (W-V)/U^2 ; V^2 = s^2 T4^2  -> first term coefficients start at s^-2
 t1 = scale(128, mul(add(U, W), iT42, NS))            # starts at s^-2
 t2 = scale(128, mul(add(W, scale(-1, V)), iU2, NS))  # starts at s^0
 psiI = [t1[0], t1[1]] + add(t1[2:], t2[:NS - 2])     # coeffs from s^-2
-t2T = scale(128, mul(add(U, V), iU2, NS))            # (theta00^4+theta10^4)/theta00^8  ... for psi_T
 # psi_T = 128 (U+W)/V^2 + 128 (U+V)/W^2   (eq. 47)
 t2T = scale(128, mul(add(U, V), iW2, NS))
 psiT = [t1[0], t1[1]] + add(t1[2:], t2T[:NS - 2])
 # psi_S = -128 (U+V)/W^2 - 128 (V-W)/U^2   (eq. 48)
 psiS = add(scale(-128, mul(add(U, V), iW2, NS)), scale(-128, mul(add(V, scale(-1, W)), iU2, NS)))
-# my simplification: psi_I = 128 W (2U^2 + U V + 2 V^2) / (U^2 V^2)
+# the page's single-fraction form: psi_I = 128 W (2U^2 + U V + 2 V^2) / (U^2 V^2)
 num = mul(W, add(scale(2, U2), mul(U, V, NS), scale(2, mul(V, V, NS))), NS)
 psiI_alt = scale(128, mul(mul(num, iU2, NS), iT42, NS))   # starts at s^-2
 
+# coefficients printed in the paper, for comparison
+PAPER = {
+    "phi_-4": [1, 504, 73764, 2695040, 54755730],                       # (32), from q^-1
+    "phi_-2": [0, 720, 203040, 9417600, 223473600, 3566782080],         # (33), from q^-1
+    "phi_0": [0, 0, 518400, 31104000, 870912000, 15697152000],          # (34), from q^-1
+    "psi_I": [1, 0, 144, -5120, 70524, -626688, 4265600],              # (49), from s^-2
+    "psi_T": [1, 0, 144, 5120, 70524, 626688, 4265600],                 # (50), from s^-2
+    "psi_S": [0, -10240, 0, -1253376, 0, -48328704, 0, -1059078144],    # (51), from s^0
+}
+
 if __name__ == "__main__":
-    f = lambda a, k=6: [int(x) if Fraction(x).denominator == 1 else x for x in a[:k]]
-    print("Delta        ", f(Delta))
-    print("phi_-4 (q^-1)", f(phim4), " paper: 1, 504, 73764, 2695040, 54755730")
-    print("phi_-2 (q^-1)", f(phim2), " paper: 0, 720, 203040, 9417600, 223473600, 3566782080")
-    print("phi_0  (q^-1)", f(phi0), " paper: 0, 0, 518400, 31104000, 870912000, 15697152000")
+    def show(a, k=6): return [int(x) if Fraction(x).denominator == 1 else x for x in a[:k]]
+    def match(a, name): return list(a[:len(PAPER[name])]) == PAPER[name]
+    print("Delta          ", show(Delta))
+    print("phi_-4 (q^-1)  ", show(phim4), " matches paper (32):", match(phim4, "phi_-4"))
+    print("phi_-2 (q^-1)  ", show(phim2), " matches paper (33):", match(phim2, "phi_-2"))
+    print("phi_0  (q^-1)  ", show(phi0), " matches paper (34):", match(phi0, "phi_0"))
     print("phi0 == (E2E4-E6)^2/Delta:", phi0[:N - 2] == phi0_alt[:N - 2])
-    print("psi_I (s^-2) ", f(psiI, 9), " paper: q^-1 +144 -5120q^.5 +70524q -626688q^1.5 +4265600q^2")
-    print("psi_T (s^-2) ", f(psiT, 9))
-    print("psi_S (s^-2)?", f(psiS, 9), " paper: -10240 s -1253376 s^3 -48328704 s^5 -1059078144 s^7")
-    print("psi_I simplified == psi_I:", psiI_alt[:NS - 4] == psiI[:NS - 4])
+    print("psi_I  (s^-2)  ", show(psiI, 9), " matches paper (49):", match(psiI, "psi_I"))
+    print("psi_T  (s^-2)  ", show(psiT, 9), " matches paper (50):", match(psiT, "psi_T"))
+    print("psi_S  (s^0)   ", show(psiS, 9), " matches paper (51):", match(psiS, "psi_S"))
+    print("psi_I single-fraction form == psi_I:", psiI_alt[:NS - 4] == psiI[:NS - 4])
     print("psi_T + psi_S == psi_I:", add(psiT, [0, 0] + psiS)[:NS - 4] == psiI[:NS - 4])

@@ -24,7 +24,7 @@ def omega(g, f, x, y):
     """omega(g) applied to samples f(y) on grid y, evaluated at points x (one variable)."""
     (a, b), (c, d) = g; dy = y[1]-y[0]
     if abs(c) < 1e-12:
-        raise ValueError
+        raise ValueError("the integral formula needs c != 0")
     out = np.empty(len(x), complex)
     for i in range(0, len(x), 400):          # chunked to bound memory
         xc = x[i:i+400, None]

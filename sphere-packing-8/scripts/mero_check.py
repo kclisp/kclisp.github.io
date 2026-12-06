@@ -36,4 +36,5 @@ r = np.linspace(0, 7, 3501)
 f = np.array([np.trapezoid(ks*ts*np.exp(-np.pi*rr**2*ts), u) for rr in r])
 for rho in (0.4, 0.9, 1.3, 1.8):
     fh = 2*np.pi*rho**-3*np.trapezoid(f*jv(3, 2*np.pi*rho*r)*r**4, r)
-    print(f"   rho = {rho}:  f^ = {fh:.10e},  -f = {-np.interp(rho, r, f):.10e}")
+    mf = -np.interp(rho, r, f)
+    print(f"   rho = {rho}:  f^ = {fh:.10e},  -f = {mf:.10e},  rel. diff {abs(fh / mf - 1):.1e}")

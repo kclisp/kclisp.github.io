@@ -1,20 +1,20 @@
 """Numerical evaluation of Viazovska's g and g-hat from the Laplace-transform form (62)/(70),
 with the kernels written in terms of classical forms. Checks against the paper and against
 a direct 8-dimensional (radial) Fourier transform."""
-import sys, json
-sys.path.insert(0, __file__.rsplit('/', 1)[0])
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # also under python3 -I
 import numpy as np
 from numpy.polynomial.legendre import leggauss
 from scipy.special import jv
 import series as S
 
 pi = np.pi
-f = lambda a: np.array([float(x) for x in a])
-c_phi0 = f(S.phi0)[1:]      # from q^0   (phi0 = O(q))
-c_phim2 = f(S.phim2)[1:]    # from q^0
-c_phim4 = f(S.phim4)        # from q^-1
-c_psiI = f(S.psiI)          # from s^-2
-c_psiS = f(S.psiS)          # from s^0
+def as_float(a): return np.array([float(x) for x in a])
+c_phi0 = as_float(S.phi0)[1:]      # from q^0   (phi0 = O(q))
+c_phim2 = as_float(S.phim2)[1:]    # from q^0
+c_phim4 = as_float(S.phim4)        # from q^-1
+c_psiI = as_float(S.psiI)          # from s^-2
+c_psiS = as_float(S.psiS)          # from s^0
 
 def qs(c, q, start=0):      # sum_k c[k] q^(k+start)
     k = np.arange(len(c)) + start
@@ -47,7 +47,7 @@ def A_B(t):
     A = -K0 - 36 / pi**2 * KI; B = -K0 + 36 / pi**2 * KI
     return A, B, -K0r - 36 / pi**2 * KIr, -K0r + 36 / pi**2 * KIr
 
-# t-quadrature: graded composite Gauss-Legendre on (0, T]
+# t-quadrature: graded composite Gauss-Legendre on (0, 40]
 xg, wg = leggauss(24)
 edges = np.concatenate([np.geomspace(1e-3, 1, 40), np.linspace(1, 40, 157)[1:]])
 edges = np.concatenate([[0.0], edges])
@@ -82,9 +82,11 @@ def g(r): P, Q = parts(r); return P - Q
 def gh(r): P, Q = parts(r); return P + Q
 
 if __name__ == "__main__":
-    # 1. the two representations of the kernels agree at t = 1 (checks transformation laws)
-    for t0 in (1 - 1e-12, 1 + 1e-12):
-        print("t=%.12f  A,B =" % t0, A_B(np.array([t0]))[:2])
+    # 1. the two representations of the kernels (q-series at it for t >= 1, at i/t for t < 1)
+    #    agree at t = 1, which checks the transformation laws used to switch between them
+    (Am, Bm, _, _), (Ap, Bp, _, _) = A_B(np.array([1 - 1e-12])), A_B(np.array([1 + 1e-12]))
+    print("t=1-/1+:  A = %.12g / %.12g   B = %.12g / %.12g   relative jumps %.1e, %.1e"
+          % (Am[0], Ap[0], Bm[0], Bp[0], abs(Am[0] / Ap[0] - 1), abs(Bm[0] / Bp[0] - 1)))
     # 2. asymptotic forms quoted in the paper (Figure 1, 2): A ~ -72/pi^2 e^{2pi t} + 8640 t/pi - 23328/pi^2
     t = np.array([3.0]); A, B, Ar, Br = A_B(t)
     print("A(3) - A_inf(3) =", Ar[0], " B(3) - (8640 t/pi - 12960/pi^2) =", B[0] - (8640 * 3 / pi - 12960 / pi**2))
@@ -119,4 +121,12 @@ if __name__ == "__main__":
         FT = lambda v: 2 * pi * rho**-3 * np.sum(wn * v * jv(3, 2 * pi * rho * rn) * rn**4)
         P1, Q1 = parts([rho])
         print("  %.1f  % .10f  % .10f  % .2e  % .2e" % (rho, FT(gn), gh([rho])[0], FT(Pn) - P1[0], FT(Qn) + Q1[0]))
-    print("FT at 0 (= integral of g over R^8):", 2 * pi**4 / 6 * np.sum(wn * gn * rn**7) / pi**0, "(should be ghat(0)=1; vol S^7 = pi^4/3)")
+    print("FT at 0 (= integral of g over R^8):", 2 * pi**4 / 6 * np.sum(wn * gn * rn**7), "(should be ghat(0)=1; vol S^7 = pi^4/3)")
+    # 7. the kernel identity t^2 phi0(i/t) = [t (E2E4-E6)(it) - (6/pi) E4(it)]^2 / Delta(it)
+    X, E4, D = as_float(S.X), as_float(S.E4), as_float(S.Delta)
+    for t in (0.4, 0.9, 1.3, 2.0):
+        q = np.exp(-2 * pi * t)
+        def at_it(c): return sum(c[k] * q**k for k in range(len(c)))
+        lhs = kernels(np.array([t]))[0][0]
+        rhs = (t * at_it(X) - 6 / pi * at_it(E4))**2 / at_it(D)
+        print("t=%.1f  t^2 phi0(i/t) = %.12g   via E2, E4, E6 at it: %.12g   rel. diff %.1e" % (t, lhs, rhs, abs(lhs / rhs - 1)))

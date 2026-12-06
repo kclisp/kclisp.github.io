@@ -40,17 +40,18 @@
 </header>
 
 <section id="s-read" data-nonum>
-<h2>How to read this</h2>
+<h2>How to read this</h2> <!-- decisions.md: top of the page (no overview grid); main text vs cards and folded proofs; no note on numbering differences from the paper. -->
 <ul class="read">
   <li><a class="term" data-term="packing">Dotted terms</a> preview a definition card on hover. Click to pin the card, with examples and details, in the card panel. The glossary, below the contents, lists every card.</li>
   <li>Proofs are folded under “Proof” toggles. The text states each result and the idea behind it, so the proofs can be skipped.</li>
-  <li>Chips cite sources: <a class="chip" data-term="src-std">std</a> standard mathematics; <a class="chip" data-term="src-V">V</a> Viazovska’s paper, whose equation (\(n\)) is cited as (V\(n\)); <a class="chip ok" data-term="src-check">checked</a> verified by computation; <a class="chip mine" data-term="src-mine">mine</a> my own derivation or opinion. Other chips name authors; hover any chip for the reference.</li>
+  <li>Each proof says where it comes from: “after” a cited work, “standard”, or “my own”. Chips cite sources: <a class="chip" data-term="src-std">std</a> standard mathematics; <a class="chip" data-term="src-V">V</a> Viazovska’s paper, whose equation (\(n\)) is cited as (V\(n\)); <a class="chip ok" data-term="src-check">checked</a> checked by a saved script (exact where the script computes exactly, in rational or symbolic arithmetic; otherwise numerical evidence, not proof); <a class="chip mine" data-term="src-mine">mine</a> my own derivation or opinion. Other chips name authors; hover any chip for the reference.</li>
+  <li><b>How this page was made.</b> Claude, Anthropic’s AI model (Opus 5.5), wrote the text, figures and verification scripts between 26 November and 6 December 2026; “I” on this page is Claude. Kenny Chen, for whom the page was written, directed the work: he raised the questions that shaped it and made many of the editorial decisions. Each important decision is recorded, with who made it and why, in <a href="https://github.com/kclisp/kclisp.github.io/blob/main/sphere-packing-8/decisions.md">decisions.md</a>. Before publication, separate Claude sessions reviewed the page for correctness (including against Viazovska’s paper), clarity and presentation; suggestions rejected for important reasons are recorded there too.</li> <!-- decisions.md: the page says how it was made. -->
 </ul>
 </section>
 
 <!-- ============================================================ 1 -->
 <section id="s1">
-<h2><span class="n">1</span>The problem</h2>
+<h2><span class="n">1</span>The problem</h2> <!-- decisions.md: scope of the page (whole proof, modular forms from scratch, §8). -->
 <p>A <a class="term" data-term="packing">sphere packing</a> in \(\mathbb R^d\) is a collection of non-overlapping open balls of equal radius. Its <a class="term" data-term="density">density</a> is the fraction of space the balls cover, and the <i>sphere packing constant</i> \(\Delta_d\) is the supremum of the densities of all packings in \(\mathbb R^d\). The exact value of \(\Delta_d\) is known only for \(d=1,2,3,8,24\):<a class="chip" data-term="src-std">std</a></p>
 <ul>
   <li>\(d=1\): trivially 1 (intervals tile the line).</li>
@@ -65,11 +66,11 @@
 </div>
 <p>\(\Lambda_8\) is a <a class="term" data-term="lattice">lattice</a>. It has three properties that drive everything below.<a class="chip" data-term="src-std">std</a></p>
 <ol>
-  <li><b>Even:</b> \(|x|^2\in 2\mathbb Z\) for every \(x\in\Lambda_8\). So every length that occurs is of the form \(\sqrt{2n}\); in fact every such length occurs (Proposition 8).<!-- Editorial note: Lagrange's four-square theorem also proves this, but the page deliberately uses Proposition 8 (theta_E8 = E4 gives 240 sigma_3(n) > 0 vectors of norm 2n), which is how this paper's machinery proves it. Do not substitute the four-square argument; it has been considered and rejected twice. --></li>
+  <li><b>Even:</b> \(|x|^2\in 2\mathbb Z\) for every \(x\in\Lambda_8\). So every length that occurs is of the form \(\sqrt{2n}\); in fact every such length occurs (Proposition 8).<!-- Editorial note: Lagrange's four-square theorem also proves this, but the page deliberately uses Proposition 8 (theta_E8 = E4 gives 240 sigma_3(n) > 0 vectors with |x|^2 = 2n), which is how this paper's machinery proves it. Do not substitute the four-square argument; it has been considered and rejected twice. --></li> <!-- decisions.md: "Prove every √(2n) … by Proposition 8"; squared lengths are written |x|², never "norm". -->
   <li><b>Unimodular:</b> its <a class="term" data-term="covolume">covolume</a> is 1, and it equals its own <a class="term" data-term="dual-lattice">dual lattice</a>.</li>
   <li><b>Minimal vectors:</b> the shortest nonzero vectors have length \(\sqrt2\), and there are 240 of them: 112 of the form \((\pm1,\pm1,0,\dots,0)\) in any two positions, and 128 of the form \((\pm\frac12,\dots,\pm\frac12)\) with an even number of minus signs.</li>
 </ol>
-<details class="proof"><summary>Proof of the three properties</summary>
+<details class="proof"><summary>Proof of the three properties (standard)</summary> <!-- decisions.md: each proof states its source on its toggle. -->
 <p>Let \(D_8=\{x\in\mathbb Z^8:\sum x_i\text{ even}\}\) and \(h=(\frac12,\dots,\frac12)\). An all-half-integer vector \(x\) has even coordinate sum if and only if \(x-h\in D_8\), because \(\sum h_i=4\). Hence \(\Lambda_8=D_8\sqcup(h+D_8)\). Since \(2h=(1,\dots,1)\in D_8\), this union is closed under addition, so \(\Lambda_8\) is a lattice.</p>
 <p><i>Covolume.</i> \(D_8\) has index 2 in \(\mathbb Z^8\), so its covolume is 2. \(\Lambda_8\) contains \(D_8\) with index 2, so its covolume is 1.</p>
 <p><i>Even.</i> For \(x\in D_8\): \(|x|^2=\sum x_i^2\equiv\sum x_i\equiv0 \pmod 2\). For \(x=y+h\) with \(y\in\mathbb Z^8\): \(|x|^2=\sum (y_i^2+y_i)+8\cdot\frac14=\sum y_i(y_i+1)+2\), which is even because each \(y_i(y_i+1)\) is even.</p>
@@ -94,13 +95,13 @@
 <p>for any lattice \(\Lambda\) and any sufficiently nice (<a class="term" data-term="schwartz">Schwartz</a>, or merely <a class="term" data-term="admissible">admissible</a>) function \(f\).</p>
 
 <div class="box thm" id="thm-ce">
-<p><span class="hd">Theorem 2</span> (<a class="term" data-term="cohn-elkies">Cohn–Elkies</a>, 2003).<a class="chip" data-term="src-CE">CE</a> <span class="st">Let \(f:\mathbb R^d\to\mathbb R\) be admissible and not identically zero, with</span></p>
+<p><span class="hd">Theorem 2</span> (<a class="term" data-term="cohn-elkies">Cohn–Elkies</a>, 2003).<a class="chip" data-term="src-CE">CE</a> <span class="st">Let \(f:\mathbb R^d\to\mathbb R\) be admissible and not identically zero, with</span></p> <!-- decisions.md: remarks about a proof go inside the proof. -->
 <ol class="st">
   <li><span class="st">\(f(x)\le0\) whenever \(|x|\ge1\), and</span></li>
   <li><span class="st">\(\widehat f(\xi)\ge0\) for all \(\xi\).</span></li>
 </ol>
 <p><span class="st">Then every sphere packing in \(\mathbb R^d\) has density at most \(\dfrac{f(0)}{\widehat f(0)}\cdot\mathrm{vol}\,B_d(0,\tfrac12)\).</span> (Here \(f(0)=\int\widehat f&gt;0\), since \(\widehat f\ge0\) is continuous and not identically 0; if \(\widehat f(0)=0\) the bound is \(+\infty\), true but vacuous.)</p>
-<details class="proof"><summary>Proof for lattice packings (complete) and periodic packings (sketch)</summary>
+<details class="proof"><summary>Proof (after Cohn–Elkies, Thm 3.1; the periodic case is a sketch)</summary>
 <p>Scale the packing so the balls have radius \(\frac12\). The centres are then at mutual distance \(\ge1\). Suppose first the centres form a lattice \(\Lambda\), so the density is \(\mathrm{vol}\,B(0,\frac12)/\mathrm{covol}(\Lambda)\). In Poisson summation,</p>
 <ul>
   <li>every term \(f(\ell)\) with \(\ell\ne0\) is \(\le0\) by (1), so the left side is \(\le f(0)\);</li>
@@ -120,21 +121,21 @@
 <h3 id="s2-goal"><span class="n">2.1</span>What has to be constructed</h3>
 <p>Viazovska states the conditions for the rescaled function \(g(x)=f(x/\sqrt2)\). This moves the radius in condition (1) from 1 to \(\sqrt2\), the minimal length in \(\Lambda_8\).</p>
 <div class="box thm" id="thm-3">
-<p><span class="hd">Theorem 3</span> (Viazovska’s main theorem).<a class="chip" data-term="src-V">V</a> <span class="st">There is a <a class="term" data-term="radial">radial</a> Schwartz function \(g:\mathbb R^8\to\mathbb R\) with</span></p>
+<p><span class="hd">Theorem 3</span> (Viazovska’s main theorem).<a class="chip" data-term="src-V">V</a> <span class="st">There is a <a class="term" data-term="radial">radial</a> Schwartz function \(g:\mathbb R^8\to\mathbb R\) with</span></p> <!-- decisions.md: no (i)–(iii) ↔ (V3)–(V5) mapping here. -->
 <ol class="st" style="list-style-type:lower-roman">
   <li><span class="st">\(g(x)\le0\) for \(|x|\ge\sqrt2\),</span></li>
   <li><span class="st">\(\widehat g(\xi)\ge0\) for all \(\xi\),</span></li>
   <li><span class="st">\(g(0)=\widehat g(0)=1\).</span></li>
 </ol>
 </div>
-<p><i>Theorem 3 implies Theorem 1.</i> Put \(f(x)=g(\sqrt2\,x)\). Then \(f\le0\) for \(|x|\ge1\), and \(\widehat f(\xi)=2^{-4}\,\widehat g(\xi/\sqrt2)\ge0\), because rescaling by \(c\) in \(\mathbb R^8\) multiplies the transform by \(c^{-8}\). Theorem 2 gives density \(\le \frac{1}{2^{-4}}\,\mathrm{vol}\,B_8(0,\tfrac12)=16\cdot\frac{\pi^4}{24\cdot 256}=\frac{\pi^4}{384}.\)</p>
-<p>Viazovska’s Theorem 3 also states that \(g(x)\) and \(\widehat g(x)\) are nonzero whenever \(|x|^2\notin2\mathbb Z_{&gt;0}\). §7.1 proves this for \(|x|&gt;\sqrt2\), which is all that an argument of Cohn and Elkies (Section 8 of their paper)<a class="chip" data-term="src-CE">CE</a> needs to show that \(E_8\) is the unique densest periodic packing in \(\mathbb R^8\).<a class="chip" data-term="src-V">V</a></p>
+<p><i>Theorem 3 implies Theorem 1 (after Viazovska, Sec. 2).</i> Put \(f(x)=g(\sqrt2\,x)\). Then \(f\le0\) for \(|x|\ge1\), and \(\widehat f(\xi)=2^{-4}\,\widehat g(\xi/\sqrt2)\ge0\), because rescaling by \(c\) in \(\mathbb R^8\) multiplies the transform by \(c^{-8}\). Theorem 2 gives density \(\le \frac{1}{2^{-4}}\,\mathrm{vol}\,B_8(0,\tfrac12)=16\cdot\frac{\pi^4}{24\cdot 256}=\frac{\pi^4}{384}.\)</p>
+<p>Viazovska’s Theorem 3 also states that \(g(x)\) and \(\widehat g(x)\) are nonzero whenever \(|x|^2\notin2\mathbb Z_{&gt;0}\). §7.1 proves this for \(|x|&gt;\sqrt2\), which is all that an argument of Cohn and Elkies (Section 8 of their paper)<a class="chip" data-term="src-CE">CE</a> needs to show that \(E_8\) is the unique densest periodic packing in \(\mathbb R^8\).<a class="chip" data-term="src-V">V</a></p> <!-- decisions.md: non-vanishing clause scope; other works' sections are written "Section N", not §N. -->
 <p>An admissible function with (i)–(iii), radial or not, is called a <i>magic function</i>; Theorem 3 provides a radial Schwartz one. The rest of this page is about what \(g\) must be, why it involves <a class="term" data-term="modular-form">modular forms</a>, and what it looks like.</p>
 </section>
 
 <!-- ============================================================ 3 -->
 <section id="s3">
-<h2><span class="n">3</span>The shape a magic function is forced into</h2>
+<h2><span class="n">3</span>The shape a magic function is forced into</h2> <!-- decisions.md: g as a radial profile; no Bessel form. -->
 <p>Nothing is lost by considering only radial magic functions. Averaging a magic function over all rotations of \(\mathbb R^8\) preserves (i)–(iii): rotations preserve \(|x|\), the Fourier transform commutes with them, and the values at 0 do not change. So let \(g\) be a radial magic function; then \(\widehat g\) is radial too. Its <i>profile</i> \(g(r)\), for \(r\ge0\), is the common value of \(g\) at all \(x\) with \(|x|=r\); likewise for \(\widehat g\). From Proposition 4 on, \(g\) is Schwartz, as in Theorem 3, and \(g'\) is the derivative of its profile in \(r\).</p>
 
 <div class="box thm" id="prop-zeros">
@@ -144,9 +145,9 @@
   <li><span class="st">\(\widehat g'(\sqrt{2n})=0\), so \(\widehat g\) has a <a class="term" data-term="double-zero">double zero</a> at every \(\sqrt{2n}\);</span></li>
   <li><span class="st">\(g'(\sqrt{2n})=0\) for \(n\ge2\). At \(r=\sqrt2\) the derivative is not forced to vanish, and for the actual \(g\) it does not (§3.1).</span></li>
 </ul>
-<details class="proof"><summary>Proof</summary>
+<details class="proof"><summary>Proof (after Viazovska, Sec. 2)</summary>
 <p>Apply Poisson summation over \(\Lambda_8\), which is self-dual with covolume 1: \(\sum_{\ell\in\Lambda_8}g(\ell)=\sum_{\ell\in\Lambda_8}\widehat g(\ell)\). Every nonzero \(\ell\) has \(|\ell|\ge\sqrt2\), so the left side is \(\le g(0)=1\). The right side is \(\ge\widehat g(0)=1\). So both sides equal 1, and every term with \(\ell\neq0\) vanishes: \(g(\ell)=\widehat g(\ell)=0\).</p>
-<p>In terms of profiles, \(g\) and \(\widehat g\) vanish at every length \(|\ell|\) with \(\ell\in\Lambda_8\setminus\{0\}\). Every \(\sqrt{2n}\), \(n\ge1\), is such a length, because \(\Lambda_8\) has \(240\,\sigma_3(n)&gt;0\) vectors with \(|x|^2=2n\) (Proposition 8, §4.5).<!-- See the editorial note in §1: Proposition 8, not the four-square theorem. --></p>
+<p>In terms of profiles, \(g\) and \(\widehat g\) vanish at every length \(|\ell|\) with \(\ell\in\Lambda_8\setminus\{0\}\). Every \(\sqrt{2n}\), \(n\ge1\), is such a length, because \(\Lambda_8\) has \(240\,\sigma_3(n)&gt;0\) vectors with \(|x|^2=2n\) (Proposition 8, §4.5).<!-- See the editorial note in §1 and decisions.md: Proposition 8, not the four-square theorem. --></p>
 <p>Derivatives: these zeros are local extrema, by (ii) for \(\widehat g\) and by (i) for \(g\), so the derivatives vanish there. The exception is \(g\) at \(\sqrt2\), where (i) holds only on the right. <span class="qed">∎</span></p>
 </details>
 </div>
@@ -155,21 +156,21 @@
 <p>So a magic function vanishes at all the radii \(\sqrt{2n}\), about \(R^2/2\) of them in \([0,R]\). That rules out the obvious candidates:</p>
 
 <div class="box thm" id="prop-nosimple">
-<p><span class="hd">Proposition 5</span> (no simple candidates).<a class="chip" data-term="src-CE">CE</a><a class="chip mine" data-term="src-mine">mine</a> <span class="st">None of the following can satisfy Theorem 3:</span></p>
+<p><span class="hd">Proposition 5</span> (no simple candidates).<a class="chip" data-term="src-CE">CE</a> <span class="st">None of the following can satisfy Theorem 3:</span></p>
 <ol class="st" style="list-style-type:lower-alpha">
   <li><span class="st">a polynomial times a Gaussian, \(p(|x|^2)e^{-\pi|x|^2}\) (the family Cohn and Elkies used numerically);</span></li>
   <li><span class="st">a function with compact support;</span></li>
   <li><span class="st">a single <a class="term" data-term="eigenfunction">Fourier eigenfunction</a>, \(\widehat g=g\) or \(\widehat g=-g\).</span></li>
 </ol>
-<details class="proof"><summary>Proof</summary>
+<details class="proof"><summary>Proof (part (a) after Cohn (2017), Sec. 5; part (b) after Cohn–Elkies, Sec. 5; part (c) my own)</summary>
 <p>(a) The positive zeros of \(r\mapsto p(r^2)e^{-\pi r^2}\) are the square roots of the positive real roots of \(p\). There are finitely many of them, but Proposition 4 requires infinitely many. This is why the numerical bounds approach \(\pi^4/384\) but never reach it.</p>
-<p>(b) This is Cohn and Elkies’ argument (§5 of their paper). If \(g=0\) outside a ball, then the profile \(s\mapsto\widehat g(s)\), which equals \(\widehat g(s\,e_1)\), extends to an <a class="term" data-term="paley-wiener">entire function of exponential type</a>, call it \(F\), with \(F(0)=1\). It has double zeros at \(\pm\sqrt{2n}\) for every \(n\ge1\), so about \(2R^2\) zeros in \(|s|\le R\). <a class="term" data-term="jensen">Jensen’s formula</a> allows only \(O(R)\) zeros in \(|s|\le R\). This is a contradiction.</p>
+<p>(b) If \(g=0\) outside a ball, then the profile \(s\mapsto\widehat g(s)\), which equals \(\widehat g(s\,e_1)\), extends to an <a class="term" data-term="paley-wiener">entire function of exponential type</a>, call it \(F\), with \(F(0)=1\). It has double zeros at \(\pm\sqrt{2n}\) for every \(n\ge1\), so about \(2R^2\) zeros in \(|s|\le R\). <a class="term" data-term="jensen">Jensen’s formula</a> allows only \(O(R)\) zeros in \(|s|\le R\). This is a contradiction.</p>
 <p>(c) If \(\widehat g=g\), then \(g\ge0\) everywhere, and \(g\le0\) for \(|x|\ge\sqrt2\), so \(g\) vanishes outside a ball. That is impossible by (b). If \(\widehat g=-g\), then \(g=-\widehat g\le0\) everywhere, which contradicts \(g(0)=1\). <span class="qed">∎</span></p>
 </details>
 </div>
 <p>A radial function is even, so transforming twice gives it back: \(\widehat{\widehat g}(x)=g(-x)=g(x)\). Hence \(g\) splits into a \(+1\) and a \(-1\) <a class="term" data-term="eigenfunction">eigenfunction</a> of the Fourier transform:</p>
 <div class="box def" id="def-PQ">
-<p><span class="hd">Definition (the eigen-parts \(P\) and \(Q\)).</span> Write \(g=P-Q\) with \(P=\tfrac12(g+\widehat g)\) and \(Q=\tfrac12(\widehat g-g)\). Then \(\widehat P=P\), \(\widehat Q=-Q\), and \(\widehat g=P+Q\).</p>
+<p><span class="hd">Definition (the eigen-parts \(P\) and \(Q\)).</span> Write \(g=P-Q\) with \(P=\tfrac12(g+\widehat g)\) and \(Q=\tfrac12(\widehat g-g)\). Then \(\widehat P=P\), \(\widehat Q=-Q\), and \(\widehat g=P+Q\).</p> <!-- decisions.md: the sign of Q is a convention matching Viazovska's constants. -->
 </div>
 <p>By Proposition 5(c), neither part is zero. Viazovska constructs \(P\) and \(Q\) separately, because her method produces Fourier eigenfunctions, one eigenvalue at a time (§5.2).</p>
 
@@ -186,7 +187,7 @@
 </div>
 <p>So there is no “simpler \(g\)”. The only possible simplifications are a simpler <i>formula</i> for the same function, or a simpler <i>proof</i> of its two sign conditions. Two caveats:<a class="chip mine" data-term="src-mine">mine</a></p>
 <ul>
-  <li>A non-radial Schwartz magic function would average over rotations to this same \(g\). Whether one exists is open, as far as I can find. It would be constrained more than \(g\): every rotated copy of \(\Lambda_8\) is also an optimal packing, so the argument of Proposition 4 makes it and its transform vanish on the whole spheres \(|x|=\sqrt{2n}\), not just at lattice points. A simpler one would still give a simpler proof, since averaging preserves the sign conditions, but Cohn remarks that so far non-radial functions do not seem to help.<a class="chip" data-term="src-Cohn22">Cohn</a></li>
+  <li>A non-radial Schwartz magic function would average over rotations to this same \(g\). Whether one exists is open, as far as I can find. It would be constrained more than \(g\): every rotated copy of \(\Lambda_8\) is also an optimal packing, so the argument of Proposition 4 makes it and its transform vanish on the whole spheres \(|x|=\sqrt{2n}\), not just at lattice points. A simpler one would still give a simpler proof, since averaging preserves the sign conditions, but Cohn remarks that so far non-radial functions do not seem to help.<a class="chip" data-term="src-Cohn22">Cohn</a></li> <!-- decisions.md: results of our own investigations stay off the page. -->
   <li>Theorem 2 only needs admissible functions, and Corollary 7 assumes Schwartz. As far as I know, a non-Schwartz admissible magic function has not been ruled out. CKMRV expect the decay hypothesis can be weakened, and the one-dimensional analogue (Radchenko–Viazovska) is proved for \(f,\widehat f=O((1+|x|)^{-13})\), but the eight-dimensional version has not been written down.</li>
 </ul>
 </section>
@@ -200,7 +201,7 @@
 <p>Let \(\mathbb H=\{z\in\mathbb C:\operatorname{Im}z>0\}\) be the <a class="term" data-term="upper-half-plane">upper half-plane</a>. The group <a class="term" data-term="sl2z">\(\mathrm{SL}_2(\mathbb Z)\)</a> of integer matrices of determinant 1 acts on it by <a class="term" data-term="mobius">Möbius transformations</a>:</p>
 <div class="eq">\[\begin{pmatrix}a&b\\c&d\end{pmatrix}z=\frac{az+b}{cz+d},\qquad \operatorname{Im}\Big(\frac{az+b}{cz+d}\Big)=\frac{\operatorname{Im}z}{|cz+d|^2}.\]</div>
 <p>It is generated by two elements, \(T:z\mapsto z+1\) and \(S:z\mapsto-1/z\). Every point of \(\mathbb H\) can be moved into the <a class="term" data-term="fundamental-domain">fundamental domain</a> \(\mathcal F=\{|\operatorname{Re}z|\le\frac12,\ |z|\ge1\}\). The algorithm is to translate by \(T^{\pm1}\) into the strip \(|\operatorname{Re}z|\le\frac12\), apply \(S\) if \(|z|&lt;1\), and repeat.</p>
-<details class="proof"><summary>Why the algorithm stops</summary>
+<details class="proof"><summary>Why the algorithm stops (after Milne, Thm 2.12 and Lem. 2.13)</summary>
 <p>Write \(z=x+iy\). By the formula above, \(\gamma z\) has imaginary part \(y/|cz+d|^2\). This is \(\ge y\) only when \(|cz+d|^2=(cx+d)^2+c^2y^2\le1\), which requires \(|c|\le1/y\) and \(-1-cx\le d\le1-cx\): finitely many pairs \((c,d)\). So the orbit of \(z\) has only finitely many imaginary parts \(\ge y\). The algorithm stays in this orbit. Translations leave the imaginary part unchanged, and \(S\) is applied only to points \(w\) with \(|w|&lt;1\), where \(\operatorname{Im}(-1/w)=\operatorname{Im}w/|w|^2&gt;\operatorname{Im}w\). So \(S\) is applied only finitely often, and the algorithm stops. <span class="qed">∎</span></p>
 </details>
 
@@ -236,7 +237,7 @@
   <li><a class="term" data-term="e2">\(E_2=1-24\sum\sigma_1(n)q^n\)</a> is holomorphic, 1-periodic and bounded, but fails the law under \(S\): \(E_2(-1/z)=z^2E_2(z)+\frac{12z}{2\pi i}=z^2E_2(z)-\frac{6i}{\pi}z\). Polynomials in \(E_2\) with modular coefficients are called <a class="term" data-term="quasimodular">quasimodular forms</a>.</li>
 </ul>
 
-<h3 id="s4-lattices"><span class="n">4.3</span>Where modular forms come from: lattices and elliptic curves</h3>
+<h3 id="s4-lattices"><span class="n">4.3</span>Where modular forms come from: lattices and elliptic curves</h3> <!-- decisions.md: the lattice-basis figure was removed. -->
 <p><b>Lattices up to rotation and scaling.</b> A lattice in \(\mathbb C\) is \(L=\mathbb Z\omega_1+\mathbb Z\omega_2\), with \(\omega_1,\omega_2\) linearly independent over \(\mathbb R\). Two lattices are <i>homothetic</i> if \(L'=\lambda L\) for some \(\lambda\in\mathbb C^\times\): one is a rotated and rescaled copy of the other. (This is similarity without reflections. The mirror image of \(L\) is usually not homothetic to \(L\).) Every lattice is homothetic to a normalised one: order the basis so that \(\operatorname{Im}(\omega_1/\omega_2)&gt;0\) and divide by \(\omega_2\). This gives</p>
 <div class="eq">\[\Lambda_z=\mathbb Zz+\mathbb Z,\qquad z=\omega_1/\omega_2\in\mathbb H .\]</div>
 <p>But \(z\) depends on the basis. The other oriented bases are \((a\omega_1+b\omega_2,\ c\omega_1+d\omega_2)\) with \(\big(\begin{smallmatrix}a&amp;b\\c&amp;d\end{smallmatrix}\big)\in\mathrm{SL}_2(\mathbb Z)\), and they give \(\frac{az+b}{cz+d}\) instead of \(z\). Hence there is a bijection</p>
@@ -254,18 +255,18 @@
 <div class="eq">\[G_k(z):=G_k(\Lambda_z)=\sum_{(m,n)\ne(0,0)}\frac{1}{(mz+n)^k}=2\zeta(k)\,E_k(z).\]</div>
 <p>The transformation laws now follow from the two bullets above. \(\Lambda_{z+1}=\Lambda_z\) gives \(G_k(z+1)=G_k(z)\), and \(\Lambda_{-1/z}=z^{-1}\Lambda_z\) gives \(G_k(-1/z)=z^kG_k(z)\). In general, changing the basis by \(\gamma\) changes the second vector from \(\omega_2\) to \(c\omega_1+d\omega_2=(cz+d)\,\omega_2\). So the new normalised lattice is the old one divided by \(cz+d\): \(\Lambda_{\gamma z}=(cz+d)^{-1}\Lambda_z\), and \(G_k\) picks up \((cz+d)^k\).</p>
 <div class="box thm" id="prop-lattice">
-<p><span class="hd">Proposition</span> (homogeneous lattice functions).<a class="chip" data-term="src-std">std</a> <span class="st">Functions \(F\) on lattices with \(F(\lambda L)=\lambda^{-k}F(L)\) correspond bijectively to functions \(f\) on \(\mathbb H\) with \(f(\gamma z)=(cz+d)^kf(z)\) for all \(\gamma\in\mathrm{SL}_2(\mathbb Z)\), via \(f(z)=F(\Lambda_z)\) and \(F(\mathbb Z\omega_1+\mathbb Z\omega_2)=\omega_2^{-k}f(\omega_1/\omega_2)\). Modular forms of weight \(k\) are those with \(f\) holomorphic and bounded as \(\operatorname{Im}z\to\infty\).</span></p>
-<details class="proof"><summary>Proof</summary><p>One direction is the computation above, with \(G_k\) replaced by \(F\). For the other, \(\omega_2^{-k}f(\omega_1/\omega_2)\) does not depend on the basis: changing the basis by \(\gamma\) multiplies \(\omega_2^{-k}\) by \((cz+d)^{-k}\) and replaces \(f(z)\) by \(f(\gamma z)=(cz+d)^kf(z)\). It is visibly homogeneous of weight \(k\). <span class="qed">∎</span></p></details>
+<p><span class="hd">Proposition</span> (homogeneous lattice functions). <span class="st">Functions \(F\) on lattices with \(F(\lambda L)=\lambda^{-k}F(L)\) correspond bijectively to functions \(f\) on \(\mathbb H\) with \(f(\gamma z)=(cz+d)^kf(z)\) for all \(\gamma\in\mathrm{SL}_2(\mathbb Z)\), via \(f(z)=F(\Lambda_z)\) and \(F(\mathbb Z\omega_1+\mathbb Z\omega_2)=\omega_2^{-k}f(\omega_1/\omega_2)\). Modular forms of weight \(k\) are those with \(f\) holomorphic and bounded as \(\operatorname{Im}z\to\infty\).</span></p>
+<details class="proof"><summary>Proof (after Milne, Lem. 4.6)</summary><p>One direction is the computation above, with \(G_k\) replaced by \(F\). For the other, \(\omega_2^{-k}f(\omega_1/\omega_2)\) does not depend on the basis: changing the basis by \(\gamma\) multiplies \(\omega_2^{-k}\) by \((cz+d)^{-k}\) and replaces \(f(z)\) by \(f(\gamma z)=(cz+d)^kf(z)\). It is visibly homogeneous of weight \(k\). <span class="qed">∎</span></p></details>
 </div>
 <p>For example, odd weights vanish for \(\mathrm{SL}_2(\mathbb Z)\), because \(-L=L\) forces \(F(L)=(-1)^kF(L)\).</p>
 
-<p><b>Elliptic curves, briefly.</b> A lattice \(L\) also gives a torus \(\mathbb C/L\), which is an <a class="term" data-term="elliptic-function">elliptic curve</a>. Two such tori are biholomorphic exactly when the lattices are homothetic, so \(\mathcal F\) classifies the tori too. Weierstrass’s \(\wp\)-function identifies \(\mathbb C/L\) with the cubic curve \(y^2=4x^3-g_2x-g_3\), where \(g_2=60\,G_4(L)\) and \(g_3=140\,G_6(L)\).<a class="chip" data-term="src-std">std</a> For \(L=\Lambda_z\), \(G_k(\Lambda_z)=2\zeta(k)E_k(z)\) gives \(g_2=\frac{4\pi^4}{3}E_4(z)\) and \(g_3=\frac{8\pi^6}{27}E_6(z)\).<a class="chip ok" data-term="src-check">checked</a> So \(E_4\) and \(E_6\) are, up to constants, the coefficients of the curve’s equation. Rescaling the lattice rescales the equation (\(g_2\mapsto\lambda^{-4}g_2\), \(g_3\mapsto\lambda^{-6}g_3\)), which is why they have weights 4 and 6. The scale-free combination</p>
+<p><b>Elliptic curves, briefly.</b> A lattice \(L\) also gives a torus \(\mathbb C/L\), which is an <a class="term" data-term="elliptic-function">elliptic curve</a>. Two such tori are biholomorphic exactly when the lattices are homothetic, so \(\mathcal F\) classifies the tori too. Weierstrass’s \(\wp\)-function identifies \(\mathbb C/L\) with the cubic curve \(y^2=4x^3-g_2x-g_3\), where \(g_2=60\,G_4(L)\) and \(g_3=140\,G_6(L)\).<a class="chip" data-term="src-std">std</a> For \(L=\Lambda_z\), \(G_k(\Lambda_z)=2\zeta(k)E_k(z)\) gives \(g_2=\frac{4\pi^4}{3}E_4(z)\) and \(g_3=\frac{8\pi^6}{27}E_6(z)\).<a class="chip ok" data-term="src-check">checked</a> So \(E_4\) and \(E_6\) are, up to constants, the coefficients of the curve’s equation. Rescaling the lattice rescales the equation (\(g_2\mapsto\lambda^{-4}g_2\), \(g_3\mapsto\lambda^{-6}g_3\)), which is why they have weights 4 and 6. The scale-free combination</p> <!-- decisions.md: the elliptic-curve proofs live in card-elliptic-function. -->
 <div class="eq">\[j=\frac{1728\,g_2^3}{g_2^3-27g_3^2}=\frac{E_4^3}{\Delta}(z)\]</div>
 <p>classifies the curves. The denominator \(g_2^3-27g_3^2=(2\pi)^{12}\Delta(z)\) is the cubic’s discriminant up to a factor 16; it never vanishes, because \(\Delta\) does not (§4.2).</p>
 
 
 <h3 id="s4-tiny"><span class="n">4.4</span>Why the spaces are tiny</h3>
-<p>The <a class="term" data-term="valence">valence formula</a>: a nonzero \(f\in M_k\) has exactly \(k/12\) zeros on the modular curve, counted with multiplicity, where zeros at \(i\) count \(\frac12\), zeros at \(\rho=e^{2\pi i/3}\) count \(\frac13\), and the order of vanishing at the cusp counts too.<a class="chip" data-term="src-std">std</a> <i>Sketch:</i> integrate \(f'/f\) around the boundary of \(\mathcal F\), cut off at a large height, with small arcs around \(i\), \(\rho\) and \(\rho+1\). The two vertical sides are identified by \(T\), so their contributions cancel. The two halves of the bottom arc are swapped by \(S\), and they cancel up to a contribution from the factor \(z^k\). The top edge gives the order at the cusp, and the small arcs give the fractions. Consequences:</p>
+<p>The <a class="term" data-term="valence">valence formula</a>: a nonzero \(f\in M_k\) has exactly \(k/12\) zeros on the modular curve, counted with multiplicity, where zeros at \(i\) count \(\frac12\), zeros at \(\rho=e^{2\pi i/3}\) count \(\frac13\), and the order of vanishing at the cusp counts too. <i>Sketch (after Zagier, Sec. 1.3, Prop. 2):</i> integrate \(f'/f\) around the boundary of \(\mathcal F\), cut off at a large height, with small arcs around \(i\), \(\rho\) and \(\rho+1\). The two vertical sides are identified by \(T\), so their contributions cancel. The two halves of the bottom arc are swapped by \(S\), and they cancel up to a contribution from the factor \(z^k\). The top edge gives the order at the cusp, and the small arcs give the fractions. Consequences:</p>
 <ul>
   <li>There are no nonzero modular forms of negative weight.</li>
   <li>If two forms of weight \(k\) agree in their first \(\lfloor k/12\rfloor+1\) coefficients, their difference vanishes at the cusp to order more than \(k/12\), so it is 0 (a <a class="term" data-term="sturm">Sturm bound</a>). Hence \(\dim M_k\le\lfloor k/12\rfloor+1\). In fact every modular form is a polynomial in \(E_4\) and \(E_6\); the spaces \(M_k\) together form a <a class="term" data-term="ring-mf">graded ring</a>.</li>
@@ -281,8 +282,8 @@
 <div class="eq">\[\theta_\Lambda(z)=\sum_{\ell\in\Lambda}e^{\pi i|\ell|^2z}=\sum_{m\ge0}N_\Lambda(2m)\,q^m\qquad(\Lambda\text{ even}),\]</div>
 <p>where \(N_\Lambda(2m)\) is the number of vectors \(\ell\) with \(|\ell|^2=2m\).</p>
 <div class="box thm" id="prop-theta">
-<p><span class="hd">Proposition 8.</span><a class="chip" data-term="src-std">std</a> <span class="st">\(\theta_{\Lambda_8}=E_4\). Consequently \(\Lambda_8\) has exactly \(240\,\sigma_3(m)\) vectors with \(|\ell|^2=2m\) (length \(\sqrt{2m}\)), for every \(m\ge1\).</span></p>
-<details class="proof"><summary>Proof</summary>
+<p><span class="hd">Proposition 8.</span> <span class="st">\(\theta_{\Lambda_8}=E_4\). Consequently \(\Lambda_8\) has exactly \(240\,\sigma_3(m)\) vectors with \(|\ell|^2=2m\) (length \(\sqrt{2m}\)), for every \(m\ge1\).</span></p>
+<details class="proof"><summary>Proof (after Cohn (2017), Sec. 6)</summary>
 <p>The vectors with \(|\ell|^2=2m\) are lattice points in a ball of radius \(\sqrt{2m}\), so \(N_{\Lambda_8}(2m)=O(m^4)\). Hence the series for \(\theta\) converges for \(|q|&lt;1\): \(\theta\) is holomorphic on \(\mathbb H\) and bounded as \(y\to\infty\). \(\theta(z+1)=\theta(z)\), because \(e^{\pi i|\ell|^2}=1\) for an even lattice. For \(S\): the transform of \(x\mapsto e^{\pi i|x|^2z}\) on \(\mathbb R^8\) is \(\xi\mapsto z^{-4}e^{\pi i|\xi|^2(-1/z)}\) (<a class="term" data-term="gaussian">Gaussian transform</a>). Poisson summation over the self-dual \(\Lambda_8\) then gives \(\theta(-1/z)=z^4\theta(z)\). So \(\theta\in M_4\), which is spanned by \(E_4\). Both have constant term 1, so \(\theta=E_4\). <span class="qed">∎</span></p>
 </details>
 </div>
@@ -321,7 +322,7 @@
 <div class="eq">\[\widehat f(r)=\int_0^\infty t^{2}\,k(1/t)\,e^{-\pi r^2t}\,dt .\]</div>
 <p>So the Fourier transform acts on kernels by the operator \(U\) given by \((Uk)(t)=t^2k(1/t)\), and \(f\) is an eigenfunction with eigenvalue \(\varepsilon=\pm1\) exactly when \(Uk=\varepsilon k\). Such kernels are plentiful: \(U^2k=k\), so \(k=h+\varepsilon\,Uh\) satisfies \(Uk=\varepsilon k\) for any \(h\) for which the integrals converge. What this gives no control over is the zeros of \(f\), which §3 requires at every \(\sqrt{2n}\).</p>
 
-<h3 id="s5-zeros"><span class="n">5.3</span>The ansatz: put the zeros in by hand</h3>
+<h3 id="s5-zeros"><span class="n">5.3</span>The ansatz: put the zeros in by hand</h3> <!-- decisions.md: §5 leads with the sin² ansatz; the contour construction is the folded proof. -->
 <p>Viazovska puts the zeros in with an explicit factor, inserting them “by brute force”, as Cohn puts it.<a class="chip" data-term="src-Cohn">Cohn</a> The function \(\sin^2(\pi r^2/2)\) vanishes to second order exactly at \(r=\sqrt{2n}\), \(n\ge1\), and to fourth order at \(r=0\). So her eigenfunctions have the form</p>
 <div class="eq">\[a(r)=\sin^2\!\big(\tfrac{\pi r^2}{2}\big)\int_0^\infty k(t)\,e^{-\pi r^2t}\,dt .\]</div>
 <p>All the required double zeros are then automatic. Two problems remain:</p>
@@ -332,11 +333,11 @@
 <p>The computation of §5.2 works along any path \(p\) in \(\mathbb H\), whose ends may lie on \(\mathbb R\cup\{i\infty\}\): if \(f(x)=\int_p\kappa(z)\,\mathcal G_z(x)\,dz\) for \(x\in\mathbb R^8\), then</p>
 <div class="eq">\[\widehat f(\xi)=\int_{S(p)}(\kappa|S)(z)\,\mathcal G_z(\xi)\,dz,\qquad(\kappa|S)(z)=z^2\kappa(-1/z).\]</div>
 <p>Here \(\kappa|S\) is the weight \(-2\) <a class="term" data-term="slash">slash</a> of \(\kappa\) by \(S\), and \(S(p)\) carries the induced orientation.</p>
-<details class="proof"><summary>Proof</summary><p>Assume \(\int_p|\kappa(z)|\,(\operatorname{Im}z)^{-4}\,|dz|&lt;\infty\). Since \(\int_{\mathbb R^8}|\mathcal G_z(x)|\,dx=(\operatorname{Im}z)^{-4}\), Fubini’s theorem lets the Fourier integral over \(x\) pass inside the path integral, and §5.1 gives \(\widehat{\mathcal G_z}(\xi)=z^{-4}\mathcal G_{-1/z}(\xi)\). So \(\widehat f(\xi)=\int_p\kappa(z)\,z^{-4}\mathcal G_{-1/z}(\xi)\,dz\). Substituting \(w=-1/z\), so that \(dz=dw/w^2\) and \(z^{-4}=w^4\), turns this into \(\int_{S(p)}w^2\kappa(-1/w)\,\mathcal G_w(\xi)\,dw\). <span class="qed">∎</span></p></details>
+<details class="proof"><summary>Proof (after Viazovska, Prop. 1)</summary><p>Assume \(\int_p|\kappa(z)|\,(\operatorname{Im}z)^{-4}\,|dz|&lt;\infty\). Since \(\int_{\mathbb R^8}|\mathcal G_z(x)|\,dx=(\operatorname{Im}z)^{-4}\), Fubini’s theorem lets the Fourier integral over \(x\) pass inside the path integral, and §5.1 gives \(\widehat{\mathcal G_z}(\xi)=z^{-4}\mathcal G_{-1/z}(\xi)\). So \(\widehat f(\xi)=\int_p\kappa(z)\,z^{-4}\mathcal G_{-1/z}(\xi)\,dz\). Substituting \(w=-1/z\), so that \(dz=dw/w^2\) and \(z^{-4}=w^4\), turns this into \(\int_{S(p)}w^2\kappa(-1/w)\,\mathcal G_w(\xi)\,dw\). <span class="qed">∎</span></p></details>
 <p>Which kernels keep the shifted superposition an eigenfunction is, in Cohn’s words, “not at all obvious, and it’s the heart of her paper”.<a class="chip" data-term="src-Cohn">Cohn</a> For the \(+1\) eigenfunction Viazovska uses \(\phi_0=(E_2E_4-E_6)^2/\Delta\) (<a class="term" data-term="phi0">card</a>), a weakly holomorphic <a class="term" data-term="quasimodular">quasimodular</a> form of weight 0 and depth 2. The proof uses its transformation law under \(S\), which follows from the \(E_2\) law \(E_2(-1/z)=z^2E_2(z)-\frac{6i}{\pi}z\):<a class="chip" data-term="src-V">V</a></p>
 <div data-v="29" class="eq">\[\phi_0\Big(\frac{-1}{z}\Big)=\phi_0(z)-\frac{12i}{\pi}\,\frac1z\,\phi_{-2}(z)-\frac{36}{\pi^2}\,\frac1{z^2}\,\phi_{-4}(z),\]</div>
 <p>where \(\phi_{-4}=E_4^2/\Delta\) and \(\phi_{-2}=E_4(E_2E_4-E_6)/\Delta\). (This \(\phi_{-2}\) is quasimodular. Viazovska also has a modular form \(\varphi_{-2}=-E_4E_6/\Delta\), distinguished from it only by the glyph; this page calls that one \(m_{-2}\).)</p>
-<details class="proof"><summary>Derivation of (V29) from the \(E_2\) law</summary>
+<details class="proof"><summary>Derivation of (V29) from the \(E_2\) law (my own)</summary>
 <p>Expand the square: \(\phi_0=m_{-4} E_2^2+2m_{-2} E_2+m_0\) with \(m_{-4}=E_4^2/\Delta\), \(m_{-2}=-E_4E_6/\Delta\) and \(m_0=E_6^2/\Delta\). These contain no \(E_2\): they are weakly holomorphic modular forms of weights \(-4\), \(-2\) and \(0\), Viazovska’s (V24), (V23) and the term \(j-1728\) of (V28). Hence \(m_{-4}(-1/z)=z^{-4}m_{-4}(z)\), \(m_{-2}(-1/z)=z^{-2}m_{-2}(z)\) and \(m_0(-1/z)=m_0(z)\). Insert \(E_2(-1/z)=z^2\big(E_2-\frac{6i}{\pi z}\big)\):</p>
 <div class="eq">\[\begin{aligned}\phi_0(-1/z)&amp;=m_{-4}\Big(E_2-\tfrac{6i}{\pi z}\Big)^2+2m_{-2}\Big(E_2-\tfrac{6i}{\pi z}\Big)+m_0\\&amp;=\phi_0-\tfrac{12i}{\pi z}\,(m_{-4} E_2+m_{-2})-\tfrac{36}{\pi^2z^2}\,m_{-4} .\end{aligned}\]</div>
 <p>So \(\phi_{-4}=m_{-4}\) and \(\phi_{-2}=m_{-4} E_2+m_{-2}\), as in (V26)–(V27). If \(\phi_0\) had no \(E_2\) in it, both correction terms would be absent. <span class="qed">∎</span></p>
@@ -345,7 +346,7 @@
 <p><span class="hd">Theorem 9</span> (Viazovska).<a class="chip" data-term="src-V">V</a> <span class="st">For \(r&gt;\sqrt2\) put</span></p>
 <div class="eq">\[\begin{aligned}a(r)&amp;=4i\sin^2\!\big(\tfrac{\pi r^2}{2}\big)\int_0^\infty t^2\phi_0\!\big(\tfrac it\big)e^{-\pi r^2t}\,dt,\\ b(r)&amp;=4i\sin^2\!\big(\tfrac{\pi r^2}{2}\big)\int_0^\infty \psi_I(it)\,e^{-\pi r^2t}\,dt .\end{aligned}\]</div>
 <p><span class="st">Here \(\phi_0=(E_2E_4-E_6)^2/\Delta\) and \(\psi_I=128\,\theta_{01}^4(2\theta_{00}^8+\theta_{00}^4\theta_{10}^4+2\theta_{10}^8)/(\theta_{00}\theta_{10})^8\) (<a class="term" data-term="psiI">card</a>, §5.5). Both functions extend to radial Schwartz functions on \(\mathbb R^8\), and \(\widehat a=a\), \(\widehat b=-b\).</span></p>
-<details class="proof"><summary>Proof idea for \(a\) (for \(b\), see §5.5)</summary>
+<details class="proof"><summary>Proof idea for \(a\) (after Viazovska, Props 1 and 2; for \(b\), see §5.5)</summary>
 <p>Write \(\Phi(z)=z^2\phi_0(-1/z)\). Substituting \(t=z/i\) turns the definition of \(a\) into the paper’s (V37):</p>
 <div data-v="37" class="eq">\[a(r)=-4\sin^2\!\big(\tfrac{\pi r^2}{2}\big)\int_0^{i\infty}\Phi(z)\,e^{\pi ir^2z}\,dz\qquad(r&gt;\sqrt2).\]</div>
 <p>The idea is to rewrite this as a superposition of Gaussians along paths that \(S\) permutes, in three moves:</p>
@@ -375,7 +376,7 @@
 </details>
 </div>
 <p>The idea of the proof: by (V37), \(a\) is \(\sin^2(\pi r^2/2)\) times a superposition along the imaginary axis whose kernel is proportional to \(\Phi(z)=z^2\phi_0(-1/z)\). By the identity in the second bullet above, multiplying by \(\sin^2(\pi r^2/2)\) replaces this kernel by its second difference \(\Phi(z+1)-2\Phi(z)+\Phi(z-1)\), on shifted paths. By (V29), \(\Phi\) is a polynomial of degree 2 in \(z\) with 1-periodic coefficients; the correction terms, which come from \(E_2\), are its terms of degree 1 and 0. A second difference removes those and turns \(z^2\phi_0(z)\) into \(2\phi_0(z)\). If \(\phi_0\) contained \(E_2^3\), \(\Phi\) would have a further term \(z^{-1}\cdot(\text{periodic})\), which survives. That is why \(\phi_0\) may contain \(E_2\) at most squared.<a class="chip mine" data-term="src-mine">mine</a></p>
-<p>The sign of \(b\) is the one used in Viazovska’s (V58)–(V62) and her Theorem 4. Her definition (V52) and Proposition 6 (V53) give \(-b\): the sign changes silently in the first line of the proof of her Proposition 7.<a class="chip ok" data-term="src-check">checked</a></p>
+<p>The sign of \(b\) is the one used in Viazovska’s (V58)–(V62) and her Theorem 4. Her definition (V52) and Proposition 6 (V53) give \(-b\): the sign changes silently in the first line of the proof of her Proposition 7.<a class="chip ok" data-term="src-check">checked</a></p> <!-- decisions.md: corrected slips in the paper. -->
 <p>Up to constants, \(a\) and \(b\) are the two <a class="term" data-term="PQ">eigen-parts</a> \(P\) and \(Q\) of the magic function from §3: \(P=\frac{\pi i}{8640}a\) and \(Q=-\frac{i}{240\pi}b\), so \(g=P-Q\) and \(\widehat g=P+Q\) (§6.2).</p>
 
 <h3 id="s5-ends"><span class="n">5.4</span>Repairing \(r=0\) and \(r=\sqrt2\): the growth of the kernel</h3>
@@ -438,7 +439,7 @@
 <p>Here \(518400=720^2\), and the \(q\)-series starts \(518400q+31104000q^2+\cdots\), matching (V34). The two-fraction expression (V46) for \(\psi_I\) collapses to the single fraction above by <a class="term" data-term="jacobi">Jacobi’s identity</a>. One more form shows the growth at \(t\to\infty\) directly:<a class="chip ok" data-term="src-check">checked</a></p>
 <div class="eq">\[\begin{aligned}t^2\phi_0\big(\tfrac it\big)&amp;=\frac{\big(t\,(E_2E_4-E_6)(it)-\tfrac{6}{\pi}E_4(it)\big)^2}{\Delta(it)}\\&amp;=\frac{36}{\pi^2}e^{2\pi t}-\frac{8640}{\pi}t+\frac{18144}{\pi^2}+O(t^2e^{-2\pi t}).\end{aligned}\]</div>
 
-<h3 id="s6-all"><span class="n">6.3</span>A version valid for every \(r\)</h3>
+<h3 id="s6-all"><span class="n">6.3</span>A version valid for every \(r\)</h3> <!-- decisions.md: one kernel notation, k∓; the paper's A and B only through a dictionary. -->
 <p>The integral for \(g\) diverges for \(r\le\sqrt2\), for the reason of §5.4: \(k_-\) grows like a multiple of \(e^{2\pi t}\). This is the mechanism of §5.4, now applied to \(g\) and \(\widehat g\). The expansions there (and \(\psi_I(it)=e^{2\pi t}+144+\cdots\)) give the non-decaying parts of the two kernels:<a class="chip" data-term="src-V">V</a></p>
 <div class="eq">\[k_-^\infty(t)=4t-\frac{54}{5\pi}-\frac{e^{2\pi t}}{30\pi},\qquad k_+^\infty(t)=4t-\frac{6}{\pi}.\]</div>
 <p>In \(k_+\) the \(e^{2\pi t}\) terms of the \(\phi_0\) part and the \(\psi_I\) part cancel. Each \(k_\mp-k_\mp^\infty\) decays like \(e^{-\pi t}\): it is \(\pm\frac{256}{3\pi}e^{-\pi t}+O(t^2e^{-2\pi t})\), from the \(-5120\,q^{1/2}\) in \(\psi_I(it)\). It is also bounded near \(t=0\), where \(k_\mp\) itself vanishes faster than any power of \(t\). So the remainder integrals below converge for every \(r\ge0\) and are analytic in \(r^2\) for \(r^2&gt;-1\), and the non-decaying parts have elementary Laplace transforms. For \(r&gt;\sqrt2\) this rewrites the box term by term, and as for (V38) in §5.4, analyticity in \(r^2\) extends the formulas to all \(r\ge0\):<a class="chip ok" data-term="src-check">checked</a></p>
@@ -447,14 +448,14 @@
 <div class="eq">\[g(r)=1-\frac{27}{10}\,r^2+O(r^4),\qquad \widehat g(r)=1-\frac32\,r^2+O(r^4)\qquad(r\to0),\]</div>
 <p>so \(g(0)=\widehat g(0)=1\), which is condition (iii) of Theorem 3. At \(r=\sqrt2\), \(g\) has a simple zero with \(g'(\sqrt2)=-\sqrt2/60\), from the pole \(-\frac1{30\pi^2(r^2-2)}\) in its bracket, while \(\widehat g\), whose bracket has no pole there, keeps a double zero.</p>
 <p>Cohn and Miller conjectured the Taylor coefficients \(-\frac{27}{10}\) and \(-\frac32\) from numerical approximations of the magic functions; their paper appeared on arXiv the day after Viazovska’s. Cohn writes that this behaviour “went unexplained until the exact formulas for the magic functions were discovered”.<a class="chip" data-term="src-Cohn">Cohn</a> Here the coefficients come from the constant terms \(504\) of \(E_4^2/\Delta\) and \(144\) of \(\psi_I\): \(\frac{54}{5}=\frac{504+144}{60}\) and \(6=\frac{504-144}{60}\).<a class="chip mine" data-term="src-mine">mine</a></p>
-<details class="proof"><summary>Proof</summary>
+<details class="proof"><summary>Proof (after Viazovska, Props 4 and 8; the \(r^2\) coefficients are my own)</summary>
 <p><b>At \(r=0\).</b> \(\sin^2(\pi r^2/2)=\frac{\pi^2r^4}{4}\big(1+O(r^4)\big)\). The bracket for \(g\) is \(\frac{4}{\pi^2r^4}-\frac{54}{5\pi^2r^2}+O(1)\), where the \(O(1)\) collects \(-\frac{1}{30\pi^2(r^2-2)}\) and the remainder integral. Multiplying, \(g(r)=1-\frac{27}{10}r^2+O(r^4)\). In the same way \(\widehat g(r)=1-\frac32r^2+O(r^4)\). In particular \(g(0)=\widehat g(0)=1\).</p>
 <p><b>At \(r=\sqrt2\).</b> \(\sin^2(\pi r^2/2)=\sin^2\big(\pi(r^2-2)/2\big)=(r^2-2)^2\,\sigma(r)\), with \(\sigma\) smooth and \(\sigma(\sqrt2)=\pi^2/4\). The bracket for \(g\) is \(-\frac{1}{30\pi^2(r^2-2)}+R(r)\), with \(R\) smooth near \(\sqrt2\). Hence</p>
 <div class="eq">\[g(r)=-\frac{\sigma(r)}{30\pi^2}\,(r^2-2)+\sigma(r)\,(r^2-2)^2R(r),\]</div>
 <p>so \(g(\sqrt2)=0\) and \(g'(\sqrt2)=-\frac{\sigma(\sqrt2)}{30\pi^2}\cdot2\sqrt2=-\frac{\sqrt2}{60}\). For \(\widehat g\) the bracket has no pole at \(\sqrt2\), so \(\widehat g(r)=\sigma(r)(r^2-2)^2\widehat R(r)\): a double zero.</p>
 </details>
 
-<div class="note"><b>A small erratum.</b><a class="chip ok" data-term="src-check">checked</a> The caption of the paper’s Figure 2 gives the linear asymptote of \(B=\frac{2160}{\pi}k_+\) as \(\frac{8640}{\pi}t-\frac{23328}{\pi^2}\). The correct constant is \(-\frac{12960}{\pi^2}\), as in Viazovska’s own large-\(t\) expansion of \(B\) on p. 22 (her \(B^{(6)}_\infty\)); \(23328\) is \(A\)’s constant. Numerically, \(B(3)-\big(\frac{8640\cdot3}{\pi}-\frac{12960}{\pi^2}\big)\approx-1.5\), whereas with \(23328\) the difference would be about \(1050\).</div>
+<div class="note"><b>A small erratum.</b><a class="chip ok" data-term="src-check">checked</a> The caption of the paper’s Figure 2 gives the linear asymptote of \(B=\frac{2160}{\pi}k_+\) as \(\frac{8640}{\pi}t-\frac{23328}{\pi^2}\). The correct constant is \(-\frac{12960}{\pi^2}\), as in Viazovska’s own large-\(t\) expansion of \(B\) on p. 22 (her \(B^{(6)}_\infty\)); \(23328\) is \(A\)’s constant. Numerically, \(B(3)-\big(\frac{8640\cdot3}{\pi}-\frac{12960}{\pi^2}\big)\approx-1.5\), whereas with \(23328\) the difference would be about \(1050\).</div> <!-- decisions.md: corrected slips in the paper. -->
 
 <h3 id="s6-plot"><span class="n">6.4</span>What it looks like</h3>
 <div class="widget" id="w-g">
@@ -479,7 +480,7 @@
 
 <!-- ============================================================ 7 -->
 <section id="s7">
-<h2><span class="n">7</span>The two inequalities</h2>
+<h2><span class="n">7</span>The two inequalities</h2> <!-- decisions.md: §7 states the problem once, then gives all three proofs briefly. -->
 <h3 id="s7-what"><span class="n">7.1</span>What remains</h3>
 <p>Everything so far is exact algebra and contour shifting. It proves that \(g\) is a radial Schwartz function with \(g(0)=\widehat g(0)=1\) and the zeros required by Proposition 4. The sign conditions reduce to two statements about the kernels \(k_\mp\) of §6.2, functions of one variable:<a class="chip" data-term="src-V">V</a></p>
 <div class="eq">\[\begin{aligned}k_-(t)&amp;=-\tfrac{\pi}{2160}\,t^2\phi_0\big(\tfrac it\big)-\tfrac{1}{60\pi}\,\psi_I(it)&lt;0,\\ k_+(t)&amp;=-\tfrac{\pi}{2160}\,t^2\phi_0\big(\tfrac it\big)+\tfrac{1}{60\pi}\,\psi_I(it)&gt;0\end{aligned}\qquad\text{for all }t&gt;0.\]</div>
@@ -489,7 +490,7 @@
   <li><b>\(\widehat g\).</b> Likewise \(\widehat g(r)=\sin^2(\frac{\pi r^2}{2})\int_0^\infty k_+(t)e^{-\pi r^2t}dt\ge0\). This integral converges for every \(r&gt;0\), because \(k_+\) has no \(e^{2\pi t}\) term (§6.3), and \(\widehat g(0)=1\). This is condition (ii).</li>
 </ul>
 <p>(The subtracted formulas of §6.3 do not help here: they split \(g\) into a rational part and a remainder integral, and the rational part changes sign with \(r\).)</p>
-<h3 id="s7-ratio"><span class="n">7.2</span>One easy inequality, one hard</h3>
+<h3 id="s7-ratio"><span class="n">7.2</span>One easy inequality, one hard</h3> <!-- decisions.md: §7.2 stays before §7.3. -->
 <p>To decide the signs, write both kernels in terms of \(\Delta\) and two functions that are positive on the imaginary axis:<a class="chip" data-term="src-L">Lee</a></p>
 <div class="eq">\[\begin{aligned}F&amp;=(E_2E_4-E_6)^2=\Delta\,\phi_0,\\ G&amp;=\theta_{10}^{12}\big(2\theta_{10}^8+5\theta_{10}^4\theta_{01}^4+5\theta_{01}^8\big).\end{aligned}\]</div>
 <p>The \(S\)-laws of the theta functions and <a class="term" data-term="jacobi">Jacobi’s identity</a> give \(\psi_I(it)=t^2G(i/t)/\big(2\Delta(i/t)\big)\).<a class="chip ok" data-term="src-check">checked</a> Hence, with \(y=1/t\),</p>
@@ -565,7 +566,7 @@
 
 <!-- ============================================================ 9 -->
 <section id="s9">
-<h2><span class="n">9</span>Sources</h2>
+<h2><span class="n">9</span>Sources</h2> <!-- decisions.md: source cards say whether each work is peer-reviewed. -->
 <ul class="refs">
   <li><a class="term" data-term="src-V">Viazovska</a>, <i>The sphere packing problem in dimension 8</i>, Ann. of Math. 185 (2017) 991–1015. <a href="https://arxiv.org/abs/1603.04246">arXiv:1603.04246</a></li>
   <li><a class="term" data-term="src-CE">Cohn and Elkies</a>, <i>New upper bounds on sphere packings I</i>, Ann. of Math. 157 (2003) 689–714. <a href="https://arxiv.org/abs/math/0110009">arXiv:math/0110009</a></li>
@@ -577,9 +578,9 @@
   <li><a class="term" data-term="src-CdLS">Cohn, de Laat and Salmon</a>, <i>Three-point bounds for sphere packing</i> (2022). <a href="https://arxiv.org/abs/2206.15373">arXiv:2206.15373</a> (Existence of optimal functions, Proposition A.1.)</li>
   <li><a class="term" data-term="src-Cohn22">H. Cohn</a>, <i>The work of Maryna Viazovska</i> (Fields Medal laudatio), Proceedings of the ICM 2022. <a href="https://arxiv.org/abs/2207.06913">arXiv:2207.06913</a></li>
   <li>H. Cohn, <i>A conceptual breakthrough in sphere packing</i>, Notices AMS 64 (2017) 102–115. <a href="https://arxiv.org/abs/1611.01685">arXiv:1611.01685</a> An expository account.</li>
-  <li><a class="term" data-term="src-std">Textbooks</a>: Serre, <i>A Course in Arithmetic</i>, Ch. VII (modular forms, valence formula, \(\theta_{E_8}=E_4\)); Zagier, <i>Elliptic modular forms and their applications</i> (in <i>The 1-2-3 of Modular Forms</i>); Stein and Shakarchi, <i>Complex Analysis</i> (Jensen’s formula, theta functions) and <i>Fourier Analysis</i>.</li>
+  <li><a class="term" data-term="src-std">Textbooks</a>: Serre, <i>A Course in Arithmetic</i>, Ch. VII (modular forms, valence formula, \(\theta_{E_8}=E_4\)); Zagier, <i>Elliptic modular forms and their applications</i> (in <i>The 1-2-3 of Modular Forms</i>); Stein and Shakarchi, <i>Complex Analysis</i> (Jensen’s formula, theta functions) and <i>Fourier Analysis</i>; Milne, <i>Modular Functions and Modular Forms</i> (course notes, v1.31, 2017; <a href="https://www.jmilne.org/math/CourseNotes/MF.pdf">jmilne.org</a>).</li>
 </ul>
-<p class="meta">Source and verification scripts: <a href="https://github.com/kclisp/kclisp.github.io/tree/main/sphere-packing-8">github.com/kclisp/kclisp.github.io</a>. Text and figures are licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, code under the MIT License; quotations from the works cited are not covered.</p>
+<p class="meta">Source and verification scripts: <a href="https://github.com/kclisp/kclisp.github.io/tree/main/sphere-packing-8">github.com/kclisp/kclisp.github.io</a>. Text and figures are licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, code under the MIT License; quotations from the works cited are not covered.</p> <!-- ../decisions.md (repository): licence. -->
 </section>
 </main>
 
@@ -590,7 +591,7 @@
 </div>
 <div id="pop" hidden></div>
 
-<!-- ============================================================ cards -->
+<!-- ============================================================ cards --> <!-- decisions.md: definitions, cited statements and equations open as cards; references to other works stay plain text. -->
 <template id="card-packing" data-title="Sphere packing" data-kind="Definition" data-wp="Sphere_packing">
   <p>A set of centres \(X\subset\mathbb R^d\) with \(|x-y|\ge 2r_0\) for distinct \(x,y\in X\), together with the open balls \(B(x,r_0)\), \(x\in X\), which are then pairwise disjoint. Only the ratio of radius to spacing matters. Viazovska uses \(r_0=1\); §2 uses \(r_0=\frac12\).</p>
   <div class="more"><p class="more-h">Examples</p><p>A <a class="term" data-term="lattice">lattice packing</a> takes \(X\) to be a lattice. A periodic packing takes \(X\) to be a finite union of translates of a lattice. In dimension 3, uncountably many non-lattice packings are as dense as the best lattice packing.</p></div>
@@ -630,7 +631,7 @@
   <div class="more"><p class="more-h">More</p><p>The 240 minimal vectors form the root system \(E_8\), which gives the lattice its name. The number of vectors with \(|\ell|^2=2m\) is \(240\,\sigma_3(m)\) (Proposition 8 in §4.5). The \(E_8\) packing uses balls of radius \(\sqrt2/2\), and each ball touches 240 others.</p></div>
 </template>
 
-<template id="card-fourier" data-title="Fourier transform" data-kind="Definition" data-wp="Fourier_transform">
+<template id="card-fourier" data-title="Fourier transform" data-kind="Definition" data-wp="Fourier_transform"> <!-- decisions.md: Fourier background goes on a separate, general page. -->
   <p>For \(f\in L^1(\mathbb R^d)\): \(\widehat f(\xi)=\int f(x)\,e^{-2\pi i x\cdot\xi}\,dx\). With this normalisation:</p>
   <ul>
     <li>\(e^{-\pi|x|^2}\) is its own transform;</li>
@@ -661,14 +662,14 @@
   <p>For \(\operatorname{Re}a&gt;0\), the transform of \(e^{-\pi a|x|^2}\) on \(\mathbb R^d\) is \(a^{-d/2}e^{-\pi|\xi|^2/a}\) (principal branch). With \(a=-iz\), \(z\in\mathbb H\), and \(\mathcal G_z(x)=e^{\pi i|x|^2z}\):</p>
   <div class="eq">\[\widehat{\mathcal G_z}=(-iz)^{-d/2}\,\mathcal G_{-1/z},\]</div>
   <p>which for \(d=8\) is \(z^{-4}\mathcal G_{-1/z}\).</p>
-  <div class="more"><p class="more-h">Proof</p><p>For \(a&gt;0\), separate variables and complete the square in each one-dimensional integral. Both sides are holomorphic in \(a\) on \(\operatorname{Re}a&gt;0\), so they agree there. For \(d=8\), \((-i)^{-4}=1\).</p></div>
+  <div class="more"><p class="more-h">Proof (after Cohn (2017), Sec. 6)</p><p>For \(a&gt;0\), separate variables and complete the square in each one-dimensional integral. Both sides are holomorphic in \(a\) on \(\operatorname{Re}a&gt;0\), so they agree there. For \(d=8\), \((-i)^{-4}=1\).</p></div>
 
 </template>
 
 <template id="card-poisson" data-title="Poisson summation" data-kind="Theorem" data-wp="Poisson_summation_formula">
   <p>For a lattice \(\Lambda\subset\mathbb R^d\) and \(f\) Schwartz (or <a class="term" data-term="admissible">admissible</a>):</p>
   <div class="eq">\[\sum_{\ell\in\Lambda}f(\ell+v)=\frac1{\mathrm{covol}\,\Lambda}\sum_{\xi\in\Lambda^*}\widehat f(\xi)\,e^{2\pi i\xi\cdot v}.\]</div>
-  <div class="more"><p class="more-h">Proof idea</p><p>\(F(v)=\sum_\ell f(v+\ell)\) is \(\Lambda\)-periodic. Its Fourier coefficient at \(\xi\in\Lambda^*\) is \(\frac1{\mathrm{covol}}\int_{\mathbb R^d/\Lambda}F(v)e^{-2\pi i\xi\cdot v}dv=\widehat f(\xi)/\mathrm{covol}\): unfold the sum over \(\ell\) into an integral over \(\mathbb R^d\). Summing the Fourier series of \(F\) gives the formula.</p></div>
+  <div class="more"><p class="more-h">Proof idea (after Cohn (2017), Sec. 4)</p><p>\(F(v)=\sum_\ell f(v+\ell)\) is \(\Lambda\)-periodic. Its Fourier coefficient at \(\xi\in\Lambda^*\) is \(\frac1{\mathrm{covol}}\int_{\mathbb R^d/\Lambda}F(v)e^{-2\pi i\xi\cdot v}dv=\widehat f(\xi)/\mathrm{covol}\): unfold the sum over \(\ell\) into an integral over \(\mathbb R^d\). Summing the Fourier series of \(F\) gives the formula.</p></div>
 
 </template>
 
@@ -821,7 +822,7 @@
   <p>For nonzero \(f\in M_k(\mathrm{SL}_2(\mathbb Z))\):</p>
   <div class="eq">\[\operatorname{ord}_\infty f+\tfrac12\operatorname{ord}_i f+\tfrac13\operatorname{ord}_\rho f+\sum_{p\ne i,\rho}\operatorname{ord}_p f=\frac{k}{12},\]</div>
   <p>where the sum runs over the other points of \(\mathcal F\) modulo boundary identifications.</p>
-  <div class="more"><p class="more-h">Proof idea and consequences</p><p>Integrate \(f'/f\) around \(\partial\mathcal F\), truncated at large height and with small arcs around \(i,\rho,\rho+1\). Consequences:</p>
+  <div class="more"><p class="more-h">Proof idea (after Zagier, Sec. 1.3, Prop. 2) and consequences</p><p>Integrate \(f'/f\) around \(\partial\mathcal F\), truncated at large height and with small arcs around \(i,\rho,\rho+1\). Consequences:</p>
   <ul>
     <li>\(M_k=0\) for \(k&lt;0\);</li>
     <li>\(\dim M_k=\lfloor k/12\rfloor+1\) for even \(k\ge0\) with \(k\not\equiv2\pmod{12}\), and \(\lfloor k/12\rfloor\) if \(k\equiv2\pmod{12}\);</li>
@@ -950,7 +951,7 @@
 </template>
 <template id="card-jacobi" data-title="Jacobi’s identity" data-kind="Theorem" data-wp="Theta_function#Jacobi_identities">
   <p>\(\theta_{00}^4=\theta_{01}^4+\theta_{10}^4\) on \(\mathbb H\).</p>
-  <p><i>Proof from the small spaces of §4.4.</i> The fourth powers transform by</p>
+  <p><i>Proof from the small spaces of §4.4 (idea after Zagier, Sec. 3.1; the details are my own).</i> The fourth powers transform by</p>
   <div class="eq">\[\begin{aligned}z\mapsto z+1&amp;:\quad \theta_{00}^4\mapsto\theta_{01}^4,\ \ \theta_{01}^4\mapsto\theta_{00}^4,\\ &amp;\phantom{:}\quad\theta_{10}^4\mapsto-\theta_{10}^4,\\ z\mapsto -1/z&amp;:\quad \theta_{00}^4\mapsto-z^2\theta_{00}^4,\ \ \theta_{01}^4\mapsto-z^2\theta_{10}^4,\\ &amp;\phantom{:}\quad\theta_{10}^4\mapsto-z^2\theta_{01}^4.\end{aligned}\]</div>
   <p>Let \(f=\theta_{01}^4+\theta_{10}^4-\theta_{00}^4\). Then:</p>
   <ul>
@@ -996,13 +997,13 @@
   <p>An <i>elliptic curve</i> over \(\mathbb C\) can be described in two equivalent ways. One is a torus \(\mathbb C/L\). The other is a cubic curve \(y^2=4x^3-ax-b\) whose cubic has distinct roots, together with one point at infinity. An <i>elliptic function</i> for \(L\) is a meromorphic function on \(\mathbb C/L\), i.e. a doubly periodic meromorphic function on \(\mathbb C\). The basic one is \(\wp_L(u)=u^{-2}+\sum_{\omega\ne0}\big((u-\omega)^{-2}-\omega^{-2}\big)\).</p>
   <div class="more">
   <p class="more-h">Tori up to biholomorphism</p>
-  <p>A lattice \(L\) gives a torus \(\mathbb C/L\): a parallelogram with opposite sides glued, or the plane with points identified when they differ by a lattice vector. Topologically all these tori are the same. What distinguishes them is their complex structure: which maps between them count as holomorphic. The tori \(\mathbb C/L\) and \(\mathbb C/L'\) are biholomorphic exactly when \(L'=\lambda L\) for some \(\lambda\in\mathbb C^\times\), so \(\mathcal F\) (with boundary points identified) also classifies the tori.<a class="chip" data-term="src-std">std</a></p>
-  <p><i>Proof.</i> Multiplication by \(\lambda\) induces a biholomorphism \(\mathbb C/L\to\mathbb C/\lambda L\). Conversely, let \(\varphi:\mathbb C/L\to\mathbb C/L'\) be a biholomorphism, composed with a translation so that \(\varphi(0)=0\). Both tori carry the local coordinates inherited from \(\mathbb C\), and any two of these differ by a translation. So the derivative of \(\varphi\) in these coordinates does not depend on which ones are used: it is a holomorphic function \(\varphi'\) on \(\mathbb C/L\). The torus is compact (the image of a closed parallelogram), so \(|\varphi'|\) attains a maximum, and \(\varphi'\) is a constant \(\lambda\) by the maximum modulus principle. The map \(u\mapsto\varphi(u\bmod L)-\lambda u\bmod L'\) from \(\mathbb C\) to \(\mathbb C/L'\) then has derivative 0, so it is constant, equal to its value 0 at \(u=0\). Hence \(\varphi(u\bmod L)=\lambda u\bmod L'\), which is well defined only if \(\lambda L\subseteq L'\). The same argument for \(\varphi^{-1}\), whose derivative is \(1/\lambda\), gives \(\lambda^{-1}L'\subseteq L\). So \(L'=\lambda L\). <span class="qed">∎</span></p>
+  <p>A lattice \(L\) gives a torus \(\mathbb C/L\): a parallelogram with opposite sides glued, or the plane with points identified when they differ by a lattice vector. Topologically all these tori are the same. What distinguishes them is their complex structure: which maps between them count as holomorphic. The tori \(\mathbb C/L\) and \(\mathbb C/L'\) are biholomorphic exactly when \(L'=\lambda L\) for some \(\lambda\in\mathbb C^\times\), so \(\mathcal F\) (with boundary points identified) also classifies the tori.</p>
+  <p><i>Proof (after Milne, Prop. 3.3 and Cor. 3.5).</i> Multiplication by \(\lambda\) induces a biholomorphism \(\mathbb C/L\to\mathbb C/\lambda L\). Conversely, let \(\varphi:\mathbb C/L\to\mathbb C/L'\) be a biholomorphism, composed with a translation so that \(\varphi(0)=0\). Both tori carry the local coordinates inherited from \(\mathbb C\), and any two of these differ by a translation. So the derivative of \(\varphi\) in these coordinates does not depend on which ones are used: it is a holomorphic function \(\varphi'\) on \(\mathbb C/L\). The torus is compact (the image of a closed parallelogram), so \(|\varphi'|\) attains a maximum, and \(\varphi'\) is a constant \(\lambda\) by the maximum modulus principle. The map \(u\mapsto\varphi(u\bmod L)-\lambda u\bmod L'\) from \(\mathbb C\) to \(\mathbb C/L'\) then has derivative 0, so it is constant, equal to its value 0 at \(u=0\). Hence \(\varphi(u\bmod L)=\lambda u\bmod L'\), which is well defined only if \(\lambda L\subseteq L'\). The same argument for \(\varphi^{-1}\), whose derivative is \(1/\lambda\), gives \(\lambda^{-1}L'\subseteq L\). So \(L'=\lambda L\). <span class="qed">∎</span></p>
   <p class="more-h">Torus to cubic</p>
   <p>Each torus is also a plane cubic. Weierstrass’s \(\wp\)-function,</p>
   <div class="eq">\[\wp(u)=\frac1{u^2}+\sum_{\omega\in L,\ \omega\ne0}\Big(\frac1{(u-\omega)^2}-\frac1{\omega^2}\Big),\]</div>
-  <p>is \(L\)-periodic, and \(u\mapsto(\wp(u),\wp'(u))\) maps \(\mathbb C/L\) bijectively onto the curve \(y^2=4x^3-g_2x-g_3\), with \(0\) going to its point at infinity. Here \(g_2=60\,G_4(L)\) and \(g_3=140\,G_6(L)\).<a class="chip" data-term="src-std">std</a></p>
-  <p><i>Proof.</i> The sum converges absolutely and locally uniformly off \(L\), since its terms are \(O(|\omega|^{-3})\). Replacing \(\omega\) by \(-\omega\) shows that \(\wp\) is even.</p>
+  <p>is \(L\)-periodic, and \(u\mapsto(\wp(u),\wp'(u))\) maps \(\mathbb C/L\) bijectively onto the curve \(y^2=4x^3-g_2x-g_3\), with \(0\) going to its point at infinity. Here \(g_2=60\,G_4(L)\) and \(g_3=140\,G_6(L)\).</p>
+  <p><i>Proof (after Milne, Props 3.1 and 3.11).</i> The sum converges absolutely and locally uniformly off \(L\), since its terms are \(O(|\omega|^{-3})\). Replacing \(\omega\) by \(-\omega\) shows that \(\wp\) is even.</p>
   <ul>
     <li><i>Periodic.</i> \(\wp'(u)=-2\sum_{\omega\in L}(u-\omega)^{-3}\) is visibly \(L\)-periodic, so \(\wp(u+\omega)-\wp(u)\) is a constant for each \(\omega\in L\). For a basis vector \(\omega\), setting \(u=-\omega/2\) and using evenness shows the constant is 0.</li>
     <li><i>The equation.</i> For small \(u\), \(\frac1{(u-\omega)^2}-\frac1{\omega^2}=\sum_{n\ge1}(n+1)\frac{u^n}{\omega^{n+2}}\). Summed over \(\omega\), odd \(n\) cancel, leaving \(\wp(u)=u^{-2}+3G_4u^2+5G_6u^4+O(u^6)\). Then \(\wp'^2-4\wp^3+60G_4\wp+140G_6=O(u^2)\). The left side is \(L\)-periodic, holomorphic off \(L\), and by this expansion holomorphic at \(L\) too. So it is a holomorphic function on the compact torus, hence constant, and the constant is its value 0 at \(u=0\).</li>
@@ -1044,11 +1045,12 @@
 </template>
 <!-- sources -->
 <template id="card-src-std" data-title="Standard mathematics" data-kind="Source">
-  <p>Textbook material. Good references:</p>
+  <p>Textbook material. A proof on this page names its own source; this chip marks standard statements. Good references:</p>
   <ul>
     <li>Serre, <i>A Course in Arithmetic</i>, Ch. VII: modular group, valence formula, \(\theta_{E_8}=E_4\);</li>
     <li>Zagier, <i>Elliptic modular forms and their applications</i> (in <i>The 1-2-3 of Modular Forms</i>): quasimodular forms, theta series;</li>
-    <li>Stein and Shakarchi, <i>Fourier Analysis</i> and <i>Complex Analysis</i>: Poisson summation, Jensen’s formula, theta functions.</li>
+    <li>Stein and Shakarchi, <i>Fourier Analysis</i> and <i>Complex Analysis</i>: Poisson summation, Jensen’s formula, theta functions;</li>
+    <li>Milne, <i>Modular Functions and Modular Forms</i> (course notes, v1.31, 2017): fundamental domain, lattice functions, elliptic functions.</li>
   </ul>
 </template>
 <template id="card-src-V" data-title="Viazovska (2016)" data-kind="Source">
@@ -1102,8 +1104,8 @@
 <template id="card-src-Cohn22" data-title="Cohn (2022), Fields laudatio" data-kind="Source">
   <p>H. Cohn, <i>The work of Maryna Viazovska</i>, Proceedings of the ICM 2022; <a href="https://arxiv.org/abs/2207.06913">arXiv:2207.06913</a>. On \(d=2\) (Section 7): “There seems to be a magic function for \(d=2\) … no proof is known, but numerical computations agree with the optimal packing density in \(\mathbb R^2\) to over one thousand decimal places … it is unclear what sort of function space might allow a suitable interpolation theory.” On non-radial auxiliary functions: “One might wonder whether non-radial functions could be helpful conceptually even if they are not needed, but so far the answer appears to be no.”</p>
 </template>
-<template id="card-src-check" data-title="Checked by computation" data-kind="Source">
-  <p>Verified by me (Claude) with the Python scripts in the <a href="https://github.com/kclisp/kclisp.github.io/tree/main/sphere-packing-8/scripts"><code>scripts</code> folder</a> of this page’s repository:</p>
+<template id="card-src-check" data-title="Checked by computation" data-kind="Source"> <!-- decisions.md: chips; every "checked" claim is backed by a saved script. -->
+  <p>Checked by me (Claude) with the Python scripts in the <a href="https://github.com/kclisp/kclisp.github.io/tree/main/sphere-packing-8/scripts"><code>scripts</code> folder</a> of this page’s repository. Each script’s output is saved in <a href="https://github.com/kclisp/kclisp.github.io/tree/main/sphere-packing-8/scripts/out"><code>scripts/out</code></a>, headed by the command, the date, the git commit and the script’s SHA-256 hash.</p>
   <ul>
     <li><code>series.py</code> computes the \(q\)-expansions exactly, in rational arithmetic, matches (V32–V34) and (V49–V51), and confirms the identities \(\phi_0=(E_2E_4-E_6)^2/\Delta\), the single-fraction form of \(\psi_I\), and \(\psi_T+\psi_S=\psi_I\) to 38 coefficients.</li>
     <li><code>lee_check.py</code> checks the dictionary between Lee’s \(F,G\) and \(k_\pm\) (including \(\psi_I(it)=t^2G(i/t)/(2\Delta(i/t))\)), the limit and monotonicity of \(F/G\) on a grid, his identities (56), (57) and the formula for \(\partial_{22}L\) exactly through \(q^{19}\), Romik’s three constants, the limits \(F(i/t)/t^{10}\to36/\pi^2\) and \(G(i/t)/t^{10}\to2\), and the counting form of Jacobi’s identity for odd \(n&lt;30\).</li>
@@ -1113,10 +1115,10 @@
     <li><code>elliptic_check.py</code> compares \(g_2=60G_4\) and \(g_3=140G_6\), computed as lattice sums, with \(\frac{4\pi^4}3E_4\) and \(\frac{8\pi^6}{27}E_6\); computes \(j\) from \(g_2,g_3\), from \(E_4^3/\Delta\) and from Legendre’s \(\lambda\), and checks that the \(\lambda\)-formula is invariant under the six substitutions; and evaluates the three special values of the <a class="term" data-term="q-expansion">\(q\)-expansion card</a> to 30 digits.</li>
     <li><code>weil_check.py</code> checks the general formula of the <a class="term" data-term="weil">Weil representation</a>: its action on the Gaussians \(\mathcal G_{z,w}\), the cocycle property of \(J\), and \(\omega(g)\omega(h)f=\omega(gh)f\) for a non-Gaussian \(f\) by direct quadrature.</li>
   </ul>
-  <p>Numerical checks on grids are evidence, not proofs.</p>
+  <p><code>series.py</code>, the identities in <code>lee_check.py</code> and the invariance of the \(\lambda\)-formula in <code>elliptic_check.py</code> are exact. The other checks are numerical: evidence, not proofs.</p>
 </template>
 <template id="card-src-mine" data-title="My own derivation or opinion" data-kind="Source">
-  <p>Arguments and judgements by me (Claude, Opus 5.5) that I did not take from a source. Examples: parts (a) and (c) of Proposition 5 (part (b) is Cohn and Elkies’), the remark that the \(\sin^2\) mechanism stops at depth 2, the role of \(E_2\) in making \(g(0)\neq0\), and the remarks on why inequalities are hard. They are meant to be checkable; treat them with the usual care.</p>
+  <p>Arguments and judgements by me (Claude, Opus 5.5) that I did not take from a source. A proof of my own says so on its label; this chip marks my other arguments and judgements. Examples: the remark that the \(\sin^2\) mechanism stops at depth 2, the role of \(E_2\) in making \(g(0)\neq0\), and the remarks on why inequalities are hard. They are meant to be checkable; treat them with the usual care.</p>
 </template>
 </body>
 </html>

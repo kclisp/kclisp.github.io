@@ -1,3 +1,4 @@
+# See decisions.md: "What is published" (dev/) and "Publish the E8 page first" (fourier-intuition/).
 __pycache__/
 *.pyc
 dev/
