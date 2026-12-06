@@ -1,0 +1,17 @@
+# command: cd scripts && python3 series.py
+# date: 2026-12-06T10:10:21-05:00
+# git commit: ffcfeb45c0dde401f3c44de8a471d5836df3e7e3
+# sha256(series.py): ed0d1b228d70cd3c4f23c11b9aee7b9334bcd0d799316839284c08fbf5eb558d
+# python: 3.14.8
+# exit status: 0
+
+Delta           [0, 1, -24, 252, -1472, 4830]
+phi_-4 (q^-1)   [1, 504, 73764, 2695040, 54755730, 778640256]  matches paper (32): True
+phi_-2 (q^-1)   [0, 720, 203040, 9417600, 223473600, 3566782080]  matches paper (33): True
+phi_0  (q^-1)   [0, 0, 518400, 31104000, 870912000, 15697152000]  matches paper (34): True
+phi0 == (E2E4-E6)^2/Delta: True
+psi_I  (s^-2)   [1, 0, 144, -5120, 70524, -626688, 4265600, -24164352, 119375370]  matches paper (49): True
+psi_T  (s^-2)   [1, 0, 144, 5120, 70524, 626688, 4265600, 24164352, 119375370]  matches paper (50): True
+psi_S  (s^0)    [0, -10240, 0, -1253376, 0, -48328704, 0, -1059078144, 0]  matches paper (51): True
+psi_I single-fraction form == psi_I: True
+psi_T + psi_S == psi_I: True

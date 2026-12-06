@@ -1,0 +1,25 @@
+# command: cd scripts && python3 elliptic_check.py
+# date: 2026-12-06T10:10:43-05:00
+# git commit: ffcfeb45c0dde401f3c44de8a471d5836df3e7e3
+# sha256(elliptic_check.py): ea45c46db2ba781faaa056a7a9bc064b070af5b952d1189c4beda870a3cc1dd0
+# python: 3.14.8
+# exit status: 0
+
+1. lattice sums vs Eisenstein series
+   z=(0.3 + 1.1j)  |G_4 - 2 zeta(4) E_4| = 1.15e-41   |g2 - formula| = 3.67e-40   (g2 = (120.057921118 + 29.3702074073j))
+   z=(0.3 + 1.1j)  |G_6 - 2 zeta(6) E_6| = 5.74e-41   |g3 - formula| = 1.06e-38   (g3 = (332.831050925 - 133.245704895j))
+   z=(-0.45 + 0.9j)  |G_4 - 2 zeta(4) E_4| = 3.63e-41   |g2 - formula| = 2.6e-39   (g2 = (28.8662871389 - 31.7269014599j))
+   z=(-0.45 + 0.9j)  |G_6 - 2 zeta(6) E_6| = 2.84e-40   |g3 - formula| = 4.81e-38   (g3 = (716.719999334 + 122.368401731j))
+   z=(0.0 + 1.0j)  |G_4 - 2 zeta(4) E_4| = 4.59e-41   |g2 - formula| = 5.88e-39   (g2 = (189.072720129 - 1.57646077237e-44j))
+   z=(0.0 + 1.0j)  |G_6 - 2 zeta(6) E_6| = 3.36e-41   |g3 - formula| = 4.7e-39   (g3 = (-1.83824178803e-39 - 3.50837786906e-45j))
+2. j from g2, g3; from E4^3/Delta; from lambda
+   z=(0.3 + 1.1j)  j = (356.6479117587322428343082 - 781.1038124900531291167333j)
+      |j(g2,g3) - j| = 1.24e-37   |j(lambda) - j| = 1.21e-37
+   z=(-0.45 + 0.9j)  j = (9.067931387568359572411292 + 2.844941206557773541956623j)
+      |j(g2,g3) - j| = 1.54e-39   |j(lambda) - j| = 2.69e-39
+   invariance under the six substitutions: True
+3. special values (30 digits)
+   sum s5(n) e^{-2pi n} - 1/504     = 4.48e-44
+   sum s3(n)(-e^{-pi sqrt3})^n + 1/240 = 0.0
+   sum s1(n) e^{-2pi n} - (1/24 - 1/(8pi)) = -5.61e-43
+   all three below 1e-30: True

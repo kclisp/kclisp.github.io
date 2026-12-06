@@ -1,0 +1,24 @@
+# command: cd scripts && python3 weil_check.py
+# date: 2026-12-06T10:10:36-05:00
+# git commit: ffcfeb45c0dde401f3c44de8a471d5836df3e7e3
+# sha256(weil_check.py): aab226fd80bc8d3c4cc64baac0eff3decad2ddc2bb14887fcc357e233c5e0925
+# python: 3.14.8
+# exit status: 0
+
+1. omega(g) G_{z,w} vs formula (ratio should be +-1):
+   ratio (1-0j)  spread 1.4e-15
+   ratio (1-0j)  spread 4.2e-14
+   ratio (1-0j)  spread 2.2e-13
+   ratio (1.0000000001+1e-10j)  spread 1.3e-10
+2. cocycle J(gh; z,w) = J(g; h(z,w)) J(h; z,w), d = 2:
+   rel. error 4.2e-16
+   rel. error 8.9e-16
+   rel. error 9.4e-16
+   rel. error 1.8e-15
+3. omega(g) omega(h) f vs omega(gh) f, f = exp(-pi y^2)(1 + y + y^3/3) (ratio +-1):
+   ratio (1-0j)  spread 1.5e-14
+   ratio (1+0j)  spread 5.1e-15
+   ratio (1-0j)  spread 3.3e-15
+4. S = omega((0,-1),(1,0)) vs i^(-1/2) times Fourier transform; (ST)^3:
+   ratio [1.+0.j 1.+0.j]
+   (ST)^3 = [[-1.0, 0.0], [0.0, -1.0]]

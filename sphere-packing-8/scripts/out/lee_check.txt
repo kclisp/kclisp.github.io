@@ -1,0 +1,54 @@
+# command: cd scripts && python3 lee_check.py
+# date: 2026-12-06T10:12:13-05:00
+# git commit: ffcfeb45c0dde401f3c44de8a471d5836df3e7e3
+# sha256(lee_check.py): 04e37dd2137a837e3a6ded84090cd250e1b026e56ce16f693910bb920ca8059a
+# python: 3.14.8
+# exit status: 0
+
+Delta check  (H2H3H4)^2/256 vs q prod(1-q^n)^24 at t=1: 2.2959e-41
+
+1. psi_I(it) = -t^2 psi_S(i/t) with Lee's psi_S = -G/(2 Delta):
+   t=0.5: rel err 0.0
+   t=1: rel err 0.0
+   t=1.7: rel err 1.2056e-16
+
+2. k_+(s) from numerics.py vs (pi/(2160 t^2))(18/pi^2 G - F)/Delta at t=1/s:
+   s=0.3: k+ = 0.0001384042658, Lee form = 0.0001384042658, rel. diff 4.5e-16
+   s=0.8: k+ = 0.526331366, Lee form = 0.526331366, rel. diff 1.2e-16
+   s=1.5: k+ = 3.841869903, Lee form = 3.841869903, rel. diff 7.8e-17
+   s=3.0: k+ = 10.08792642, Lee form = 10.08792642, rel. diff 1.6e-11
+
+3. sign of phi0(it) + (36/pi^2) psi_S(it)  [Lee's (4) says > 0]:
+   t=0.3: -706.83037
+   t=1: -928.28917
+   t=2: -67.972491
+
+4. F/G on the axis (18/pi^2 = 1.82378130556):
+   t=0.1: F/G = 1.82378130556
+   t=0.2: F/G = 1.82378130542  decreasing: True
+   t=0.3: F/G = 1.82377815636  decreasing: True
+   t=0.6: F/G = 1.77909833184  decreasing: True
+   t=1: F/G = 0.981791645879  decreasing: True
+   t=1.5: F/G = 0.226251268432  decreasing: True
+   t=2: F/G = 0.0472593604341  decreasing: True
+   t=3: F/G = 0.00204270570839  decreasing: True
+   t=5: F/G = 3.81463747833e-6  decreasing: True
+
+5. q-series identities, exact in rational arithmetic through s^39:
+   d_2 H2 = (H2^2 + 2 H2 H4)/6 [(26)]: True
+   identity (56): True
+   identity (57): True
+   X_{4,2} = sum n sigma_1(n) q^n: True
+
+6. d_22 L = Delta (172800 X42 G + 640 H2 F): True
+   L = (d10 F) G - F (d10 G): True
+   leading terms  F: [(4, Fraction(518400, 1)), (6, Fraction(18662400, 1))]  G: [(3, Fraction(20480, 1)), (5, Fraction(2015232, 1))]  (index = power of q^(1/2))
+   Romik: e^{3pi} 9 Gamma(1/4)^16/(8192 pi^12) = 13130.473  vs e^{3pi} (pi^2/18) F(i) = 13130.473
+   Romik: 6 e^{2pi} Gamma(1/4)^20/(2pi)^15 - 240 = 287.02041
+   special values: E2(i) - 3/pi = 0.0 ; E4(i) - 3 Gamma(1/4)^8/(64 pi^6) = -6.8877e-41 ; E6(i) = 0.0
+   Romik Lemma 3: Ftilde_1(i) + Ftilde_2(i) = 468.3895722 = 480pi + 123840 pi e^{-2pi} + e^{2pi}(2 - 45 Gamma(1/4)^16/(8192 pi^12)) = 468.3895722 (Romik's displayed closed form omits the pi in the middle term)
+   small-t: k_+(0.1)/((512/(3pi)) t^2 e^{-pi/t}) = 1.0
+
+7. 2 r4(n) == odd reps of 4n, n odd < 30: True
+   t=2: F(i/t)/t^10 = 3.634497303, formula 3.634497303, 36/pi^2 = 3.647562611; G(i/t)/t^10 = 2.00077189
+   t=5: F(i/t)/t^10 = 3.647562611, formula 3.647562611, 36/pi^2 = 3.647562611; G(i/t)/t^10 = 2.0
