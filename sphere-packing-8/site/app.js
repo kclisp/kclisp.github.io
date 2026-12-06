@@ -170,7 +170,9 @@ function usedIn(key, isRef){
   });
   return seen;
 }
-function goTo(el){ const det = el.closest('details'); if (det) det.open = true; el.scrollIntoView({behavior:'smooth', block:'center'}); flash(el); }
+function goTo(el){   // a jump adds a history entry, so the browser's Back returns to where the reader was (Kenny approved, 2026-12-06)
+  try { history.replaceState(Object.assign({}, history.state, {y: scrollY}), ''); history.pushState({}, ''); } catch (e) {}
+  const det = el.closest('details'); if (det) det.open = true; el.scrollIntoView({behavior:'smooth', block:'center'}); flash(el); }
 
 function pin(key, from){
   hidePop();
@@ -208,8 +210,9 @@ function sync(){
   pins.classList.toggle('is-empty', n === 0);
   cardsEl.querySelector('.empty').hidden = n > 0;
   try { const p = new URLSearchParams(location.search); if (pinned.length) p.set('pin', pinned.join(',')); else p.delete('pin');
-        const q = p.toString(); history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) {}
+        const q = p.toString(); history.replaceState(history.state, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) {}
 }
+addEventListener('popstate', e => { if (e.state && typeof e.state.y === 'number') scrollTo(0, e.state.y); });
 document.getElementById('clear').addEventListener('click', () => { cardsEl.querySelectorAll('.card').forEach(c => c.remove()); pinned = []; sync(); });
 document.getElementById('sheet-toggle').addEventListener('click', e => { pins.classList.toggle('collapsed'); e.target.textContent = pins.classList.contains('collapsed') ? 'show' : 'hide'; });
 

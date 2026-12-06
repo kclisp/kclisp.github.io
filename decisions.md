@@ -11,6 +11,7 @@ Decisions that apply to the whole repository. Each page's own decisions are in i
   - the hub: the site's front page, which lists the pages;
   - fresh reviewer agents: new Claude agents with no context from the work.
 - The `dev/` folders (working notes, review reports) are unpublished.
+- The file describes the repository as it is. A replaced decision survives as a Rejected line of the entry that replaced it; the git history keeps the old entries.
 
 ### The repository is the GitHub user site, with each page in its own folder under a hub called "Kenny's Slop"
 - Decided: Kenny, 2026-11-29, from Claude's proposal. Kenny named the hub.
@@ -44,12 +45,12 @@ Decisions that apply to the whole repository. Each page's own decisions are in i
 - Applies to: `.gitignore`; the pages' links to `scripts/`.
 
 ### The E8 page was published first; the Fourier page waits for its own review pass
-- Decided: Kenny, 2026-11-29, from Claude's proposal; chosen again on 2026-12-05.
+- Decided: Kenny, 2026-11-29, from Claude's proposal; restated 2026-12-05.
 - Why:
   - The pass found about two dozen real problems on the E8 page, so a similar number is expected on the Fourier page.
   - The E8 page doesn't depend on the Fourier page: every Fourier fact it uses has its own card.
 - Rejected: reviewing the Fourier page first and publishing both together: the E8 page would wait for a full review round (several agents, a few hours).
-- Applies to: `.gitignore`, which excludes `fourier-intuition/`. The E8 page's links to the Fourier page are saved (unpublished) for later.
+- Applies to: `.gitignore`, which excludes `fourier-intuition/`; the E8 page's links to the Fourier page, which it gets once that page is published (kept until then in its `dev/` folder).
 
 ### Text and figures are licensed CC BY-SA 4.0, code MIT; quotations are excluded
 - Decided: Kenny, 2026-12-05

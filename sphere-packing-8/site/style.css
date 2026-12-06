@@ -97,11 +97,6 @@ table.t td.num{font-variant-numeric:tabular-nums;font-family:var(--sans);font-si
 .read{font-family:var(--sans);font-size:14.5px;line-height:1.5}
 .read li{margin:.2rem 0}
 
-/* roadmap */
-.road{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:1rem 0 1.4rem;counter-reset:road}
-.road a{display:block;color:var(--ink);text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:.45rem .7rem;font-size:15px;line-height:1.4}
-.road a:hover{border-color:var(--accent)}
-.road a b{display:block;font-family:var(--sans);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.1rem}
 
 /* source chips */
 .chip{display:inline-block;white-space:nowrap;font-family:var(--sans);font-size:10.5px;font-style:normal;font-weight:650;letter-spacing:.02em;padding:0 .38em;margin-left:.25rem;border-radius:3px;border:1px solid var(--axis);color:var(--ink2);line-height:1.55;cursor:pointer;text-decoration:none;vertical-align:.12em}
@@ -212,7 +207,6 @@ details.vals th{color:var(--muted);font-weight:600}
 }
 @media (max-width:780px){
   #main{padding:1.2rem 1.1rem 50vh}
-  .road{grid-template-columns:1fr}
 }
 .katex{text-transform:none}
 .nobr{white-space:nowrap}
@@ -236,6 +230,12 @@ figure.contour .p2{stroke:var(--s3);stroke-width:2}
 figure.contour .p3{stroke:var(--s2);stroke-width:2}
 figure.contour .tail{stroke:var(--ink);stroke-width:3}
 figure.contour .pt{fill:var(--ink)}
+figure.contour svg{cursor:crosshair;touch-action:none}
+figure.contour path{fill:none}
+figure.contour .hot{stroke-width:4.5}
+.contour-out{font-family:var(--sans);font-size:13.5px;color:var(--ink);line-height:1.5;min-height:1.5em;margin-top:.3rem;font-variant-numeric:tabular-nums}
+.gz-t{display:block;margin-top:.5rem;color:var(--ink);cursor:pointer;line-height:1.5}
+.gz-t input{margin:0 .4rem 0 0;vertical-align:-1px}
 
 a.xref,a.secref{color:var(--accent);text-decoration:none;cursor:pointer;white-space:nowrap}
 a.xref:hover,a.secref:hover{text-decoration:underline}

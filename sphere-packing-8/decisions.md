@@ -7,7 +7,8 @@ Design decisions on this page that a later reader, reviewer or agent might other
   - "from Claude's proposal": Kenny chose what Claude proposed.
   - "delegated by Kenny": he left the choice to Claude.
   - "reviewed by Kenny: yes": he saw that specific decision and responded to it. Otherwise it is "no".
-- Why: the reason given at the time, or "no reason recorded". "(reconstructed, <who>, <date>)" marks a reason supplied later. A claim made here carries its status: checked (with its script) or unchecked. Superseded entries are in the Archive at the end.
+- Why: the reason given at the time, or "no reason recorded". "(reconstructed, <who>, <date>)" marks a reason supplied later. A claim made here carries its status: checked (with its script) or unchecked.
+- The file describes the page as it is. A replaced decision survives as a Rejected line of the entry that replaced it; the git history keeps the old entries.
 - Page terms:
   - chip: a small source label after a claim;
   - card: a pop-up with a definition or statement;
@@ -18,7 +19,7 @@ Design decisions on this page that a later reader, reviewer or agent might other
 ### The page is written for a reader with an undergraduate degree in pure mathematics, to standards Kenny set
 - Decided:
   - Kenny, 2026-11-26: the reader.
-  - Kenny, 2026-12-05 (first raised 2026-11-27): the standards, set in his corrections. They are:
+  - Kenny, 2026-12-05: the standards, set in his corrections. They are:
     - define every notion;
     - arguments, not approximations;
     - say why things hold;
@@ -50,9 +51,7 @@ Design decisions on this page that a later reader, reviewer or agent might other
 
 ### Where Viazovska's paper has a slip, the page follows the corrected version and says so
 - Decided: Claude, 2026-11-26 (the Figure 2 caption) and 2026-11-28 (the sign of b); reviewed by Kenny: no, he did not comment on either.
-- Why:
-  - As printed, her Proposition 6 (V53) gives −b, the opposite of the sign she uses in Proposition 7, (V58) and (V62) (checked, numerical: `scripts/v52_sign.py`). With the page's sign, g satisfies Theorem 3's sign conditions (checked, grid of 4000 points on r ≤ 6: `scripts/numerics.py`).
-  - Figure 2's constant −23328/π² should be −12960/π², as in the paper's own expansion on p. 22 (checked, numerical, at t = 3: `scripts/numerics.py`).
+- Why: the page's sign of b is the one her later equations and Theorem 4 use, and Figure 2's constant disagrees with her own expansion. The notes in §5.3 and §6.3 give the evidence, with their checked chips.
 - Rejected: the printed sign: with it, (V62) would fail Theorem 3's sign conditions.
 - Applies to: the sign-of-b note in §5.3; the erratum note in §6.3.
 
@@ -66,13 +65,13 @@ Design decisions on this page that a later reader, reviewer or agent might other
   - displaying the Bessel integral. It is now on the Fourier page.
 - Applies to: §3 onwards.
 
-### Fourier background is on a separate, general page
-- Decided: Kenny, 2026-11-27. He suggested a new page. Claude proposed one tied to this proof and offered a general page as the alternative, and Kenny chose the general one.
+### Fourier background is on a separate, general page, which this page links to only once it is published
+- Decided: Kenny, 2026-11-27: a separate page (his suggestion), and a general one (the alternative Claude offered to its own proposal).
 - Why: Kenny's questions about the transform (what makes it special, uniqueness, intuition) went beyond this proof. No reason recorded for choosing the general page.
 - Rejected:
-  - a page tied to this proof: no reason recorded;
+  - a page tied to this proof (Claude's proposal): no reason recorded;
   - putting the material on this page: Kenny wanted a new page.
-- Applies to: the Fourier cards; the links to the Fourier page, held back until it is published.
+- Applies to: the Fourier cards; links to the Fourier page (none while it is unpublished; see ../decisions.md).
 
 ### Squared lengths are written |x|², never "norm"
 - Decided: Claude, 2026-11-28, prompted by Kenny's question; reviewed by Kenny: no
@@ -97,7 +96,7 @@ Design decisions on this page that a later reader, reviewer or agent might other
 - Applies to: the P/Q definition in §3; the P/Q card.
 
 ### The page uses one kernel notation, k∓; the paper's A and B appear only through a dictionary
-- Decided: Kenny, 2026-11-29 (first raised 2026-11-28)
+- Decided: Kenny, 2026-11-29
 - Why:
   - Kenny asked why §6.3 and §7 used the paper's A and B rather than the page's k.
   - Claude: A and B had only been copied from the paper, and the kernels' growing parts are cleaner in k.
@@ -121,7 +120,7 @@ Design decisions on this page that a later reader, reviewer or agent might other
 
 ### The main text carries the argument; side material is in cards, long derivations in proof toggles
 - Decided:
-  - Kenny, 2026-11-29 (first raised 2026-11-28).
+  - Kenny, 2026-11-29.
   - Claude, delegated by Kenny: where the detail went each time. Reviewed by Kenny: no.
 - Why: Kenny found passages too long or too complicated, among them the end of §6.3 and a passage that became the sharpness card. §7 and the elliptic-curve material have their own entries.
 - Rejected: full derivations in the main line. The detail was moved, not deleted.
@@ -142,14 +141,13 @@ Design decisions on this page that a later reader, reviewer or agent might other
 - Applies to: the top of `site/index.html`; the sidebar.
 
 ### The page proves "every √(2n) is an E8 length" by Proposition 8, not Lagrange's four-square theorem
-- Decided: Kenny, 2026-11-29 (first raised 2026-11-27); restated 2026-12-05
+- Decided: Kenny, 2026-11-29; restated 2026-12-05
 - Why: Kenny: no reason recorded, beyond judging Proposition 8 better for this page. Claude, at the time:
   - Proposition 8 uses the page's own tools, and its proof uses nothing from §3.
   - Lagrange's theorem would bring in an outside result to prove what the page proves anyway.
-- Rejected: Lagrange's theorem.
-  - A §3 remark gave both proofs until 2026-11-29.
-  - The clarity review (2026-12-04) proposed it again; Claude declined.
-  - The comparison with the paper (2026-12-05) proposed it again; Claude applied it and reverted it at Kenny's instruction.
+- Rejected:
+  - Lagrange's theorem: proposed again twice (2026-12-04, 2026-12-05); applied once and reverted at Kenny's instruction.
+  - the earlier §3 remark giving both proofs: replaced by this decision.
 - Applies to: §1, the "Even" bullet; §3 (pointers there).
 
 ### The page states no new results from Kenny's and Claude's own investigations
@@ -171,21 +169,17 @@ Design decisions on this page that a later reader, reviewer or agent might other
 - Decided:
   - Claude, 2026-12-04: the saved script. Reviewed by Kenny: no.
   - Kenny, 2026-12-06, from Claude's proposal: the saved output, in `scripts/out/`, headed by the command, the date and the script's SHA-256 hash.
-  - Claude, 2026-12-06: the header also names the git commit, and the scripts are committed before their outputs are saved. Reviewed by Kenny: no.
+  - Claude, 2026-12-06: the header also names the git commit. Reviewed by Kenny: no.
 - Why:
-  - Claude found a "checked" chip (on the weight −2 kernel) whose computation predated the repository and was never saved. `mero_check.py` now backs it.
-  - Two reviews on 2026-12-04 then found more such chips. `elliptic_check.py` backs those.
-  - The saved output: without it, a "checked" claim can't be confirmed without rerunning the script, and the hash shows when an output is stale.
-  - The commit: it covers the modules a script imports (`lee_check.py`'s output depends on `numerics.py` and `series.py`), which the script's hash does not.
+  - Claude found a "checked" chip (on the weight −2 kernel) whose computation predated the repository and was never saved, and two reviews on 2026-12-04 found more.
+  - The saved output: without it, a "checked" claim can't be confirmed without rerunning the script, and the header shows when an output is stale. `scripts/save_outputs.py` says what the hash and the commit each cover.
 - Rejected: none discussed.
 - Applies to: every "checked" chip; the "checked" source card; the README's list of scripts; `scripts/save_outputs.py`.
 
 ### Remarks about a proof are inside the proof, or cut
-- Decided: Kenny, 2026-12-05 (first raised 2026-11-29)
+- Decided: Kenny, 2026-12-05
 - Why: no reason recorded.
-- Rejected: a one-sentence summary after Theorem 2.
-  - On 2026-11-29, Kenny asked whether a remark box belonged in the proof. Claude moved the box into the proof, but kept this one sentence, because the misreading it prevents comes from the theorem's statement.
-  - Kenny did not reply then. On 2026-12-05 he said the sentence belongs in the proof, if anywhere, and it was removed.
+- Rejected: a one-sentence summary after Theorem 2. Claude kept it when moving a remark box into the proof (2026-11-29), because the misreading it prevents comes from the theorem's statement. Kenny: it belongs in the proof, if anywhere.
 - Applies to: Theorem 2 (§2); Proposition 4 (§3).
 
 ### §7.2 (the reformulation) comes before §7.3 (the three proofs)
@@ -197,7 +191,7 @@ Design decisions on this page that a later reader, reviewer or agent might other
 - Applies to: §7.2, §7.3.
 
 ### The elliptic-curve proofs are in the elliptic-curve card; §4.3 keeps one paragraph
-- Decided: Claude, 2026-12-05 (first raised 2026-11-28), delegated by Kenny; reviewed by Kenny: yes. He asked about the moved material's new link, so he saw the move.
+- Decided: Claude, 2026-12-05, delegated by Kenny; reviewed by Kenny: yes. He asked about the moved material's new link, so he saw the move.
 - Why: the proof of the main theorem does not need the material. The clarity review (2026-12-04) and the comparison with the paper (2026-12-05) also found it unused.
 - Rejected: the full proofs in §4.3.
 - Applies to: §4.3; the elliptic-curve card.
@@ -207,15 +201,12 @@ Design decisions on this page that a later reader, reviewer or agent might other
   - a note that the page's theorem numbers differ from the paper's;
   - a heading mapping Theorem 3's (i)–(iii) to the paper's (V3)–(V5).
 - Why: Kenny judged both obvious, and asked that edits not complicate the page for its teaching purpose.
-- Rejected: both clarifications. The comparison with the paper (2026-12-05) proposed them; they were added and removed the same day.
+- Rejected: both clarifications: proposed by the comparison with the paper (2026-12-05); applied and reverted the same day.
 - Applies to: "How to read this"; Theorem 3 (§2.1).
 
 ### Theorem 3's non-vanishing clause is stated, but proved only as far as uniqueness needs
 - Decided: Claude, 2026-12-05, delegated by Kenny (he asked Claude to check a review finding); reviewed by Kenny: no
-- Why:
-  - §7.1 gives g ≠ 0 for |x| > √2, and ĝ ≠ 0 for |x| > 0, away from the shells. That is all that Cohn and Elkies' uniqueness argument needs.
-  - The page says which part §7.1 proves.
-  - The paper covers g only for r > √2. On (0, √2), g > 0 at 4000 grid points in Claude's computation at the time (unchecked: not saved).
+- Why: Cohn and Elkies' uniqueness argument needs no more, and the page says which part §7.1 proves. On (0, √2), which the paper doesn't cover, g > 0 at 4000 grid points in Claude's computation at the time (unchecked: not saved).
 - Rejected: discussing the paper's gap on (0, √2): no reason recorded.
 - Applies to: §2.1, after "Theorem 3 implies Theorem 1".
 
@@ -227,28 +218,46 @@ Design decisions on this page that a later reader, reviewer or agent might other
 
 ### Each proof states its source on its label; a std or mine chip is dropped where the statement's own proof now names its source
 - Decided:
-  - Kenny, 2026-12-06: proofs state where they come from.
-  - Kenny, 2026-12-06, from Claude's proposal: on the toggle.
-- Why:
-  - A claims audit found that the chips mixed how a claim is known with where its argument came from. Kenny: proofs also come from somewhere.
-  - Claude: the origin matters for credit, for scrutiny and for further reading, and the toggle is where a reader decides whether to open a proof.
-- Rejected: "proved here" with no source (Claude's earlier suggestion): it would drop what the std and mine chips recorded.
-- Details (Claude, 2026-12-06, reviewed by Kenny: no):
-  - Labels read "after <work, locator>", "standard" or "my own". Each locator was checked against the source.
-  - Source chips such as V and CE stay, because they say where a statement comes from.
-- Applies to: every proof label, in toggles, inline and in cards (pointer at the first proof toggle); "How to read this"; the std and mine cards.
+  - Kenny, 2026-12-06: proofs state where they come from; on the toggle, from Claude's proposal.
+  - Claude, 2026-12-06: the wording (see "How to read this"); and source chips such as V and CE stay, because they say where a statement comes from. Reviewed by Kenny: no.
+- Why: a claims audit found that the chips mixed how a claim is known with where its argument came from. Kenny: proofs also come from somewhere. Claude: the toggle is where a reader decides whether to open a proof.
+- Rejected:
+  - "proved here" with no source (Claude's earlier suggestion): it would drop what the std and mine chips recorded.
+  - the earlier rule that chips, std and mine among them, say where each claim comes from (Claude, 2026-11-26, delegated by Kenny; reviewed by Kenny: no): replaced for the reason above.
+- Applies to: every proof label, in toggles, inline and in cards (pointer at the first proof toggle; each locator was checked against its source); "How to read this"; the std and mine cards.
 
 ### The page says how it was made, in a short note under "How to read this"
-- Decided: Kenny, 2026-12-06, from Claude's proposal. He accepted it before reading it, and the text was then shown to him.
-- Why: the record exists to show readers how the work was made. The note names the author, Kenny's role and the review pass, and links to this file.
+- Decided: Kenny, 2026-12-06, from Claude's proposal. The wording: Claude; reviewed by Kenny: no.
+- Why: the record exists to show readers how the work was made.
 - Rejected: stating that every review finding was either fixed or rejected with a reason: the review reports were not kept up to date, so the record doesn't support it.
-- Applies to: the note after "How to read this"; the "checked" chip's legend, which now says whether a check is exact or numerical.
+- Applies to: the note after "How to read this"; the "checked" chip's legend (exact or numerical).
 
-## Archive
-
-### Claims carry chips saying where they come from: std, V and other sources, checked, mine
-- Decided: Claude, 2026-11-26, delegated by Kenny; reviewed by Kenny: no
-- Why: when the page was first built, the chips were described as saying where each claim comes from. No further reason recorded.
+### The source list points to two other complete expositions: Slipper's thesis and Romik's textbook
+- Decided: Kenny, 2026-12-06, from Claude's proposal.
+- Why: Kenny asked what value the page brings. A reader should know that these expositions of the whole proof exist; the page cited neither as one.
 - Rejected: none discussed.
-- Applies to: "How to read this"; the source cards.
-- Superseded by "Each proof states its source on its label", 2026-12-06.
+- Applies to: §9 (comment there). The chapters named there were checked against each work's table of contents.
+
+### Two figures in §5 are interactive: a Gaussian with draggable complex width, and the contour figure
+- Decided:
+  - Kenny, 2026-12-06, from Claude's proposal.
+  - Claude, 2026-12-06: the contour figure is drawn to scale (its caption says why). Reviewed by Kenny: no.
+- Why: §5.1, where the Fourier transform turns out to act on widths as S, was text only; and the pairing of paths under S in the contour figure, which is what makes the eigenfunctions work, was static.
+- Rejected:
+  - A playground for building an auxiliary function in §2–3: Kenny doubted its use, and Claude agreed. Its lesson, that the zeros must sit at the lattice distances, follows from Poisson summation (§3), and it would cost about a day.
+  - Self-check questions with hidden answers: Kenny judged them not needed.
+- Applies to: the §5.1 widget and the contour figure in Theorem 9's proof (comments there); widgets.js.
+
+### A term with a card is linked at its first use in each subsection, if an earlier subsection used it
+- Decided:
+  - Kenny, 2026-12-06, from Claude's proposal: the rule; and, at his suggestion, a script that checks it.
+  - Claude, 2026-12-06: "earlier subsection" for the proposal's "earlier section", and the exceptions; `tools/term_links.py` gives both. Reviewed by Kenny: no.
+- Why: Kenny: hover on terms outside formulas probably suffices, and the page wasn't fully doing it. Claude: the rule targets the places readers jump to from the contents and § links, and avoids clutter where the text introduces a term.
+- Rejected: hover cards on symbols inside formulas: Kenny judged hover on terms in prose enough.
+- Applies to: the term links in the main text (pointer at "How to read this"); `tools/term_links.py`.
+
+### The k∓ widget also plots F/G against 18/π², and the gap below 18/π² on a log scale
+- Decided: Kenny, 2026-12-06, from Claude's proposal
+- Why: §7.2 states the hard inequality as F/G < 18/π², with equality in the limit y → 0, but the widget plotted only k₊, which is large and positive near that end; the tightness was invisible.
+- Rejected: none discussed.
+- Applies to: the k∓ widget in §7.2 (comment there); `scripts/gen_data.py`, which says how the values are computed.
