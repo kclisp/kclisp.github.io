@@ -23,13 +23,21 @@ Decisions about this page and the convention it presents ([convention.md](conven
 
 ## Related work
 
-### Related work is reproducible research, decision records, disclosure of selection, and the nearest provenance tools; tools that record which lines of code an AI wrote are left out
-- Decided: Kenny, 2026-12-07: the exclusion; reviewed by Kenny: no. The list: Claude, 2026-12-07; reviewed by Kenny: yes for reproducible research, decision records and the garden of forking paths ("the rest seem fine", on draft 2); no for TRACE and disclosure statements, added after a second search the same day, and for MADR and Simmons, Nelson and Simonsohn, added after the correctness review.
-- Why: Kenny: Agent Trace is "completely irrelevant". Claude, replying: it records which lines of code an AI wrote, not how claims are known or why choices were made. TRACE was added because it is the closest found: it records who proposed each decision in AI-assisted research, how it was resolved, and why. Simmons, Nelson and Simonsohn were added because the correctness review found that Gelman and Loken's remedy is not disclosure, so they could not be the source of the selection rule.
-- Rejected: Agent Trace (Cursor, 2026).
+### Related work is intellectual debt, reproducible research, decision records, disclosure of selection, and the nearest provenance tools; tools that record which lines of code an AI wrote are left out
+- Decided: Kenny, 2026-12-07: the exclusion; reviewed by Kenny: no. Kenny, 2026-12-08, from Claude's proposal: O'Sullivan's essay, which Kenny found; reviewed by Kenny: no. The list: Claude, 2026-12-07; reviewed by Kenny: yes for reproducible research, decision records and the garden of forking paths ("the rest seem fine", on draft 2); no for TRACE and disclosure statements, added after a second search the same day, and for MADR and Simmons, Nelson and Simonsohn, added after the correctness review.
+- Why: Kenny: Agent Trace is "completely irrelevant". Claude, replying: it records which lines of code an AI wrote, not how claims are known or why choices were made. TRACE was added because it is the closest found: it records who proposed each decision in AI-assisted research, how it was resolved, and why. O'Sullivan's essay was added because it states the page's problem from the side of understanding (Claude, proposing). Simmons, Nelson and Simonsohn were added because the correctness review found that Gelman and Loken's remedy is not disclosure, so they could not be the source of the selection rule.
+- Rejected:
+  - Agent Trace (Cursor, 2026).
+  - Unceta, Subías-Beltrán and Pujol, "The epistemic debt of generative AI" (Nature Machine Intelligence, 2026), cited by O'Sullivan (Claude, 2026-12-08; reviewed by Kenny: no): paywalled, and only its one-sentence summary could be read.
 - Applies to: "Related work".
 
 ## The convention: the record as a whole
+
+### The record shows how claims are known and who answers for decisions, not whether anyone understands the work; the page says so
+- Decided: Kenny, 2026-12-08, from Claude's proposal; reviewed by Kenny: no
+- Why: Claude, proposing: O'Sullivan's essay is about understanding, and the record can't show it: a computation can certify a claim nobody can explain, and an owner can approve a decision they couldn't have made.
+- Rejected: an "owner's account", a short explanation of the work in the owner's own words, kept with the record (Claude's suggestion, not adopted for now): it costs the owner time on every piece of work, and widens the convention from how the work was made to whether the owner understands it.
+- Applies to: "Limits", "Checked is not understood"
 
 ### The convention's text is public and general; a local file maps "the owner" and "the assistant" and gives local paths
 - Decided: Claude, 2026-12-07; reviewed by Kenny: no
