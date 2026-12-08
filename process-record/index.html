@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A process record for AI-assisted work</title>
+<meta name="description" content="A convention for recording how AI-assisted work was made: how each claim is known, and why each important choice was made.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='10' cy='11' r='7' fill='%233a6ea5'/%3E%3Ccircle cx='22' cy='11' r='7' fill='%233a6ea5'/%3E%3Ccircle cx='16' cy='22' r='7' fill='%233a6ea5'/%3E%3C/svg%3E">
+<style>
+  :root{--bg:#f9f9f7;--ink:#0b0b0b;--ink2:#52514e;--muted:#6f6d66;--line:#e1e0d9;--card:#fcfcfb;--accent:#1c5cab;
+    --serif:"Charter","Bitstream Charter","Iowan Old Style","Source Serif 4",Georgia,"DejaVu Serif",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --mono:ui-monospace,"SFMono-Regular","DejaVu Sans Mono",Menlo,Consolas,monospace}
+  @media (prefers-color-scheme:dark){:root{--bg:#141413;--ink:#f0efec;--ink2:#c3c2b7;--muted:#9c9a92;--line:#2c2c2a;--card:#1b1b1a;--accent:#6da7ec}}
+  html{background:var(--bg);color:var(--ink)}
+  body{margin:0;font-family:var(--serif);line-height:1.6;font-size:1.06rem}
+  main{max-width:44rem;margin:0 auto;padding:3rem 1.4rem 4rem}
+  nav{font-family:var(--sans);font-size:14px;margin:0 0 2rem}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1{font-size:2.1rem;line-height:1.2;margin:0 0 .5rem;letter-spacing:-.01em}
+  .sub{color:var(--ink2);margin:0 0 2.4rem}
+  h2{font-size:1.35rem;margin:2.4rem 0 .7rem}
+  p{margin:.7rem 0}
+  ul,ol{margin:.5rem 0 .9rem;padding-left:1.4rem}
+  li{margin:.3rem 0}
+  code{font-family:var(--mono);font-size:.88em}
+  .label{font-style:italic;color:var(--muted);font-size:.95em}
+  blockquote{margin:1rem 0;padding:.8rem 1.1rem;border:1px solid var(--line);background:var(--card);border-radius:8px;font-size:.97rem}
+  blockquote p{margin:.2rem 0 .4rem}
+  blockquote ul{margin:.2rem 0;padding-left:1.2rem}
+  .meta{font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:2.6rem;border-top:1px solid var(--line);padding-top:1rem}
+  .meta a{text-decoration:underline}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../">Kenny’s Slop</a></nav>
+
+<h1>A process record for AI-assisted work</h1>
+<p class="sub">Version 1, December 2026. Piloted on one page so far; a second pilot is under way, and this page will be revised after it.</p>
+
+<h2 id="problem">The problem</h2>
+<p>AI assistance makes fluent work cheap: prose, code, analyses, teaching material. Fluency used to be expensive, so it served as evidence that someone had taken care. It no longer does: careful work and careless work now look alike at first glance.</p>
+<p>Some work can be checked without knowing how it was made: a proof by reading it, a program by its tests. But most work also rests on things no check of the result reaches:</p>
+<ul>
+  <li>which claims were verified and which were only asserted;</li>
+  <li>which sources were actually read;</li>
+  <li>which choices were deliberate, and who made them;</li>
+  <li>how many attempts came before the one shown;</li>
+  <li>whether the person responsible reviewed a given decision.</li>
+</ul>
+<p>The chat transcript holds some of the answers, but it is long and usually private, and even read in full it isn’t an explanation: it mixes what was checked with what was only asserted, and it doesn’t mark which attempts were abandoned or why. Nor can it be replayed to reproduce the work: models are retired, and their output varies from run to run.</p>
+
+<h2 id="record">The record</h2>
+<p>The record has two parts, both published with the work.</p>
+<p><strong>Labels on claims.</strong> Each claim a reader might doubt says how it is known:</p>
+<ul>
+  <li><em>proved</em>: a proof is given here;</li>
+  <li><em>certified</em>: an exact computation proves it as stated;</li>
+  <li><em>cited</em>: a source states it, located by page, section or theorem; a citation without a locator, or to a source nobody involved has read, says so;</li>
+  <li><em>checked</em>: evidence that is not proof, with its extent: “tests, 12 cases”, “numerical, 200 points”, “corpus, 12 pieces”;</li>
+  <li><em>judgment</em>: an assessment, with whose it is;</li>
+  <li><em>unchecked</em>: none of the above, said plainly.</li>
+</ul>
+<p>Three further rules:</p>
+<ul>
+  <li><strong>Origin.</strong> Proofs, checking scripts and adapted material say where they came from: “after” a named source, the owner’s own, or the assistant’s own and, if so, whether the owner checked it. Standard methods need none.</li>
+  <li><strong>Evidence.</strong> A computation points to its script and its saved output.</li>
+  <li><strong>Selection.</strong> When a result was chosen from several, the record says how many and by what criterion: “best of 8 by the critic’s score”, “first output”. When several hypotheses were tried, it says how many.</li>
+</ul>
+<p><strong>A decision record</strong>, <code>decisions.md</code>, next to the work. It has one entry for each choice of approach, scope, structure or policy that a later reader, reviewer or editor might question or undo. Each entry says:</p>
+<ul>
+  <li>who decided, the owner or the assistant, and whether the owner has reviewed the entry;</li>
+  <li>why: the reason given at the time;</li>
+  <li>which alternatives were rejected, and why;</li>
+  <li>where in the work it applies.</li>
+</ul>
+<p>Four rules keep the decision record accurate and short:</p>
+<ol>
+  <li><strong>A reason is the one given at the time.</strong> If none was given, the entry says “no reason recorded”. A reason worked out later is marked “reconstructed”, with who wrote it and when, and is never presented as the original.</li>
+  <li><strong>“Reviewed” means the owner explicitly approved, rejected or changed that decision after it was stated to them.</strong> For the owner’s own decisions, which the assistant usually writes up, it means the owner confirmed the entry. Silence, or using the result without comment, is not review. The owner aims to review every entry, and the record shows which are still pending. Entries that would be costly if wrong come first, and for those, review means checking the evidence, not only reading the entry.</li>
+  <li><strong>The decision record describes the current work only.</strong> A replaced decision is deleted, and its replacement notes what it replaced; version control keeps the old text. The record grows with the work, not with the time spent on it.</li>
+  <li><strong>There is no running log.</strong> An entry in a log is either pointed to, in which case it is evidence and belongs in its own file, or it isn’t, in which case nobody reads it.</li>
+</ol>
+<p>The convention works with any AI assistant. Its full text is in <a href="https://github.com/kclisp/kclisp.github.io/blob/main/process-record/convention.md">convention.md</a>.</p>
+
+<h2 id="reading">Reading a decision record</h2>
+<p>An entry from this site’s own record:</p>
+<blockquote>
+  <p><strong>Text and figures are licensed CC BY-SA 4.0, code MIT; quotations are excluded</strong></p>
+  <ul>
+    <li>Decided: Kenny, 2026-12-05; reviewed by Kenny: no</li>
+    <li>Why: Kenny wanted the text under a copyleft licence. CC BY-SA is the copyleft licence for text, and it is the one Wikipedia uses.</li>
+    <li>Rejected:
+      <ul>
+        <li>CC BY 4.0 + MIT (Claude’s recommendation): not copyleft.</li>
+        <li>CC BY-NC 4.0 + MIT (Kenny’s first choice, applied briefly): not copyleft and not a free licence, so Wikipedia and Commons cannot use the material.</li>
+        <li>CC BY-NC-SA 4.0, and no licence: offered by Claude; not chosen.</li>
+        <li>GPL-3.0 for the code: Claude named it as the copyleft option for code, but advised that it isn’t worth the friction for small scripts. Kenny did not take it up.</li>
+      </ul>
+    </li>
+    <li>Applies to: <code>LICENSE.md</code>; the hub’s footer; the last paragraph of each page’s source list.</li>
+  </ul>
+</blockquote>
+<p>A reader learns that the owner made this choice against the assistant’s recommendation, after one change of mind. The next editor learns which alternatives were already weighed and, for all but two, why they lost.</p>
+
+<h2 id="pilot">What the first pilot found</h2>
+<p>The convention was first applied to an explanatory page on a recent proof in mathematics, <a href="../sphere-packing-8/">Viazovska’s magic function</a>, once its first version was complete. Its decision record was rebuilt from working notes, review reports and the owner’s messages in the session transcripts. Then each reason was checked against the exchange it came from, including the assistant’s replies. None of the four findings is specific to mathematics.</p>
+<ul>
+  <li><strong>Fluent reasons that were never given.</strong> Before the check, each of the record’s 24 entries stated a reason. After it, 6 said “no reason recorded”, in whole or in part; in one of them the old reason survives, marked reconstructed. One entry had read “a remark between a theorem and its proof interrupts the statement and pre-empts the proof”; the transcripts record no such reason. The assistant that wrote the record, with the owner’s messages in hand, had supplied a plausible reason where none had been given. A process record can be confabulated, like the work itself. <span class="label">(checked: the record before and after the check, against the transcripts; none of these is published)</span></li>
+  <li><strong>Unreviewed decisions were invisible.</strong> The record attributes 20 decisions, or parts of decisions, to the assistant, and the owner had reviewed 3 of them. The finished page didn’t show which decisions were the assistant’s or whether they had been reviewed, so the owner had no list to review, and a reader couldn’t tell whose judgment a choice rested on. <span class="label">(checked: counted in the page’s decisions.md, 2026-12-07)</span></li>
+  <li><strong>Claims without support.</strong> An audit found 54 substantive claims with no proof, label or citation, 5 of them used in the main chain of proof, such as “SL₂(ℤ) is generated by S and T”. <span class="label">(checked: the audit of 2026-12-06, unpublished)</span> The 5 are not yet fixed (2026-12-07).</li>
+  <li><strong>Script outputs weren’t saved.</strong> Every “checked” claim pointed to a script, but no output had been saved, so confirming a claim meant rerunning the script. The outputs have since been saved. One claim in the decision record rested on a computation with no saved script, and is now labelled unchecked. <span class="label">(checked: the audit of 2026-12-06, unpublished; the page’s <code>scripts/out/</code>)</span></li>
+</ul>
+<p>The pilot also changed the convention. The first version labelled only how a claim is known. The owner pointed out that proofs also come from somewhere, which matters for credit and for how much checking they need, so origin became a second label. The first version also had a review field only for the assistant’s decisions. But 4 of the 6 reasons that had never been given were in entries for the owner’s own decisions, written up by the assistant, so now every entry the assistant writes has one. <span class="label">(checked: the record after the check; unpublished)</span></p>
+
+<h2 id="limits">Limits</h2>
+<ul>
+  <li><strong>One pilot, on one kind of work:</strong> an expository page in mathematics, with one owner and one assistant. The convention is written for any work, but it is untested elsewhere.</li>
+  <li><strong>The second pilot</strong>, under way, is a model that composes keyboard music in Bach’s style, built from a small corpus of his keyboard suites. It brings in what the first lacked: judgments of quality that nothing certifies, and hypotheses tested on a small corpus.</li>
+  <li><strong>Who checked it.</strong> The record was largely written by the assistant, and checked in part by the owner and by fresh instances of the same model, not by independent people.</li>
+  <li><strong>Honesty.</strong> A record can show that no reason was given. It can’t show that a stated reason was the real one.</li>
+  <li><strong>What labels mean.</strong> Labels say how a claim is known, not that it is true.</li>
+</ul>
+
+<h2 id="related">Related work</h2>
+<ul>
+  <li><strong>Reproducible research.</strong> Buckheit and Donoho, “<a href="https://doi.org/10.1007/978-1-4612-2544-7_5">WaveLab and Reproducible Research</a>” (in <em>Wavelets and Statistics</em>, Springer, 1995), paraphrasing Jon Claerbout: an article about computational science “is not the scholarship itself, it is merely advertising of the scholarship”; the scholarship is the software and instructions that generated the figures. Publishing the checking scripts follows it.</li>
+  <li><strong>Architecture decision records.</strong> Michael Nygard, “<a href="https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions">Documenting Architecture Decisions</a>” (2011): one short, numbered file per design decision in software, with its context, the decision, its status and its consequences; a reversed decision is kept and marked superseded. Later templates such as <a href="https://adr.github.io/madr/">MADR</a> add the decision-makers and the options considered. The decision record here adds a review field, filled in after the fact: for the assistant’s decisions, because the assistant often acts before the owner sees them, and for the owner’s own, as a check that the entry records what they decided and why. It also marks whether each reason was given at the time or reconstructed later. And it departs from them twice: it is one file, grouped by part of the work, and a replaced decision is deleted, since version control keeps it.</li>
+  <li><strong>Reporting selection.</strong> Simmons, Nelson and Simonsohn, “<a href="https://doi.org/10.1177/0956797611417632">False-Positive Psychology</a>” (<em>Psychological Science</em>, 2011): flexibility in collecting, analysing and reporting data makes false positives far more likely than the nominal rate; their remedy is disclosure, in six requirements for authors. The selection rule is a disclosure rule of that kind. Gelman and Loken’s “<a href="https://sites.stat.columbia.edu/gelman/research/unpublished/p_hacking.pdf">garden of forking paths</a>” (2013) goes further: an analysis chosen in light of the data misleads even when only one analysis is run, and reporting counts doesn’t fix that.</li>
+  <li><strong>TRACE</strong> (Muellerklein, UC Berkeley, <a href="https://ucospo.net/events/uc-open-2026/talks/who-did-the-thinking/">2026</a>): an open-source protocol that records, for each session of AI-assisted research, who proposed each methodological decision and whether it was accepted, revised or rejected. Each decision carries its rationale. It is the closest we found. TRACE captures each session as it happens and never rewrites what it captured; the record here is curated to the current state of the work, separates reasons given at the time from reasons reconstructed later, and labels how each claim is known.</li>
+  <li><strong>Disclosure statements</strong>, such as the “Model Facts” table in Iacono’s “<a href="https://arxiv.org/abs/2607.24032">The Half-Lives of Generative-AI Evidence</a>” (2026): one table per work of the exact model, provider, access route, dates and settings used, with a statement of what the AI did.</li>
+</ul>
+<p class="label">Searched 2026-12-05 and 2026-12-07; not exhaustive.</p>
+
+
+<p class="meta">How this page was made: Claude, Anthropic’s AI model (Opus 5.5), drafted the text; Kenny Chen directed it, and reviewed it before publication. Its decisions, and those behind the convention, are in <a href="https://github.com/kclisp/kclisp.github.io/blob/main/process-record/decisions.md">decisions.md</a>. Source: <a href="https://github.com/kclisp/kclisp.github.io">github.com/kclisp/kclisp.github.io</a>. This page and the convention: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p> <!-- decisions.md: the page as a whole. -->
+</main>
+</body>
+</html>
