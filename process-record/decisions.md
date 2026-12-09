@@ -33,6 +33,12 @@ Decisions about this page and the convention it presents ([convention.md](conven
 
 ## The convention: the record as a whole
 
+### "Limits" lists only what this convention can't do or hasn't shown; what is true of every record is left out
+- Decided: Kenny, 2026-12-08, from Claude's proposal; reviewed by Kenny: no
+- Why: Claude, proposing: that a stated reason may not be the real one, and that a label says how a claim is known rather than that it is true, hold for every record, and the rules already say exactly what is claimed ("the reason given at the time"; "how it is known"). Under "Limits" they read as defects of this convention.
+- Rejected: the "Honesty" and "What labels mean" items (2026-12-07 to 2026-12-08).
+- Applies to: "Limits"
+
 ### The record shows how claims are known and who answers for decisions, not whether anyone understands the work; the page says so
 - Decided: Kenny, 2026-12-08, from Claude's proposal; reviewed by Kenny: no
 - Why: Claude, proposing: O'Sullivan's essay is about understanding, and the record can't show it: a computation can certify a claim nobody can explain, and an owner can approve a decision they couldn't have made.
