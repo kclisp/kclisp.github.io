@@ -7,6 +7,8 @@ This repository uses two licenses.
 
 Quotations from the works cited on the pages are not covered by either license; they remain under their authors' copyright.
 
+The pictures of manuscripts in `nba-errata/manuscripts/` are details of scans by the Staatsbibliothek zu Berlin, which releases them under the Public Domain Mark 1.0: https://creativecommons.org/publicdomain/mark/1.0/. They are in the public domain here too.
+
 ## MIT License
 
 Copyright (c) 2026 Kenny Chen

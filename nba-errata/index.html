@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suspected errors in the New Bach Edition’s English and French Suites</title>
+<meta name="description" content="Four bars where the New Bach Edition of Bach’s English and French Suites prints something none of the sources we checked has, and a tie that only one has.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='10' cy='11' r='7' fill='%233a6ea5'/%3E%3Ccircle cx='22' cy='11' r='7' fill='%233a6ea5'/%3E%3Ccircle cx='16' cy='22' r='7' fill='%233a6ea5'/%3E%3C/svg%3E">
+<style>
+  /* decisions.md: dark by default; the scores stay white paper. */
+  :root{color-scheme:dark;--bg:#141413;--ink:#f0efec;--ink2:#c3c2b7;--muted:#9c9a92;--line:#2c2c2a;--card:#1b1b1a;--accent:#6da7ec;
+    --serif:"Charter","Bitstream Charter","Iowan Old Style","Source Serif 4",Georgia,"DejaVu Serif",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  html{background:var(--bg);color:var(--ink)}
+  body{margin:0;font-family:var(--serif);line-height:1.6;font-size:1.06rem}
+  main{max-width:50rem;margin:0 auto;padding:3rem 1.4rem 4rem}
+  nav{font-family:var(--sans);font-size:14px;margin:0 0 2rem}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1{font-size:2.1rem;line-height:1.2;margin:0 0 .5rem;letter-spacing:-.01em}
+  .sub{color:var(--ink2);margin:0 0 2rem}
+  h2{font-size:1.35rem;line-height:1.3;margin:2.8rem 0 .6rem}
+  h2 small{display:block;font-size:1rem;font-weight:400;color:var(--ink2)}
+  p{margin:.7rem 0}
+  ul{margin:.5rem 0 .9rem;padding-left:1.4rem}
+  li{margin:.35rem 0}
+  .wide{overflow-x:auto}
+  table{border-collapse:collapse;font-family:var(--sans);font-size:14.5px;line-height:1.4;width:100%;min-width:34rem}
+  th,td{text-align:left;vertical-align:top;padding:.5rem .8rem .5rem 0;border-bottom:1px solid var(--line)}
+  th{color:var(--muted);font-weight:600}
+  @media (max-width:40rem){table{min-width:0;font-size:13px} th,td{padding-right:.55rem}}
+  .figs{display:flex;flex-wrap:wrap;gap:.9rem;margin:1rem 0}
+  figure{margin:0;max-width:100%}
+  figure img{display:block;box-sizing:border-box;max-width:100%;height:auto;background:#fff;padding:12px;border-radius:6px}
+  figcaption{font-family:var(--sans);font-size:14px;color:var(--ink2);margin:0 0 .35rem}
+  .ms figure img{padding:0;border-radius:0 0 4px 4px}
+  .crop{display:block;width:fit-content;position:relative;padding-top:7px;max-width:100%}
+  .crop i{position:absolute;top:0;height:5px;background:var(--accent);border-radius:2px}
+  .view{border-left:3px solid var(--accent);padding-left:.9rem}
+  .meta{font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:2.6rem;border-top:1px solid var(--line);padding-top:1rem}
+  .meta a{text-decoration:underline}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../">Kenny’s Slop</a></nav>
+
+<h1>Suspected errors in the New Bach Edition’s English and French Suites</h1>
+<p class="sub">Four bars where the edition prints something that none of the sources we checked has, and a tie that only one has. December 2026.</p>
+
+<p>The New Bach Edition (Neue Bach-Ausgabe, NBA) is the scholarly edition of Bach’s complete works. Alfred Dürr edited its English Suites (volume V/7, 1979) and French Suites (V/8, 1980, in an earlier and a later version). We are correcting a digital text of the suites against these two volumes, and at four places we don’t follow their notes. Three are almost certainly misprints. At the fourth, Dürr changed the text on purpose and says so, and we disagree with the change. The fifth place is a tie that we follow but doubt.</p>
+
+<div class="wide"><table>
+<tr><th>Place</th><th>The NBA</th><th>The sources</th><th>Our view</th></tr>
+<tr><td><a href="#p807">BWV&nbsp;807 Prelude, m.&nbsp;63</a></td><td>inner voice starts on A3</td><td>G3</td><td>almost certainly a misprint</td></tr>
+<tr><td><a href="#p813">BWV&nbsp;813 Allemande, m.&nbsp;7</a></td><td>A4 G4 F♯4 G4: eighth, 32nd, 32nd, 16th</td><td>16th, 32nd, 32nd, eighth (three of four)</td><td>almost certainly a misprint</td></tr>
+<tr><td><a href="#p814">BWV&nbsp;814 Sarabande, m.&nbsp;8</a></td><td>A3 F♯3: eighth, 16th</td><td>16th, eighth</td><td>almost certainly a misprint</td></tr>
+<tr><td><a href="#p808">BWV&nbsp;808 Prelude, m.&nbsp;6</a></td><td>second chord without G3</td><td>with G3</td><td>the editor’s change; we would keep the G3</td></tr>
+<tr><td><a href="#p810">BWV&nbsp;810 Gigue, m.&nbsp;12</a></td><td>B4 tied from one voice to the other</td><td>the tie in one of four</td><td>doubtful</td></tr>
+</table></div>
+
+<p>In each pair of examples the second is the NBA’s text with only the notes, or the tie, in question changed. Those are blue on a yellow band. Ornaments are left out, and so are ties into or out of an example. The spacing is ours, not the edition’s. Above each picture of a manuscript a blue bar marks the place, and a click enlarges the picture. C4 is middle C.</p>
+
+<h2 id="p807">English Suite No.&nbsp;2, Prelude, m.&nbsp;63: A3 instead of G3 <small>A minor, BWV&nbsp;807. NBA V/7, p.&nbsp;22</small></h2>
+<div class="figs">
+<figure><figcaption>The NBA, mm.&nbsp;62–63</figcaption><img src="figures/807-nba.svg" width="400" height="146" alt="Measures 62 and 63 as the NBA prints them: the inner voice begins m.&nbsp;63 on A3."></figure>
+<figure><figcaption>The sources, mm.&nbsp;62–63</figcaption><img src="figures/807-sources.svg" width="400" height="146" alt="The same with G3 at the start of m.&nbsp;63’s inner voice."></figure>
+</div>
+<div class="figs ms">
+<figure><figcaption>Kayser (P&nbsp;1072)</figcaption><a class="crop" href="manuscripts/807-P1072.jpg"><i style="left:53%;width:5%"></i><img src="manuscripts/807-P1072.jpg" width="291" height="170" alt="Measures 62 and 63 in Kayser’s copy; the inner voice of m.&nbsp;63 starts on G3, in the bass staff."></a></figure>
+<figure><figcaption>Bammler (N.Mus.ms. 365)</figcaption><a class="crop" href="manuscripts/807-NMus365.jpg"><i style="left:44%;width:5%"></i><img src="manuscripts/807-NMus365.jpg" width="401" height="170" alt="The same place in Bammler’s copy, with the same G3."></a></figure>
+</div>
+<ul>
+<li><strong>Manuscripts.</strong> The edition’s principal source, the copy by Bach’s pupil Bernhard Christian Kayser (P&nbsp;1072), has G3. So does Bammler’s (N.Mus.ms. 365), which Dürr also used. In both, the inner voice stands in the bass staff. The NBA moves it to the upper one, which may be where the slip came in.</li>
+<li><strong>The critical report.</strong> Dürr’s report (1981, p.&nbsp;125) lists where the sources differ from his text. It has remarks on mm.&nbsp;61 and 65, but none on this note, so he doesn’t seem to have known that the print differs from his sources here.</li>
+<li><strong>The music.</strong> The inner voice repeats G3 through m.&nbsp;62. In m.&nbsp;63 that G3 becomes a seventh above the bass’s A2 and resolves down to F♯3. Seven bars earlier the NBA has the same bar a fourth higher, note for note, and there the inner voice goes from C4 to B3, which answers to G3 and F♯3 here. Two bars later the bar comes about a third higher, with B3 to A♯3.</li>
+<li><strong>Other editions.</strong> The old Bach-Gesellschaft edition (BGA, vol.&nbsp;45/1) and Henle’s of 1971 print G3.</li>
+</ul>
+<div class="figs"><figure><figcaption>The parallel place a fourth higher, mm.&nbsp;55–56, in the NBA</figcaption><img src="figures/807-parallel.svg" width="381" height="130" alt="Measures 55 and 56: the inner voice repeats C4 through m.&nbsp;55 and starts m.&nbsp;56 on C4, resolving to B3."></figure></div>
+<p class="view">Almost certainly a misprint.</p>
+
+<h2 id="p813">French Suite No.&nbsp;2, Allemande, m.&nbsp;7: two note values swapped <small>C minor, BWV&nbsp;813, later version. NBA V/8, p.&nbsp;72</small></h2>
+<div class="figs">
+<figure><figcaption>The NBA</figcaption><img src="figures/813-nba.svg" width="368" height="157" alt="Measure 7 as the NBA prints it: the lower voice’s third beat is an eighth, two thirty-seconds and a sixteenth."></figure>
+<figure><figcaption>Three of the sources</figcaption><img src="figures/813-sources.svg" width="377" height="157" alt="The same with a sixteenth, two thirty-seconds and an eighth."></figure>
+</div>
+<div class="figs ms">
+<figure><figcaption>Anna Magdalena Bach (P&nbsp;225)</figcaption><a class="crop" href="manuscripts/813-P225.jpg"><i style="left:8%;width:28%"></i><img src="manuscripts/813-P225.jpg" width="302" height="170" alt="Beats 3 and 4 of m.&nbsp;7: the lower voice has a sixteenth, two thirty-seconds and an eighth."></a></figure>
+<figure><figcaption>Vogler (P&nbsp;420)</figcaption><a class="crop" href="manuscripts/813-P420.jpg"><i style="left:9%;width:33%"></i><img src="manuscripts/813-P420.jpg" width="303" height="170" alt="The same rhythm."></a></figure>
+<figure><figcaption>Gerber (P&nbsp;1221)</figcaption><a class="crop" href="manuscripts/813-P1221.jpg"><i style="left:11%;width:31%"></i><img src="manuscripts/813-P1221.jpg" width="298" height="170" alt="The same rhythm."></a></figure>
+<figure><figcaption>Kayser (P&nbsp;418)</figcaption><a class="crop" href="manuscripts/813-P418.jpg"><i style="left:4%;width:28%"></i><img src="manuscripts/813-P418.jpg" width="255" height="170" alt="A sixteenth, two thirty-seconds and another sixteenth."></a></figure>
+</div>
+<ul>
+<li><strong>Manuscripts.</strong> Anna Magdalena Bach’s notebook of 1725 (P&nbsp;225), Vogler’s copy (P&nbsp;420) and Gerber’s (P&nbsp;1221) have sixteenth, two thirty-seconds, eighth. Kayser’s (P&nbsp;418) is a sixteenth short, because its last note is a sixteenth too, but it begins like the others.</li>
+<li><strong>The music.</strong> Leaving out the longer runs, a pair of thirty-seconds comes 26 more times in the NBA’s text of this movement, always on the second sixteenth of the beat. Five of those have the sources’ whole rhythm, and two of the five are the very next beats, in the upper voice. Only here does the pair come after an eighth.</li>
+<li><strong>The NBA itself.</strong> Its text of the earlier version (p.&nbsp;10) has the sources’ rhythm. In the later version the G4 that ends the figure is printed right above the bass’s C3, on the half beat, where the sources have it. In the printed rhythm it should stand a sixteenth later, under the E♭5.</li>
+<li><strong>Other editions.</strong> The BGA has the sources’ rhythm.</li>
+</ul>
+<p class="view">Almost certainly a misprint: the second beam is at the wrong end of the group.</p>
+
+<h2 id="p814">French Suite No.&nbsp;3, Sarabande, m.&nbsp;8: two note values swapped <small>B minor, BWV&nbsp;814, later version. NBA V/8, p.&nbsp;86</small></h2>
+<div class="figs">
+<figure><figcaption>The NBA</figcaption><img src="figures/814-nba.svg" width="245" height="153" alt="Measure 8 as the NBA prints it: on beat 2, after a sixteenth rest, A3 is an eighth and F sharp 3 a sixteenth."></figure>
+<figure><figcaption>The sources’ rhythm</figcaption><img src="figures/814-sources.svg" width="249" height="153" alt="The same with A3 a sixteenth and F sharp 3 an eighth."></figure>
+</div>
+<div class="figs ms">
+<figure><figcaption>Kayser (P&nbsp;418)</figcaption><a class="crop" href="manuscripts/814-P418.jpg"><i style="left:39%;width:12%"></i><img src="manuscripts/814-P418.jpg" width="232" height="170" alt="Measure 8, much corrected: A3 is a sixteenth and F sharp 3 an eighth."></a></figure>
+<figure><figcaption>Gerber (P&nbsp;1221)</figcaption><a class="crop" href="manuscripts/814-P1221.jpg"><i style="left:44%;width:10%"></i><img src="manuscripts/814-P1221.jpg" width="232" height="170" alt="The same rhythm."></a></figure>
+<figure><figcaption>Anonymous (P&nbsp;804)</figcaption><a class="crop" href="manuscripts/814-P804.jpg"><i style="left:45%;width:11%"></i><img src="manuscripts/814-P804.jpg" width="326" height="170" alt="The same rhythm."></a></figure>
+</div>
+<p>The two notes are beamed together, and the short second beam that marks the sixteenth is on the wrong note. (The A3 also has a second stem, which holds it into beat 3; the example leaves that out.)</p>
+<ul>
+<li><strong>Manuscripts.</strong> Kayser’s copy (P&nbsp;418), Gerber’s (P&nbsp;1221) and an anonymous one (P&nbsp;804) all have sixteenth–eighth. So does Oley’s (P&nbsp;1073), by the example in Henle’s commentary; we haven’t seen that one. The copies differ in other details of the bar, but not in this. Kayser’s bar is much corrected, and in it the F♯3 held over from beat 1 has a dot, probably left from the earlier version. A dotted F♯3 would suit the NBA’s rhythm, but the NBA prints no dot.</li>
+<li><strong>The NBA itself.</strong> Its text of the earlier version (p.&nbsp;24) has sixteenth–eighth. In the later version the held F♯3 is a plain eighth, so it ends on the half beat, exactly where the sources’ next F♯3 comes in. The printed rhythm leaves a gap of a sixteenth between the two. The next F♯3 is also printed clearly to the left of the bass’s sixteenth D3, though by its printed value the two sound together.</li>
+<li><strong>Other editions.</strong> The BGA writes the bar differently, but it too has F♯3 on the second half of beat 2.</li>
+</ul>
+<p class="view">Almost certainly a misprint, of the same kind as the one above.</p>
+
+<h2 id="p808">English Suite No.&nbsp;3, Prelude, m.&nbsp;6: a G3 removed by the editor <small>G minor, BWV&nbsp;808. NBA V/7, p.&nbsp;38</small></h2>
+<div class="figs">
+<figure><figcaption>The NBA, mm.&nbsp;5–7</figcaption><img src="figures/808-nba.svg" width="429" height="149" alt="Measures 5 to 7 as the NBA prints them: the second chord of m.&nbsp;6 is G2, B flat 2, D3, without G3."></figure>
+<figure><figcaption>The sources, mm.&nbsp;5–7</figcaption><img src="figures/808-sources.svg" width="429" height="149" alt="The same with G3 on top of the second chord of m.&nbsp;6."></figure>
+</div>
+<div class="figs ms">
+<figure><figcaption>Kayser (P&nbsp;1072), mm.&nbsp;5–7</figcaption><a class="crop" href="manuscripts/808-P1072.jpg"><i style="left:44%;width:10%"></i><img src="manuscripts/808-P1072.jpg" width="178" height="170" alt="The second chord of m.&nbsp;6 has G3 on top."></a></figure>
+<figure><figcaption>Bammler (N.Mus.ms. 365)</figcaption><a class="crop" href="manuscripts/808-NMus365.jpg"><i style="left:48%;width:9%"></i><img src="manuscripts/808-NMus365.jpg" width="229" height="170" alt="The same chord with G3."></a></figure>
+<figure><figcaption>Am.B 489</figcaption><a class="crop" href="manuscripts/808-AmB489.jpg"><i style="left:42%;width:9%"></i><img src="manuscripts/808-AmB489.jpg" width="283" height="170" alt="The same chord with G3."></a></figure>
+<figure><figcaption>Mm.&nbsp;184–186 in Bach’s hand (P&nbsp;1072)</figcaption><a class="crop" href="manuscripts/808-186-P1072.jpg"><i style="left:85%;width:8%"></i><img src="manuscripts/808-186-P1072.jpg" width="246" height="170" alt="The second chord of m.&nbsp;186, without G3."></a></figure>
+</div>
+<ul>
+<li><strong>Manuscripts.</strong> Every source Dürr used has the G3 in the bar’s second chord, by his own critical report (1981, p.&nbsp;136). We checked three: Kayser’s copy (P&nbsp;1072), Bammler’s (N.Mus.ms. 365) and Am.B 489.</li>
+<li><strong>Dürr’s reason.</strong> The bar comes back as m.&nbsp;186. In Kayser’s copy Bach wrote mm.&nbsp;181–187 in himself, and there the chord has no G3 (p.&nbsp;138). So Dürr matched m.&nbsp;6 to the bar that survives in Bach’s hand: “in NBA Angleichung an den autograph überlieferten T. 186” (in the NBA, matched to m.&nbsp;186, which survives in autograph). He did the same at m.&nbsp;114, where one group of sources has his reading (p.&nbsp;137).</li>
+<li><strong>Why we would keep it.</strong> Bach’s m.&nbsp;186 shows how he wrote the bar the second time, not that he wanted the first one changed, and he left m.&nbsp;6 alone in the same copy. He may have forgotten it, as Dürr assumes for another change, in mm.&nbsp;9 and 11 (p.&nbsp;136). But there a few copies do have the changed reading. For m.&nbsp;6 none does.</li>
+<li><strong>Other editions.</strong> The BGA and Henle’s of 1971 print the G3.</li>
+</ul>
+<p class="view">Not a misprint but an editorial decision, openly documented. We think the sources should stand.</p>
+
+<h2 id="p810">English Suite No.&nbsp;5, Gigue, m.&nbsp;12: a doubtful tie <small>E minor, BWV&nbsp;810. NBA V/7, p.&nbsp;86</small></h2>
+<div class="figs">
+<figure><figcaption>The NBA, mm.&nbsp;11–12</figcaption><img src="figures/810-nba.svg" width="291" height="135" alt="Measures 11 and 12 as the NBA prints them: in m.&nbsp;12 the upper voice’s B4 is tied to the lower voice’s B4."></figure>
+<figure><figcaption>Without the tie</figcaption><img src="figures/810-others.svg" width="291" height="135" alt="The same without the tie."></figure>
+</div>
+<div class="figs ms">
+<figure><figcaption>Kayser (P&nbsp;1072), m.&nbsp;12</figcaption><a class="crop" href="manuscripts/810-P1072.jpg"><i style="left:44%;width:21%"></i><img src="manuscripts/810-P1072.jpg" width="204" height="170" alt="A small arc between the upper voice’s B4 and the lower voice’s B4, touching the second."></a></figure>
+<figure><figcaption>Bammler (N.Mus.ms. 365)</figcaption><a class="crop" href="manuscripts/810-NMus365.jpg"><i style="left:21%;width:28%"></i><img src="manuscripts/810-NMus365.jpg" width="178" height="170" alt="No arc between the two B4s."></a></figure>
+<figure><figcaption>Am.B 489</figcaption><a class="crop" href="manuscripts/810-AmB489.jpg"><i style="left:25%;width:26%"></i><img src="manuscripts/810-AmB489.jpg" width="131" height="170" alt="No arc between the two B4s."></a></figure>
+</div>
+<p>The upper voice’s B4 is tied to the lower voice’s B4, so the lower voice doesn’t strike the middle note of its own beamed C4 B4 A4.</p>
+<ul>
+<li><strong>Manuscripts.</strong> The tie is in Kayser’s copy (P&nbsp;1072), the edition’s principal source. Bammler’s (N.Mus.ms. 365) and Am.B 489 don’t have it, nor does <a href="https://digitalesammlungen.bach-leipzig.de/main/thumbnailview/fc=5%3A6872">Gerber’s</a> (Leipzig, Rara I, 12), which was copied from Kayser’s.</li>
+<li><strong>The critical report.</strong> Dürr says himself that only Kayser has the tie (p.&nbsp;167). One group of sources has a slur over the upper voice’s first two notes, which he thinks may be a misreading.</li>
+<li><strong>The music.</strong> In m.&nbsp;20 the upper voice’s E4 is followed by the bass’s E4 in just this way, and neither the NBA nor any of these four copies ties them. We know of six other ties from one voice to another in the English and French Suites. Each leads into a voice that is only entering or into a chord, not into the middle of a beamed line.</li>
+<li><strong>Other editions.</strong> The BGA has no tie. Henle’s of 1971 has it. Henle’s newer commentary lists it as Kayser’s reading.</li>
+</ul>
+<p class="view">Not a misprint, and not without a source. We doubt the tie, but we haven’t taken it out of our text.</p>
+
+<h2 id="limits">What we haven’t checked</h2>
+<ul>
+<li><strong>The critical report for the French Suites</strong> (V/8, 1982). We haven’t seen it. It should list where the sources differ from Dürr’s text, so it could show whether he meant either French reading.</li>
+<li><strong>Later printings.</strong> We used the scans on IMSLP. Bärenreiter may have corrected some of these since.</li>
+<li><strong>The remaining copies.</strong> For each place we read only the manuscripts named above.</li>
+</ul>
+<p>If you can fill one of these gaps, or know of another such place, please <a href="https://github.com/kclisp/kclisp.github.io/issues">open an issue</a>.</p>
+
+<h2 id="references">References</h2>
+<ul>
+<li><strong>The NBA:</strong> <a href="https://imslp.org/wiki/6_English_Suites,_BWV_806-811_(Bach,_Johann_Sebastian)">V/7</a> and <a href="https://imslp.org/wiki/6_French_Suites,_BWV_812-817_(Bach,_Johann_Sebastian)">V/8</a> on IMSLP; Dürr’s critical report on V/7 (1981).</li>
+<li><strong>Other editions:</strong> BGA vol.&nbsp;45/1, pp.&nbsp;18, 30, 66, 94 and 102; Henle, English Suites (ed. Steglich, 1971): Suites 1–3, pp.&nbsp;20 and 36; Suites 4–6, p.&nbsp;34.</li>
+<li><strong>Henle’s commentaries</strong> on its newer editions by Ullrich Scheideler: <a href="https://www.henle.de/media/31/a6/05/1789722244/HN_1595_Bemerkungen.pdf">English Suites</a> (HN 1595) and <a href="https://www.henle.de/media/44/49/e0/1697725622/1593-1697725622-sync.pdf">French Suites</a> (HN 1593). They report no variant of these notes at 807 m.&nbsp;63, 808 m.&nbsp;6 or 813 m.&nbsp;7; at 814 m.&nbsp;8 they say the edition follows Kayser, and at 810 m.&nbsp;12 they give the tie as Kayser’s (p.&nbsp;134).</li>
+<li><strong>The manuscripts</strong> shown here are in the Staatsbibliothek zu Berlin, which releases its scans under the <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark</a>. We cropped them and changed nothing else. The whole pages, by image number: <a href="https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN819554944">P&nbsp;1072</a> (14, 19, 21, 36), <a href="https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN856891185">N.Mus.ms. 365</a> (15, 26, 41), <a href="https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN833527568">Am.B 489</a> (27, 49), <a href="https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN862771390">P&nbsp;225</a> (96), <a href="https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN817461868">P&nbsp;420</a> (11), <a href="https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN821056670">P&nbsp;1221</a> (13, 23), <a href="https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN770599850">P&nbsp;418</a> (12, 23), <a href="https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN779693876">P&nbsp;804</a> (354).</li>
+</ul>
+
+<p class="meta">How this page was made: Kenny Chen spotted the three misprints and questioned the tie; Claude, Anthropic’s AI model (Opus 5.6), found the change in BWV&nbsp;808 in Dürr’s report, looked the places up in the manuscripts and editions, engraved the examples and drafted the text. Both read the manuscripts for BWV&nbsp;807 and 808; the others were read by Claude alone. Decisions: <a href="https://github.com/kclisp/kclisp.github.io/blob/main/nba-errata/decisions.md">decisions.md</a>. Source: <a href="https://github.com/kclisp/kclisp.github.io">github.com/kclisp/kclisp.github.io</a>. Text and engraved examples <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, code MIT; the pictures of the manuscripts are in the public domain.</p>
+</main>
+</body>
+</html>
