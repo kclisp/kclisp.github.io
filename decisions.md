@@ -24,6 +24,14 @@ Decisions that apply to the whole repository. Each page's own decisions are in i
 - Rejected: a repository per page (Claude's first suggestion): its per-page cost. Separate histories, issue trackers and collaborators don't matter for static pages.
 - Applies to: the repository layout; each page folder's `index.html` redirects to its `site/`.
 
+### The hub lists the pages newest first, by date of publication
+- Decided: Kenny, 2026-12-24 ("let's just make it reverse-chronological?"); reviewed by Kenny: no.
+- Why: no reason recorded. Kenny had objected that Claude's first criterion was "somewhat harder to measure by"; a date needs no judgement.
+- Rejected (both Claude's proposals):
+  - what a first-time visitor should see first: a new judgement for every page.
+  - pages about a subject first, oldest first, and pages about the site itself last. Claude's case for it: the pages are standalone and get revised, so the newest isn't the one to read first, and newest first puts the E8 page, the most substantial one, at the bottom.
+- Applies to: the list in `index.html`; a new page goes at the top.
+
 ### The repository was published with a clean history
 - Decided:
   - Kenny, 2026-12-05: a clean history; reviewed by Kenny: no.
@@ -59,7 +67,7 @@ Decisions that apply to the whole repository. Each page's own decisions are in i
 - Rejected:
   - publishing after the Bach pilot (Claude's proposal): the delay buys little once the limits are stated.
   - presenting it as a standard: one pilot on one page doesn't support that claim.
-- Applies to: `process-record/`; the hub's second entry; the link from the E8 page's "How this page was made" note.
+- Applies to: `process-record/`; its entry on the hub; the link from the E8 page's "How this page was made" note.
 
 ## Review before publication
 
