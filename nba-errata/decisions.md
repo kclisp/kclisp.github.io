@@ -39,7 +39,7 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 
 ### The tie in the Gigue of BWV 810, m. 12, is on the page as doubtful, apart from the four
 - Decided: Kenny, 2026-12-24, that it belongs here ("the questionable tie across voices that we noticed"); how it is put: Claude; reviewed by Kenny: no.
-- Why: it has a source, Kayser's copy, so it is neither a misprint nor against every source. What speaks against it: three other copies and the BGA lack it, Dürr reports it as Kayser's alone, the twin bar 20 has none, and no other tie found in the suites leads into the middle of a beamed voice. The corpus keeps it (its rule 1), and the page says so.
+- Why: it has a source, Kayser's copy, so it is neither a misprint nor against every source. What speaks against it: three other copies and the BGA lack it, Dürr reports it as Kayser's alone, the twin bar 20 has none, and no other tie found in the suites leads into the middle of a beamed voice. The page first said that the corpus kept it, under its rule of following the NBA. Then (Kenny, 2026-12-24) the corpus leaves it out, and the page says that.
 - Applies to: section `#p810`, the table's last row, the subtitle.
 
 ### The page is dark by default, with the scores on white
