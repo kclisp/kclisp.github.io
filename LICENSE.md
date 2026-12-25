@@ -9,6 +9,8 @@ Quotations from the works cited on the pages are not covered by either license; 
 
 The pictures of manuscripts in `nba-errata/manuscripts/` are details of scans by the Staatsbibliothek zu Berlin, which releases them under the Public Domain Mark 1.0: https://creativecommons.org/publicdomain/mark/1.0/. They are in the public domain here too.
 
+In `dcml-errata/`, the pictures of printed editions (`img/`) are cut from scans on IMSLP and are not covered by either license. The engravings (`engr/`), the patches (`patches.json`) and the harmony labels in `items.json` come from DCML’s [bach_en_fr_suites](https://github.com/DCMLab/bach_en_fr_suites), which is licensed under CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
 ## MIT License
 
 Copyright (c) 2026 Kenny Chen

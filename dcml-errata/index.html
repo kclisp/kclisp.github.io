@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wrong notes in DCML’s English and French Suites</title>
+<meta name="description" content="Notes with a wrong pitch or spelling in DCML’s digital scores of Bach’s English and French Suites, each beside the printed editions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='10' cy='11' r='7' fill='%233a6ea5'/%3E%3Ccircle cx='22' cy='11' r='7' fill='%233a6ea5'/%3E%3Ccircle cx='16' cy='22' r='7' fill='%233a6ea5'/%3E%3C/svg%3E">
+<style>
+  /* Dark, with the scores on white paper, as nba-errata/ (its decisions.md). */
+  :root{color-scheme:dark;--bg:#141413;--ink:#f0efec;--ink2:#c3c2b7;--muted:#9c9a92;--line:#2c2c2a;--card:#1b1b1a;--cur:#26364b;--accent:#6da7ec;--was:#ff8a80;
+    --serif:"Charter","Bitstream Charter","Iowan Old Style","Source Serif 4",Georgia,"DejaVu Serif",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  *{box-sizing:border-box;scrollbar-color:#55534e var(--bg);scrollbar-width:thin}
+  html{background:var(--bg);color:var(--ink)}
+  body{margin:0;font-family:var(--serif);line-height:1.55;display:grid;grid-template-columns:15.5rem minmax(0,1fr);height:100vh}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  #side{border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0;font-family:var(--sans);font-size:14px}
+  #side nav{padding:.8rem 1rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem}
+  #list{overflow-y:auto;min-height:0;flex:1}
+  #list h2{font-size:13px;font-weight:600;color:var(--muted);margin:0;padding:.45rem 1rem;position:sticky;top:0;background:var(--card)}
+  #list a{display:block;color:var(--ink2);padding:.14rem 1rem}
+  #list div{display:flex;align-items:center}
+  #list div a{flex:1;padding-left:.5rem}
+  #list input{margin:0 0 0 1rem}
+  input[type=checkbox]{accent-color:var(--accent);width:14px;height:14px}
+  #patch{border-top:1px solid var(--line);padding:.7rem 1rem;color:var(--muted)}
+  button{font:inherit;color:var(--ink);background:var(--card);border:1px solid #55534e;border-radius:4px;padding:.25rem .7rem;cursor:pointer}
+  button:hover:enabled{border-color:var(--accent)}
+  button:disabled{color:var(--muted);cursor:default}
+  #patch p{margin:.45rem 0 0}
+  #patch p button{border:0;background:none;padding:0;color:var(--accent)}
+  #patch p button:hover{text-decoration:underline}
+  .tick{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--sans);font-size:14px;color:var(--ink2);margin:.9rem 0 0;cursor:pointer}
+  #list a:hover{background:var(--card);text-decoration:none}
+  #list a.cur{background:var(--cur);color:var(--ink)}
+  main:focus{outline:none}
+  main{overflow-y:auto;padding:1.6rem 1.8rem 3rem}
+  h1{font-size:2rem;line-height:1.2;margin:0 0 .8rem;letter-spacing:-.01em}
+  h1.bar{font-size:1.3rem;margin:0 0 .5rem}
+  h1.bar small{display:block;font-size:1rem;font-weight:400;color:var(--ink2)}
+  #about{max-width:46rem;font-size:1.06rem}
+  #about h2{font-size:1.25rem;margin:1.8rem 0 .4rem}
+  #about p{margin:.7rem 0}
+  #about li{margin:.35rem 0}
+  .meta{font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:2.2rem;border-top:1px solid var(--line);padding-top:1rem}
+  .meta a{text-decoration:underline}
+  code{font-family:ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:.85em}
+  .wide{overflow-x:auto}
+  table{border-collapse:collapse;font-family:var(--sans);font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:.2rem .65rem;text-align:center;white-space:nowrap}
+  th{font-weight:400;color:var(--muted)}
+  td.was{color:var(--was);font-weight:700}
+  td.now{color:var(--accent);font-weight:700}
+  td small{color:var(--muted);font-size:13px}
+  .more{margin:.6rem 0 0;color:var(--ink2)}
+  #scores{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin-top:1.1rem}
+  figure{margin:0;flex:1 1 15.5rem;min-width:0;max-width:32rem}
+  figcaption{font-family:var(--sans);font-size:14px;color:var(--ink2);margin:0 0 .3rem}
+  figcaption small{color:var(--muted);font-size:13px}
+  figure img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}
+  figure .none{border:1px solid var(--line);border-radius:4px;padding:.8rem;color:var(--ink2)}
+  #step{font-family:var(--sans);font-size:14px;margin:.9rem 0 0;display:flex;gap:1.2rem}
+  @media (max-width:52rem){
+    body{display:block;height:auto}
+    #side{border-right:0;border-bottom:1px solid var(--line)}
+    #list{max-height:11rem}
+    main{overflow:visible;padding:1.2rem 1rem 2.5rem}
+    h1{font-size:1.6rem}
+    figure{flex-basis:100%}
+  }
+</style>
+</head>
+<body>
+<div id="side">
+<nav><a href="../">Kenny’s Slop</a><a href="#about">About, methods</a></nav>
+<div id="list"></div>
+<div id="patch"><button id="save" disabled>Download patch</button><p>Tick <button data-all="1">all</button> or <button data-all="">none</button> · <a href="#patch-help">What it does</a></p></div>
+</div>
+<main tabindex="-1">
+<div id="about" hidden>
+<h1>Wrong notes in DCML’s English and French Suites</h1>
+<p>The Digital and Cognitive Musicology Lab (DCML) at EPFL publishes Bach’s English and French Suites as digital scores with harmonic analyses: <a href="https://github.com/DCMLab/bach_en_fr_suites">bach_en_fr_suites</a>. While correcting a copy of these scores (version 2.2), we found <span id="n1"></span> with a wrong pitch or spelling. This page shows each one beside the printed editions. <a id="first" href="#">Start with the first bar</a>, or pick one from the list.</p>
+<ul>
+<li><strong>Errors.</strong> No edition we compared has DCML’s note: neither the New Bach Edition (Neue Bach-Ausgabe, NBA) nor the older Bach-Gesellschaft edition (BGA).</li>
+<li><strong>Edition differences.</strong> At <span id="n2"></span>, the NBA’s main text has another note, but DCML’s is in the BGA, in the NBA’s earlier version of the French Suites (Version A), or, mostly, in both. These aren’t errors; they are listed for information. BWV&nbsp;816’s Bourrée, m.&nbsp;15, has notes of both kinds and is listed under Errors.</li>
+</ul>
+<p>DCML doesn’t say which edition its notes come from. Its metadata links scans of the BGA, but at some places it has the NBA’s note against the BGA’s, for example in BWV&nbsp;808 Prelude, mm.&nbsp;6, 9, 11 and 114, BWV&nbsp;809 Sarabande, m.&nbsp;19, and BWV&nbsp;811 Gavotte&nbsp;I, m.&nbsp;17. We didn’t search for such places. We left out BWV&nbsp;807 Prelude, m.&nbsp;63, where DCML has the BGA’s note and <a href="../nba-errata/#p807">the NBA is probably wrong</a>.</p>
+<p>Missing and extra notes, rhythms, ties and voices are not covered. Where a bar on the list also differs in one of these, its page says so.</p>
+
+<h2>Methods</h2>
+<ul>
+<li><strong>Finding suspect bars.</strong> We compared DCML’s notes with other digital editions, and with the NBA’s scans as read by music-recognition software (<a href="https://github.com/Audiveris/audiveris">Audiveris</a>). Other bars drew attention because a note looked wrong to Kenny Chen or to a statistical model of Bach’s style.</li>
+<li><strong>Checking them.</strong> Most of the software’s flags were its own misreadings, so Claude (Anthropic’s AI model) or Kenny read the suspect bars in the scans. Where DCML’s note differed from the NBA, we read the BGA too. In the end, Kenny checked every bar on this page against the pictures shown here.</li>
+<li><strong>What this misses.</strong> The list isn’t complete. When we tested the software comparison on 184 corrections of all kinds that we had found in other ways, it pointed to 70% of them. For BWV&nbsp;812, 813 and 815, we had no independent digital edition to compare with.</li>
+</ul>
+
+<h2 id="patch-help">Correcting the scores</h2>
+<p>Each bar with an error has a tick box. “Download patch”, under the list, puts the ticked bars into one file for version 2.2 of DCML’s repository; there, <code>git apply dcml-errata.patch</code> makes the changes.</p>
+<ul>
+<li>The patch changes only the pitch and spelling of the listed notes in <code>MS3/*.mscx</code>. It leaves out the edition differences.</li>
+<li>It doesn’t update <code>notes/</code>, <code>reviewed/</code> or the other files that DCML’s tool <a href="https://github.com/johentsch/ms3">ms3</a> writes from the scores. <code>ms3 review</code> does that; the repository is set up to run it before each commit.</li>
+<li>It doesn’t change harmony labels. At <span id="n3"></span>, the chord of DCML’s label contains DCML’s note but not the NBA’s, so the label may need another look. The page of the bar says so.</li>
+<li>We opened every corrected score in MuseScore 4.7, but none in 3.6.2, the version DCML works with.</li>
+</ul>
+
+<h2>Reading a bar</h2>
+<p>Blue marks the NBA’s note and red DCML’s. For the French Suites, the table gives both versions the NBA prints; we compare with the later one, Version B. “Label” is DCML’s harmony label at the note, with its key. The last five columns locate the note in DCML’s <code>notes/*.notes.tsv</code> (<code>mn_onset</code> is in whole notes). The last picture is our own engraving of DCML’s notes: above, with the NBA’s notes from the table put in; below, as DCML has them. Its grey rests are ours, and it leaves out ornaments and slurs. The ↓ and ↑ keys step through the bars.</p>
+
+<p class="meta">Made by Kenny Chen and Claude (Opus 5.6). Decisions: <a href="https://github.com/kclisp/kclisp.github.io/blob/main/dcml-errata/decisions.md">decisions.md</a>. Source: <a href="https://github.com/kclisp/kclisp.github.io">github.com/kclisp/kclisp.github.io</a>. The editions’ pictures are cut from scans on IMSLP: NBA <a href="https://imslp.org/wiki/6_English_Suites,_BWV_806-811_(Bach,_Johann_Sebastian)">V/7</a> (1979) and <a href="https://imslp.org/wiki/6_French_Suites,_BWV_812-817_(Bach,_Johann_Sebastian)">V/8</a> (1980), both edited by Alfred Dürr, and BGA vol.&nbsp;45/1. The engravings, the harmony labels and the patch come from DCML’s files, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Text <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, code MIT.</p>
+</div>
+<div id="bar" hidden></div>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
+const GROUPS = [["error", "Errors"], ["edition", "Edition differences"]];
+const SITE = "https://kclisp.github.io/dcml-errata/";
+let items = [], unticked = new Set();                // (the bars left out of the patch; kept in this browser)
+try { unticked = new Set(JSON.parse(localStorage.getItem("dcml-errata-unticked") || "[]")); } catch {}
+
+const name = it => `BWV ${it.bwv} ${it.mv}, m. ${it.mn}`;
+const errors = () => items.filter(it => it.kind === "error");
+const isError = n => n.class === "DCML error";
+const tick = it => `<input type="checkbox" data-id="${esc(it.id)}" aria-label="${esc(name(it))}: include in the patch"${unticked.has(it.id) ? "" : " checked"}>`;
+
+function list() {
+  $("#list").innerHTML = GROUPS.map(([kind, title]) => {
+    const own = items.filter(it => it.kind === kind);
+    return `<h2>${title} (${own.length} bars)</h2>` +
+      own.map(it => {
+        const link = `<a href="#${esc(it.id)}">${esc(it.bwv)} ${esc(it.mv)}, m. ${esc(it.mn)}</a>`;
+        return kind === "error" ? `<div>${tick(it)}${link}</div>` : link;
+      }).join("");
+  }).join("");
+}
+
+function counts() {
+  const count = test => {
+    const own = items.map(it => it.notes.filter(test).length).filter(k => k);
+    return `${own.reduce((a, b) => a + b, 0)} notes in ${own.length} bars`;
+  };
+  $("#n1").textContent = count(isError);
+  $("#n2").textContent = count(n => !isError(n));
+  $("#n3").textContent = count(n => isError(n) && n.only_dcml);
+  $("#first").href = `#${items[0].id}`;
+}
+
+// One patch from the ticked bars: a list of the changes, which git skips, then the changed lines file by file.
+function patch(data) {
+  const own = errors().filter(it => !unticked.has(it.id));
+  const files = Map.groupBy(own, it => data[it.id].file);
+  const change = it => `${name(it)}: ` + it.notes.filter(isError).map(n => `${n.dcml} to ${n.nba}`).join(", ");
+  return `Pitches and spellings in DCML's bach_en_fr_suites, version 2.2: ${own.length} of the ${errors().length} bars at\n${SITE}\n` +
+    `Only MS3/*.mscx changes. Apply with: git apply dcml-errata.patch\n\n${own.map(change).join("\n")}\n\n` +
+    [...files].map(([file, bars]) => `diff --git a/${file} b/${file}\n--- a/${file}\n+++ b/${file}\n` +
+      bars.flatMap(it => data[it.id].hunks).sort((a, b) => a[0] - b[0]).map(h => h[1]).join("")).join("");
+}
+
+function ticks() {
+  const all = errors().length, k = errors().filter(it => !unticked.has(it.id)).length;
+  $("#save").textContent = `Download patch (${k === all ? `all ${all}` : `${k} of ${all}`} bars)`;
+  $("#save").disabled = !k;
+  document.querySelectorAll("input[data-id]").forEach(box => { box.checked = !unticked.has(box.dataset.id); });
+  try { localStorage.setItem("dcml-errata-unticked", JSON.stringify([...unticked])); } catch {}
+}
+
+function picture(it, key, caption) {
+  const file = it.img[key];
+  return `<figure><figcaption>${caption}${file ? ` <small>p. ${it.page[key]}</small>` : ""}</figcaption>` + (file ?
+    `<a href="img/${esc(file)}" target="_blank"><img src="img/${esc(file)}" alt="${caption}, m. ${esc(it.mn)}"></a>` :
+    `<div class="none">The BGA’s Courante ends differently, in 54 bars, and has no such bar. DCML has the ending of the NBA’s Version B, but for this note.</div>`) +
+    `</figure>`;
+}
+
+function show(it, i) {
+  const remark = n => [n.spelling ? "spelling only" : "", n.tied ? "the NBA ties it from the note before" : "",
+    it.kind === "error" && n.class !== "DCML error" ? n.class : ""].filter(Boolean).join("; ");
+  const remarks = it.notes.some(remark);
+  const rows = it.notes.map(n => `<tr><td class="was">${esc(n.dcml)}</td><td class="now">${esc(n.nba)}</td>` +
+    (it.french ? `<td>${esc(n.a)}</td>` : "") + `<td>${esc(n.bga)}</td>${remarks ? `<td>${esc(remark(n))}</td>` : ""}` +
+    `<td><code>${esc(n.label)}</code> <small>${esc(n.key)}</small></td><td>${esc(n.mc)}</td><td>${esc(n.mn)}</td><td>${esc(n.staff)}</td><td>${esc(n.voice)}</td><td>${esc(n.mn_onset)}</td></tr>`).join("");
+  const second = [...new Set(it.notes.filter(n => isError(n) && n.only_dcml).map(n => `<code>${esc(n.label)}</code>`))];
+  const step = (k, text) => items[k] ? `<a href="#${esc(items[k].id)}">${text}</a>` : "";
+  $("#bar").innerHTML =
+    `<h1 class="bar">BWV ${esc(it.bwv)} ${esc(it.mv)}, m. ${esc(it.mn)}` +
+    `<small>${esc(it.suite)} · ${it.kind === "error" ? "error" : "edition difference"}</small></h1>` +
+    `<div class="wide"><table><tr><th>DCML</th><th>${it.french ? "NBA&nbsp;B" : "NBA"}</th>${it.french ? "<th>NBA&nbsp;A</th>" : ""}<th>BGA</th>` +
+    `${remarks ? "<th></th>" : ""}<th>label</th><th>mc</th><th>mn</th><th>staff</th><th>voice</th><th>mn_onset</th></tr>` +
+    `${rows}</table></div>` +
+    (it.more ? `<p class="more">Also different in the NBA, but not covered here: ${esc(it.more)}.</p>` : "") +
+    (second.length ? `<p class="more">The chord of the label ${second.join(" and of ")} contains DCML’s note but not the NBA’s.</p>` : "") +
+    (it.kind === "error" ? `<label class="tick">${tick(it)} Include in the patch</label>` : "") +
+    `<div id="scores">${picture(it, "NBA", it.french ? "NBA V/8, Version B" : "NBA V/7")}` +
+    `${it.french ? picture(it, "A", "NBA V/8, Version A") : ""}${picture(it, "BGA", "BGA 45/1")}` +
+    `<figure><figcaption>DCML’s notes <small>above: with the NBA’s (blue); below: as they are (red)</small></figcaption>` +
+    `<a href="engr/${esc(it.id)}.svg" target="_blank"><img src="engr/${esc(it.id)}.svg" alt="DCML’s notes, m. ${esc(it.mn)}, with the NBA’s put in and as they are"></a></figure></div>` +
+    `<div id="step">${step(i - 1, "↑ previous")}${step(i + 1, "↓ next")}</div>`;
+}
+
+function route() {
+  const id = decodeURIComponent(location.hash.slice(1)), i = items.findIndex(it => it.id === id);
+  const part = i < 0 && id && document.getElementById(id);
+  $("#about").hidden = i >= 0;
+  $("#bar").hidden = i < 0;
+  if (i >= 0) show(items[i], i);
+  document.querySelectorAll("#list a").forEach((a, k) => a.classList.toggle("cur", k === i));
+  const cur = $("#list a.cur");
+  if (cur) cur.scrollIntoView({block: "nearest"});
+  $("main").scrollTop = 0;
+  $("main").focus({preventScroll: true});             // (so that the keys scroll it)
+  if (part) part.scrollIntoView();
+}
+
+addEventListener("hashchange", route);
+addEventListener("keydown", ev => {                  // (on a bar only: on the first page the arrows scroll)
+  const i = items.findIndex(it => it.id === decodeURIComponent(location.hash.slice(1)));
+  const to = ev.key === "ArrowDown" ? items[i + 1] : ev.key === "ArrowUp" ? items[i - 1] : null;
+  if (i < 0 || !to || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+  location.hash = to.id;
+  ev.preventDefault();
+});
+
+addEventListener("change", ev => {
+  const id = ev.target.dataset.id;
+  if (!id) return;
+  ev.target.checked ? unticked.delete(id) : unticked.add(id);
+  ticks();
+});
+document.querySelectorAll("[data-all]").forEach(b => b.addEventListener("click", () => {
+  unticked = new Set(b.dataset.all ? [] : errors().map(it => it.id));
+  ticks();
+}));
+$("#save").addEventListener("click", async () => {
+  const data = await (await fetch("patches.json")).json();
+  const url = URL.createObjectURL(new Blob([patch(data)], {type: "text/x-patch"}));
+  Object.assign(document.createElement("a"), {href: url, download: "dcml-errata.patch"}).click();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+});
+
+fetch("items.json").then(r => r.json()).then(d => {
+  items = GROUPS.flatMap(([kind]) => d.items.filter(it => it.kind === kind));
+  list();
+  counts();
+  ticks();
+  route();
+});
+</script>
+</body>
+</html>
