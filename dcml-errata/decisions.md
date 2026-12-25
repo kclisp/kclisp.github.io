@@ -7,6 +7,21 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 
 ## The page
 
+### Other differences are listed too, closed at first and without patches
+- Decided: Kenny, 2026-12-24 ("could be default off, and any ones I haven't reviewed could be marked"; "as pointers for others, not necessarily forcing DCML to review"); how they are shown: Claude, 2026-12-25; reviewed by Kenny: no.
+- What: 286 bars in which DCML and the NBA differ in a length, a tie, a note's place in the bar, or a note that only one of them has. 134 are errors and 152 edition differences, by the page's own rule (an error is in none of the editions compared). 106 aren't fully checked by Kenny and are marked "unchecked".
+- How the two groups were told apart: at many bars nobody had yet read the BGA or Version A, and an unread edition would have made edition differences look like errors. Claude read the BGA at 87 of these bars and Version A at 50, on 2026-12-25; that moved 61 bars from "error" to "edition difference". No second reader has checked these readings. Where Version A already has DCML's reading, the BGA was not read, and the bar says so.
+- Why no patch: each of these changes adds, removes or resizes notes and rests, and would need its own check in MuseScore. Not worth it before DCML shows interest.
+- Left out, because they aren't differences between DCML and the NBA's text: the corpus's own choices against the NBA (the last chords of repeated parts held to the bar's end, and a few places where we think the NBA is wrong), five bars where DCML only has a sign that the NBA's editor added (BWV 811 Prelude mm. 51 and 160, BWV 811 Courante m. 32, BWV 812 Courante m. 5, BWV 816 Loure m. 10), DCML's grace notes, and voices and staves.
+- Checked (Claude, 2026-12-25): every listed note that DCML has is in its `notes/` tables at the place, with the length and tie given; every listed note is drawn and coloured in its engraving; the NBA's pictures of 129 bars, those with ties and those without a written NBA reading, were compared with their tables.
+- Applies to: `other.json`; `img/*-other_NBA.png`; `engr/*-other.svg`; the list's two last groups.
+
+### Two more wrong pitches, found with another digital edition
+- Decided: Kenny, 2026-12-25 ("agreed"), from Claude's finding: BWV 815 Courante m. 6 (two bass notes in the wrong order) and BWV 817 Allemande m. 21 (the last bass note).
+- Why: Kenny asked for a digital edition of BWV 812, 813 and 815, which had none independent of DCML's. The musescore.com scores in the PDMX dataset cover all twelve suites. They aren't a better text than DCML's: they differ from the NBA in more pitches, and name no edition. But they share few of DCML's mistakes, so they work as a second opinion.
+- Why both were missed: the comparison with the NBA looked at a bar's notes as a set, so two notes in the wrong order looked right; and Claude had misread the NBA in BWV 817 Allemande m. 21 on 2026-12-06. Note order has since been compared in the 2,677 bars where the software's reading allows it: no other case.
+- Applies to: those two bars; "What this misses" on the first page.
+
 ### BWV 807 Agréments m. 8: the BGA has no lower voice there
 - Decided: Claude, 2026-12-24, after Kenny asked for a check of the bar's sources; reviewed by Kenny: no.
 - Why: the page gave the BGA's reading as B4, but the BGA prints only this movement's melody, and its B4 is the melody's first note. The bar stays an error: Krebs's copy (Berlin, P 803), which the NBA's critical report calls the only source with the complete movement, has C5 in the melody and B4 below it, as the NBA prints; none of the copies and editions we looked at has DCML's two C5s. The melody's first note does vary: C5 in Kayser's, Bammler's and Krebs's copies, B4 in others by the critical report (p. 131).
@@ -31,7 +46,7 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 
 ### Each note has DCML's harmony label beside it
 - Decided: Kenny, 2026-12-24 ("adding their harmony label is also fine"), from Claude's proposal.
-- Why: Claude's: DCML's harmonic analysis was made from these notes, so a wrong note can have led to a wrong label. A bar says so when the label's chord contains DCML's note but not the NBA's (30 of the 91 errors). That is a hint, not a finding: the NBA's note can also be a passing note under a right label.
+- Why: Claude's: DCML's harmonic analysis was made from these notes, so a wrong note can have led to a wrong label. A bar says so when the label's chord contains DCML's note but not the NBA's (30 of the 94 errors). That is a hint, not a finding: the NBA's note can also be a passing note under a right label.
 - How: the label is the last one at or before the note in DCML's `harmonies/`; its chord is taken from DCML's own tables.
 - Applies to: `label`, `key` and `only_dcml` in `items.json`; the table's "label" column.
 
@@ -39,9 +54,9 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Decided: Kenny, 2026-12-07 (only "the wrong notes/enharmonics") and 2026-12-08 (the edition differences stay, for information).
 - Why: Kenny's: these are worth sending without waiting for the rest. Claude's, for the two groups: DCML names no source for its notes, and its text agrees now with one edition, now with the other (Kenny pointed this out again on 2026-12-24, when Claude had called the BGA its source), so a note is called an error only if none of the editions compared has it.
 - Then (Claude, 2026-12-24, after a fresh reviewer agent's report; reviewed by Kenny: no): BWV 812 Courante m. 15 moved from the errors to the edition differences, because the NBA's earlier Version A has DCML's note; the text says that Version A agrees with DCML at most of the edition differences.
-- Then: Kenny, 2026-12-24: the other differences from the NBA that we have found (rhythms, ties, missing and extra notes; about 300 bars) go on the page too, off by default, with those Kenny hasn't reviewed marked, "as pointers for others, not necessarily forcing DCML to review". Not built yet.
+- Then: Kenny, 2026-12-24: the other differences from the NBA that we have found (rhythms, ties, missing and extra notes; about 300 bars) go on the page too, off by default. Built on 2026-12-25: the entry above.
 - Rejected: waiting until rhythms, ties and voices are done.
-- Applies to: `items.json`; the list's two groups.
+- Applies to: `items.json`; the list's first two groups.
 
 ### The methods are explained in a few sentences, here and in the issue
 - Decided: Kenny, 2026-12-24 ("we should concisely explain the methods"); the wording Claude's; reviewed by Kenny: no.
@@ -52,6 +67,7 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 ### Every bar was checked by Kenny before publication
 - Decided: Kenny, 2026-12-08 ("I'll need to check over each of them").
 - Why: no reason recorded.
+- Then: Kenny, 2026-12-24: the other differences (`other.json`) may go up unreviewed, if they are marked.
 - Applies to: every bar in `items.json`. The answers are kept with the corpus, unpublished.
 
 ### The editions are shown in cuts from their scans, and DCML's notes are engraved twice
