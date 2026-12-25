@@ -39,11 +39,13 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Decided: Kenny, 2026-12-07 (only "the wrong notes/enharmonics") and 2026-12-08 (the edition differences stay, for information).
 - Why: Kenny's: these are worth sending without waiting for the rest. Claude's, for the two groups: DCML names no source for its notes, and its text agrees now with one edition, now with the other (Kenny pointed this out again on 2026-12-24, when Claude had called the BGA its source), so a note is called an error only if none of the editions compared has it.
 - Then (Claude, 2026-12-24, after a fresh reviewer agent's report; reviewed by Kenny: no): BWV 812 Courante m. 15 moved from the errors to the edition differences, because the NBA's earlier Version A has DCML's note; the text says that Version A agrees with DCML at most of the edition differences.
+- Then: Kenny, 2026-12-24: the other differences from the NBA that we have found (rhythms, ties, missing and extra notes; about 300 bars) go on the page too, off by default, with those Kenny hasn't reviewed marked, "as pointers for others, not necessarily forcing DCML to review". Not built yet.
 - Rejected: waiting until rhythms, ties and voices are done.
 - Applies to: `items.json`; the list's two groups.
 
 ### The methods are explained in a few sentences, here and in the issue
 - Decided: Kenny, 2026-12-24 ("we should concisely explain the methods"); the wording Claude's; reviewed by Kenny: no.
+- Then: Kenny, 2026-12-24, asked about three phrases; reworded by Claude (reviewed by Kenny: no). "Suspect" is now defined. The statistical model is no longer mentioned (Kenny: "I read through some of them, mostly unrelated to the mode[l]. we probably don't really need to mention the model, since we applied a general review"); it had led to a few of the first finds, and both general comparisons flag those bars too [checked]. How far each comparison would have got alone is given in numbers, counted on DCML's unchanged text after Kenny asked whether the digital editions had helped. For BWV 812, 813 and 815, the text says why another digital edition didn't help: the only one we found has the same wrong notes (all 14 of this page's in those suites).
 - Why: no reason recorded. Claude's reasons for what they contain: who read the scans and who confirmed the readings tells DCML how far to trust the list, and what the methods miss tells them that it isn't complete.
 - Applies to: "Methods" on the first page; the same section of the issue.
 
