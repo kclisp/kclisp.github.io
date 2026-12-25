@@ -89,7 +89,7 @@
 <li><strong>Edition differences.</strong> At <span id="n2"></span>, the NBA’s main text has another note, but DCML’s is in the BGA, in the NBA’s earlier version of the French Suites (Version A), or, mostly, in both. These aren’t errors; they are listed for information.</li>
 <li><strong>Other errors and other edition differences.</strong> Here DCML and the NBA differ in a note’s length or place, in a tie, or in a note that only one of them has. There are <span id="n4"></span> with errors and <span id="n5"></span> with edition differences, told apart in the same way. We list them as pointers: they aren’t in the patch, and Kenny hasn’t checked all of them. Those are marked “unchecked”.</li>
 </ul>
-<p>DCML doesn’t say which edition its notes come from. Its metadata links scans of the BGA, but at some places it has the NBA’s note against the BGA’s, for example in BWV&nbsp;808 Prelude, mm.&nbsp;6, 9, 11 and 114, BWV&nbsp;809 Sarabande, m.&nbsp;19, and BWV&nbsp;811 Gavotte&nbsp;I, m.&nbsp;17. We didn’t search for such places. We left out BWV&nbsp;807 Prelude, m.&nbsp;63, where DCML has the BGA’s note and <a href="../nba-errata/#p807">the NBA is probably wrong</a>.</p>
+<p>DCML doesn’t say which edition its notes come from. Its metadata links scans of the BGA, but at some places it has the NBA’s note against the BGA’s, for example in BWV&nbsp;808 Prelude, mm.&nbsp;6, 9, 11 and 114, BWV&nbsp;809 Sarabande, m.&nbsp;19, and BWV&nbsp;811 Gavotte&nbsp;I, m.&nbsp;17. We didn’t search for such places. We left out seven differences where DCML has the reading we think is right and <a href="../nba-errata/">the NBA doesn’t</a>: BWV&nbsp;806 Courante&nbsp;II, m.&nbsp;21; BWV&nbsp;807 Prelude, m.&nbsp;63; BWV&nbsp;810 Gigue, m.&nbsp;12; BWV&nbsp;811 Prelude, mm.&nbsp;2 and 20; BWV&nbsp;813 Allemande, m.&nbsp;7; and BWV&nbsp;814 Sarabande, m.&nbsp;8.</p>
 <p>How the notes are divided between voices and staves isn’t covered, except where a note is in one voice in DCML and in two in the NBA, or the other way round. We also left out ornaments, grace notes, and signs that the NBA’s editor added, such as dotted ties.</p>
 
 <h2>Methods</h2>
@@ -270,6 +270,7 @@ function showOther(it, i) {
     `<div class="wide"><table><tr><th>note</th><th>DCML</th><th>${it.french ? "NBA&nbsp;B" : "NBA"}</th><th>mc</th><th>mn</th><th>staff</th><th>mn_onset</th></tr>` +
     `${rows}</table></div>` +
     `<p class="more">${esc(editions(it))}</p>` +
+    (it.nba_error ? `<p class="more">${esc(it.nba_error[0])} We think <a href="../nba-errata/#${esc(it.nba_error[1])}">the NBA is wrong there</a>.</p>` : "") +
     (it.checked === "yes" ? "" : `<p class="more">Unchecked: Kenny hasn’t checked ${it.checked === "partly" ? "all of " : ""}this bar.</p>`) +
     (pitch ? `<p class="more">A pitch also differs in this bar: <a href="#${esc(pitch.id)}">see its entry</a>.</p>` : "") +
     `<div id="scores">${picture(it, "NBA", it.french ? "NBA V/8, Version B" : "NBA V/7")}` +

@@ -9,12 +9,18 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 
 ### Other differences are listed too, closed at first and without patches
 - Decided: Kenny, 2026-12-24 ("could be default off, and any ones I haven't reviewed could be marked"; "as pointers for others, not necessarily forcing DCML to review"); how they are shown: Claude, 2026-12-25; reviewed by Kenny: no.
-- What: 286 bars in which DCML and the NBA differ in a length, a tie, a note's place in the bar, or a note that only one of them has. 134 are errors and 152 edition differences, by the page's own rule (an error is in none of the editions compared). 82 aren't fully checked by Kenny and are marked "unchecked" (106 until his answers of 2026-12-25, which confirmed 24).
+- What: 285 bars in which DCML and the NBA differ in a length, a tie, a note's place in the bar, or a note that only one of them has. 135 are errors and 150 edition differences, by the page's own rule (an error is in none of the editions compared). 81 aren't fully checked by Kenny and are marked "unchecked" (106 until his answers of 2026-12-25, which confirmed 24).
 - How the two groups were told apart: at many bars nobody had yet read the BGA or Version A, and an unread edition would have made edition differences look like errors. Claude read the BGA at 87 of these bars and Version A at 50, on 2026-12-25; that moved 61 bars from "error" to "edition difference". No second reader has checked these readings. Where Version A already has DCML's reading, the BGA was not read, and the bar says so.
 - Why no patch: each of these changes adds, removes or resizes notes and rests, and would need its own check in MuseScore. Not worth it before DCML shows interest.
 - Left out, because they aren't differences between DCML and the NBA's text: the corpus's own choices against the NBA (the last chords of repeated parts held to the bar's end, and a few places where we think the NBA is wrong), five bars where DCML only has a sign that the NBA's editor added (BWV 811 Prelude mm. 51 and 160, BWV 811 Courante m. 32, BWV 812 Courante m. 5, BWV 816 Loure m. 10), DCML's grace notes, and voices and staves.
 - Checked (Claude, 2026-12-25): every listed note that DCML has is in its `notes/` tables at the place, with the length and tie given; every listed note is drawn and coloured in its engraving; the NBA's pictures of 129 bars, those with ties and those without a written NBA reading, were compared with their tables.
 - Applies to: `other.json`; `img/*-other_NBA.png`; `engr/*-other.svg`; the list's two last groups.
+
+### Where the NBA is wrong and DCML right, the difference is left out
+- Decided: Kenny, 2026-12-25, that the NBA is wrong at BWV 811 Prelude mm. 2 and 20 and BWV 806 Courante II m. 21 (`../nba-errata/decisions.md`); leaving them out here, as BWV 807 Prelude m. 63 already was: Claude; reviewed by Kenny: no.
+- Why: the page tells DCML what to look at, and there it has nothing to correct.
+- What changed: 806 Courante II m. 21 is gone. 811 Prelude mm. 2 and 20 stay for their other difference, without the tie into m. 2 and the dot in m. 20, and say in a sentence what the NBA has there. What is left of m. 2 is in both editions, so it is now an error. The first page names all seven such places, and links the NBA page. At the eighth place on that page, BWV 808 Prelude m. 6, DCML has the NBA's reading.
+- Applies to: `other.json` (`nba_error`); the first page's paragraph on what was left out.
 
 ### Two more wrong pitches, found with another digital edition
 - Decided: Kenny, 2026-12-25 ("agreed"), from Claude's finding: BWV 815 Courante m. 6 (two bass notes in the wrong order) and BWV 817 Allemande m. 21 (the last bass note).

@@ -72,10 +72,35 @@ def example_810(tie):
         [(1, "up", "[G4:16 B4:16! D#5:16 E5:16~ E5:16 F#5:16]"), (1, "down", "[C4:8 B4:8! A4:8]"), (2, None, "R:4.")]])
 
 
+def example_811_2(tie):
+    """BWV 811 Prelude, mm. 1-2; tie: whether m. 2's bass is tied to m. 1's (drawn by finish()). Left out: the F3 and A3 the editor adds in small print on m. 2's second beat."""
+    return dict(key=-1, tie=tie, time=(9, 8), first=1, bars=[
+        [(1, "up", "r:4. [D4:8 F4:8 A4:8] [C#4:8 G4:8 Bb4:8]"), (1, "down", "x:4. D4:4. C#4:4."), (1, "down", "x:4. x:8 F4:4 x:8 G4:4"),
+         (2, "up", "r@B3:8 [F3:8 A3:8~] A3:4. E3+G3:4."), (2, "down", "D3:2.~ D3:4.!"), (2, "down", "x:8 F3:4~ F3:4. x:4.")],
+        [(1, "up", "A4:4 D4:8 [F4:8 A4:8 D5:8~] [D5:8 E5:8 C#5:8]"), (1, "down", "D4:4 D4:8~ D4+F4:4. E4:4."), (1, "down", "x:4. x:8 A4:4 x:4."),
+         (2, "up", "r@B3:8 A3:4 x:4. G3+Bb3:4."), (2, "down", "D3:2.~! D3:4."), (2, "up", "F3:4. x:4. x:4.")]])
+
+
+def example_811_20(upper):
+    """The same, m. 20; upper: the upper voice's first beat. The lower voice keeps the A3 held into beat 2, which one source has."""
+    return dict(key=-1, time=(9, 8), first=20, bars=[
+        [(1, "up", f"{upper} [C4:8 E4:8 A4:8~] [A4:8 B4:8 G#4:8]"), (1, "down", "A3:4 A3:8~! A3+C4:4. B3:4."), (1, "down", "x:4. x:8 E4:4 x:4."),
+         (2, "up", "r@A3:8 E3:4~ E3:4. D3+F3:4."), (2, "down", "A2:2.~ A2:4."), (2, "up", "C3:4.~ C3:4. x:4.")]])
+
+
+def example_806(last):
+    """BWV 806 Courante II, m. 21; last: the middle voice's last quarter."""
+    return dict(key=3, time=(3, 2), first=21, bars=[
+        [(1, None, "G#4:4. F#4:8 E4:4 [B4:8 C#5:16 D5:16] C#5:4. B4:8"), (2, "up", f"B3:2. G#3:4 A3:4 {last}"), (2, "down", "E3:4 F#3:4 G#3:4 E3:4 A3:4 B3:4!")]])
+
+
 EXAMPLES = {
     "807-nba": example_807("A3"), "807-sources": example_807("G3"), "807-parallel": example_807_parallel(),
     "808-nba": example_808("G2+Bb2+D3:8?"), "808-sources": example_808("G2+Bb2+D3+G3!:8"),
     "813-nba": example_813("[A4:8! G4:32! F#4*:32! G4:16~!]"), "813-sources": example_813("[A4:16! G4:32! F#4*:32! G4:8~!]"),
+    "811-2-nba": example_811_2(False), "811-2-sources": example_811_2(True),
+    "811-20-nba": example_811_20("E4:4.!"), "811-20-sources": example_811_20("E4:4! A3:8!"),
+    "806-nba": example_806("B3:4!"), "806-sources": example_806("x:4"),
     "810-nba": example_810(True), "810-others": example_810(False),
     "814-nba": example_814("[A3:8! F#3:16~!]"), "814-sources": example_814("[A3:16! F#3:8~!]"),
 }

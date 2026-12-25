@@ -3,7 +3,7 @@
 Decisions that apply to this page. Those for the whole repository are in [../decisions.md](../decisions.md), with the key to "Decided" and "reviewed by Kenny".
 
 - Kenny owns the page. Claude (Claude Opus 5.6) built it with Kenny. Dates are Kenny's local dates (UTC−5).
-- Unpublished material: the corpus's own notes and corrections, where the four places were first recorded (2026-12-08 to 2026-12-24); the working notes from Dürr's critical report on V/7.
+- Unpublished material: the corpus's own notes and corrections, where the places were first recorded (2026-12-08 to 2026-12-25); the working notes from Dürr's critical report on V/7.
 
 ## The page
 
@@ -19,6 +19,14 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Then: Claude's first draft said that 813 might be a deliberate mending of Kayser's copy, which is a sixteenth short there. Kenny's point settled it: in the print a pair of thirty-seconds comes 26 more times in the movement, always on the beat's second sixteenth (counted from the corpus and again on pp. 72-73 of V/8), and the print's own spacing has G4 over the bass's C3, on the half beat. At 814 the reviewer (a fresh Claude agent) pointed to the dot on Kayser's held F♯3, which would allow the NBA's rhythm; but the NBA prints that F♯3 as a plain eighth, so the dot can't be its reason, and as printed there is a gap of a sixteenth before the next F♯3. The page gives both facts.
 - Rejected: "misprints" in the title (Claude's first title); listing places where Dürr follows one later copy against the others (808 Prelude mm. 9, 11, 114; 807 Sarabande mm. 4, 21-24): those readings have a source.
 - Applies to: the title, the table's last column, the four "view" lines.
+
+### Three more errors were added on 2026-12-25: BWV 811 Prelude mm. 2 and 20, BWV 806 Courante II m. 21
+- Decided: Kenny, 2026-12-25, that the NBA is wrong at each ("I agree that NBA has mistakes here", on 811; "take the doubled B out", on 806) and that they go to this page ("send the NBA errors to the NBA session"). The wording and the views: Claude; reviewed by Kenny: no.
+- Why: none of the copies looked at has the NBA's reading (four for 811, two for 806), nor have the BGA or Henle's edition of 1971, and the critical report mentions none of the three (read again by Claude, pp. 110 and 169). At 806 Kenny's remark decided it ("i've never seen a parallel unison"): Claude's first view, that m. 13 supports the second stem, was wrong, because the voices are a third apart there.
+- The count on the page: two voices struck on one pitch whose next notes are again one pitch, another one, in the corrected corpus of all twelve suites (89 movements, about 500 shared notes, DCML's division into voices). Found: this bar twice, and three broken final chords (BWV 809 Allemande m. 24, BWV 810 Allemande mm. 12 and 24) [checked].
+- Why "error" and not "misprint" for 811 m. 20: the dot on the E4 and the A3 without the upper stem fit together, as if meant.
+- Not listed: the G♯3 and the doubled A3 of 806 m. 21 and the held A3 of 811 m. 20, which have a source.
+- Applies to: sections `#p811` and `#p806`, three rows of the table, the subtitle, the introduction.
 
 ### Each heading gives the piece and the bar first, then what is wrong
 - Decided: Claude, 2026-12-24, when Kenny asked to "review the headings"; reviewed by Kenny: no.
