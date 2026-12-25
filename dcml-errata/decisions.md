@@ -7,6 +7,11 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 
 ## The page
 
+### BWV 807 Agréments m. 8: the BGA has no lower voice there
+- Decided: Claude, 2026-12-24, after Kenny asked for a check of the bar's sources; reviewed by Kenny: no.
+- Why: the page gave the BGA's reading as B4, but the BGA prints only this movement's melody, and its B4 is the melody's first note. The bar stays an error: Krebs's copy (Berlin, P 803), which the NBA's critical report calls the only source with the complete movement, has C5 in the melody and B4 below it, as the NBA prints; none of the copies and editions we looked at has DCML's two C5s. The melody's first note does vary: C5 in Kayser's, Bammler's and Krebs's copies, B4 in others by the critical report (p. 131).
+- Applies to: that bar's BGA column and remark.
+
 ### DCML gets an issue on its repository and this page beside it
 - Decided:
   - Kenny, 2026-12-07 and 2026-12-08, from Claude's proposal: an issue with a page, not a pull request; the page hosted, not attached.
@@ -16,11 +21,12 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Rejected: a pull request; an attached file.
 - Applies to: this folder; the issue's text links each bar to its place here.
 
-### DCML can download the errors it agrees with as one patch
+### DCML can download the changes it agrees with as one patch
 - Decided: Kenny, 2026-12-24 ("could we offer an easy way for them to apply diffs of any errors that they agree with on the website?", then "yes" to Claude's proposal of tick boxes and one download); the form Claude's.
-- Why: Kenny's: to be as helpful to DCML as possible. Claude's, for the form: DCML judges bar by bar, so the unit is a bar; all are ticked at first, since the page calls them all errors.
-- The patch changes only `<pitch>` and `<tpc>` in `MS3/*.mscx`, the files DCML edits. DCML's own tool, `ms3 review`, writes the tables and review files from these (checked in its source, version 2.5.4, and in DCML's `.pre-commit-config.yaml`), so they are left to it. The edition differences are left out, because which edition to follow is DCML's choice.
-- Checked (Claude, 2026-12-24): nine selections downloaded through the page, from one bar to all 67, applied to a clean copy of version 2.2 with `git apply` or `patch`; reading the scores back, only the listed notes had changed. All 38 corrected movements opened in MuseScore 4.7.3: 91 pitches changed, and every printed accidental agrees with its note. Not checked: MuseScore 3.6.2, which DCML uses.
+- Why: Kenny's: to be as helpful to DCML as possible. Claude's, for the form: DCML judges bar by bar, so the unit is a bar; the errors are all ticked at first, since the page calls them errors.
+- Then: Kenny, 2026-12-24 ("can you put tick boxes for the edition differences (and then also on the headers to switch a category on/off)"): both groups have tick boxes, and each heading switches its group. Claude's: the edition differences are off at first, because which edition to follow is DCML's choice; BWV 816 Bourrée m. 15, which has notes of both kinds, is in both groups; BWV 816 Sarabande m. 38 has no box, because its listed notes alone would put Version B's left hand under Version A's right hand.
+- The patch changes only `<pitch>` and `<tpc>` in `MS3/*.mscx`, the files DCML edits. DCML's own tool, `ms3 review`, writes the tables and review files from these (checked in its source, version 2.5.4, and in DCML's `.pre-commit-config.yaml`), so they are left to it.
+- Checked (Claude, 2026-12-24): ten selections downloaded through the page, from one bar to all 85, applied to a clean copy of version 2.2 with `git apply` or `patch`; reading the scores back, only the listed notes had changed. With everything ticked, all 48 corrected movements opened in MuseScore 4.7.3: 129 pitches changed, and every printed accidental agrees with its note. Not checked: MuseScore 3.6.2, which DCML uses.
 - Applies to: `patches.json`; the tick boxes and "Download patch" in `index.html`; "Correcting the scores" on the first page.
 
 ### Each note has DCML's harmony label beside it

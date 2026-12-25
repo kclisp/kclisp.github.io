@@ -18,19 +18,19 @@
   #side{border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0;font-family:var(--sans);font-size:14px}
   #side nav{padding:.8rem 1rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem}
   #list{overflow-y:auto;min-height:0;flex:1}
-  #list h2{font-size:13px;font-weight:600;color:var(--muted);margin:0;padding:.45rem 1rem;position:sticky;top:0;background:var(--card)}
+  #list h2{font-size:13px;font-weight:600;color:var(--muted);margin:0;position:sticky;top:0;background:var(--card)}
+  #list h2 label{display:flex;align-items:center;gap:.5rem;padding:.45rem 1rem .45rem 0;cursor:pointer}
   #list a{display:block;color:var(--ink2);padding:.14rem 1rem}
   #list div{display:flex;align-items:center}
   #list div a{flex:1;padding-left:.5rem}
   #list input{margin:0 0 0 1rem}
   input[type=checkbox]{accent-color:var(--accent);width:14px;height:14px}
-  #patch{border-top:1px solid var(--line);padding:.7rem 1rem;color:var(--muted)}
+  #list input:disabled{visibility:hidden}
+  #patch{border-top:1px solid var(--line);padding:.7rem 1rem}
   button{font:inherit;color:var(--ink);background:var(--card);border:1px solid #55534e;border-radius:4px;padding:.25rem .7rem;cursor:pointer}
   button:hover:enabled{border-color:var(--accent)}
   button:disabled{color:var(--muted);cursor:default}
   #patch p{margin:.45rem 0 0}
-  #patch p button{border:0;background:none;padding:0;color:var(--accent)}
-  #patch p button:hover{text-decoration:underline}
   .tick{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--sans);font-size:14px;color:var(--ink2);margin:.9rem 0 0;cursor:pointer}
   #list a:hover{background:var(--card);text-decoration:none}
   #list a.cur{background:var(--cur);color:var(--ink)}
@@ -53,7 +53,7 @@
   td.was{color:var(--was);font-weight:700}
   td.now{color:var(--accent);font-weight:700}
   td small{color:var(--muted);font-size:13px}
-  .more{margin:.6rem 0 0;color:var(--ink2)}
+  .more{margin:.6rem 0 0;color:var(--ink2);max-width:46rem}
   #scores{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;margin-top:1.1rem}
   figure{margin:0;flex:1 1 15.5rem;min-width:0;max-width:32rem}
   figcaption{font-family:var(--sans);font-size:14px;color:var(--ink2);margin:0 0 .3rem}
@@ -75,7 +75,7 @@
 <div id="side">
 <nav><a href="../">Kenny’s Slop</a><a href="#about">About, methods</a></nav>
 <div id="list"></div>
-<div id="patch"><button id="save" disabled>Download patch</button><p>Tick <button data-all="1">all</button> or <button data-all="">none</button> · <a href="#patch-help">What it does</a></p></div>
+<div id="patch"><button id="save" disabled>Download patch</button><p><a href="#patch-help">What the patch does</a></p></div>
 </div>
 <main tabindex="-1">
 <div id="about" hidden>
@@ -83,7 +83,7 @@
 <p>The Digital and Cognitive Musicology Lab (DCML) at EPFL publishes Bach’s English and French Suites as digital scores with harmonic analyses: <a href="https://github.com/DCMLab/bach_en_fr_suites">bach_en_fr_suites</a>. While correcting a copy of these scores (version 2.2), we found <span id="n1"></span> with a wrong pitch or spelling. This page shows each one beside the printed editions. <a id="first" href="#">Start with the first bar</a>, or pick one from the list.</p>
 <ul>
 <li><strong>Errors.</strong> No edition we compared has DCML’s note: neither the New Bach Edition (Neue Bach-Ausgabe, NBA) nor the older Bach-Gesellschaft edition (BGA).</li>
-<li><strong>Edition differences.</strong> At <span id="n2"></span>, the NBA’s main text has another note, but DCML’s is in the BGA, in the NBA’s earlier version of the French Suites (Version A), or, mostly, in both. These aren’t errors; they are listed for information. BWV&nbsp;816’s Bourrée, m.&nbsp;15, has notes of both kinds and is listed under Errors.</li>
+<li><strong>Edition differences.</strong> At <span id="n2"></span>, the NBA’s main text has another note, but DCML’s is in the BGA, in the NBA’s earlier version of the French Suites (Version A), or, mostly, in both. These aren’t errors; they are listed for information.</li>
 </ul>
 <p>DCML doesn’t say which edition its notes come from. Its metadata links scans of the BGA, but at some places it has the NBA’s note against the BGA’s, for example in BWV&nbsp;808 Prelude, mm.&nbsp;6, 9, 11 and 114, BWV&nbsp;809 Sarabande, m.&nbsp;19, and BWV&nbsp;811 Gavotte&nbsp;I, m.&nbsp;17. We didn’t search for such places. We left out BWV&nbsp;807 Prelude, m.&nbsp;63, where DCML has the BGA’s note and <a href="../nba-errata/#p807">the NBA is probably wrong</a>.</p>
 <p>Missing and extra notes, rhythms, ties and voices are not covered. Where a bar on the list also differs in one of these, its page says so.</p>
@@ -96,9 +96,9 @@
 </ul>
 
 <h2 id="patch-help">Correcting the scores</h2>
-<p>Each bar with an error has a tick box. “Download patch”, under the list, puts the ticked bars into one file for version 2.2 of DCML’s repository; there, <code>git apply dcml-errata.patch</code> makes the changes.</p>
+<p>Each bar has a tick box, and each heading has one for its whole group. The errors are ticked at first, the edition differences aren’t. “Download patch”, under the list, puts the ticked bars into one file for version 2.2 of DCML’s repository; there, <code>git apply dcml-errata.patch</code> makes the changes.</p>
 <ul>
-<li>The patch changes only the pitch and spelling of the listed notes in <code>MS3/*.mscx</code>. It leaves out the edition differences.</li>
+<li>The patch changes only the pitch and spelling of the listed notes in <code>MS3/*.mscx</code>, to those of the NBA (Version B in the French Suites). If a bar also differs from the NBA in other ways, those stay as they are.</li>
 <li>It doesn’t update <code>notes/</code>, <code>reviewed/</code> or the other files that DCML’s tool <a href="https://github.com/johentsch/ms3">ms3</a> writes from the scores. <code>ms3 review</code> does that; the repository is set up to run it before each commit.</li>
 <li>It doesn’t change harmony labels. At <span id="n3"></span>, the chord of DCML’s label contains DCML’s note but not the NBA’s, so the label may need another look. The page of the bar says so.</li>
 <li>We opened every corrected score in MuseScore 4.7, but none in 3.6.2, the version DCML works with.</li>
@@ -114,55 +114,88 @@
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
-const GROUPS = [["error", "Errors"], ["edition", "Edition differences"]];
+const GROUPS = [                                     // a group's name, title, class of note, and whether it's ticked at first
+  {kind: "error", title: "Errors", cls: "DCML error", on: true},
+  {kind: "edition", title: "Edition differences", cls: "edition difference", on: false}];
+const group = it => GROUPS.find(g => g.kind === it.kind);
 const SITE = "https://kclisp.github.io/dcml-errata/";
-let items = [], unticked = new Set();                // (the bars left out of the patch; kept in this browser)
-try { unticked = new Set(JSON.parse(localStorage.getItem("dcml-errata-unticked") || "[]")); } catch {}
+// The list's entries. A bar with notes of two classes is in both groups; `bar` names its data, `id` its entry.
+let items = [], ticks = {};                          // (ticks: {id: whether ticked}, where changed; kept in this browser)
+try { ticks = JSON.parse(localStorage.getItem("dcml-errata-ticks")) || {}; } catch {}
 
 const name = it => `BWV ${it.bwv} ${it.mv}, m. ${it.mn}`;
-const errors = () => items.filter(it => it.kind === "error");
-const isError = n => n.class === "DCML error";
-const tick = it => `<input type="checkbox" data-id="${esc(it.id)}" aria-label="${esc(name(it))}: include in the patch"${unticked.has(it.id) ? "" : " checked"}>`;
+const own = it => it.notes.filter(n => n.class === group(it).cls);
+const canPatch = it => !it.no_patch;
+const ticked = it => canPatch(it) && (ticks[it.id] ?? group(it).on);
+const tick = it => `<input type="checkbox" data-id="${esc(it.id)}" aria-label="${esc(name(it))}: include in the patch"${canPatch(it) ? "" : " disabled"}>`;
+const total = (list, notes) => {
+  const k = list.map(it => notes(it).length).filter(k => k);
+  return `${k.reduce((a, b) => a + b, 0)} notes in ${k.length} bars`;
+};
 
 function list() {
-  $("#list").innerHTML = GROUPS.map(([kind, title]) => {
-    const own = items.filter(it => it.kind === kind);
-    return `<h2>${title} (${own.length} bars)</h2>` +
-      own.map(it => {
-        const link = `<a href="#${esc(it.id)}">${esc(it.bwv)} ${esc(it.mv)}, m. ${esc(it.mn)}</a>`;
-        return kind === "error" ? `<div>${tick(it)}${link}</div>` : link;
-      }).join("");
+  $("#list").innerHTML = GROUPS.map(g => {
+    const mine = items.filter(it => it.kind === g.kind);
+    return `<h2><label><input type="checkbox" data-group="${g.kind}">${g.title} (${mine.length} bars)</label></h2>` +
+      mine.map(it => `<div>${tick(it)}<a href="#${esc(it.id)}">${esc(it.bwv)} ${esc(it.mv)}, m. ${esc(it.mn)}</a></div>`).join("");
   }).join("");
 }
 
 function counts() {
-  const count = test => {
-    const own = items.map(it => it.notes.filter(test).length).filter(k => k);
-    return `${own.reduce((a, b) => a + b, 0)} notes in ${own.length} bars`;
-  };
-  $("#n1").textContent = count(isError);
-  $("#n2").textContent = count(n => !isError(n));
-  $("#n3").textContent = count(n => isError(n) && n.only_dcml);
+  GROUPS.forEach((g, i) => { $(`#n${i + 1}`).textContent = total(items.filter(it => it.kind === g.kind), own); });
+  $("#n3").textContent = total(items.filter(it => it.kind === "error"), it => own(it).filter(n => n.only_dcml));
   $("#first").href = `#${items[0].id}`;
 }
 
-// One patch from the ticked bars: a list of the changes, which git skips, then the changed lines file by file.
-function patch(data) {
-  const own = errors().filter(it => !unticked.has(it.id));
-  const files = Map.groupBy(own, it => data[it.id].file);
-  const change = it => `${name(it)}: ` + it.notes.filter(isError).map(n => `${n.dcml} to ${n.nba}`).join(", ");
-  return `Pitches and spellings in DCML's bach_en_fr_suites, version 2.2: ${own.length} of the ${errors().length} bars at\n${SITE}\n` +
-    `Only MS3/*.mscx changes. Apply with: git apply dcml-errata.patch\n\n${own.map(change).join("\n")}\n\n` +
-    [...files].map(([file, bars]) => `diff --git a/${file} b/${file}\n--- a/${file}\n+++ b/${file}\n` +
-      bars.flatMap(it => data[it.id].hunks).sort((a, b) => a[0] - b[0]).map(h => h[1]).join("")).join("");
+// The changed lines of one file as a unified diff. lines: {number: text} as the file has them, with three of context around
+// every change of the page; changes: a Map from line number to the new text.
+function hunks(lines, changes) {
+  const groups = [];
+  for (const n of [...changes.keys()].sort((a, b) => a - b)) {
+    const last = groups.at(-1);
+    if (last && n - last.at(-1) <= 6) last.push(n); else groups.push([n]);
+  }
+  return groups.map(g => {
+    const first = g[0] - 3, end = g.at(-1) + 3, out = [];
+    for (let n = first; n <= end; n++) {
+      const run = [];
+      while (changes.has(n)) run.push(n++);         // (a run of changed lines: the old ones, then the new)
+      out.push(...run.map(k => "-" + lines[k]), ...run.map(k => "+" + changes.get(k)), " " + lines[n]);
+    }
+    const size = end - first + 1;
+    return `@@ -${first},${size} +${first},${size} @@\n${out.join("\n")}\n`;
+  }).join("");
 }
 
-function ticks() {
-  const all = errors().length, k = errors().filter(it => !unticked.has(it.id)).length;
-  $("#save").textContent = `Download patch (${k === all ? `all ${all}` : `${k} of ${all}`} bars)`;
-  $("#save").disabled = !k;
-  document.querySelectorAll("input[data-id]").forEach(box => { box.checked = !unticked.has(box.dataset.id); });
-  try { localStorage.setItem("dcml-errata-unticked", JSON.stringify([...unticked])); } catch {}
+// One patch from the ticked bars: a list of the changes, which git skips, then the diff.
+function patch(data) {
+  const chosen = items.filter(ticked), files = new Map();
+  for (const it of chosen) {
+    const file = `MS3/${it.bar.replace(/_m[^_]*$/, "")}.mscx`;
+    if (!files.has(file)) files.set(file, new Map());
+    for (const [n, text] of data.changes[it.bar][group(it).cls]) files.get(file).set(n, text);
+  }
+  const listed = GROUPS.map(g => [g, chosen.filter(it => it.kind === g.kind)]).filter(([, mine]) => mine.length);
+  return `Pitches and spellings in DCML's bach_en_fr_suites, version 2.2, from\n${SITE}\n` +
+    `Only MS3/*.mscx changes. Apply with: git apply dcml-errata.patch\n` +
+    listed.map(([g, mine]) => `\n${g.title}: ${total(mine, own)}\n` +
+      mine.map(it => `${name(it)}: ${own(it).map(n => `${n.dcml} to ${n.nba}`).join(", ")}\n`).join("")).join("") + "\n" +
+    [...files].map(([file, changes]) => `diff --git a/${file} b/${file}\n--- a/${file}\n+++ b/${file}\n` +
+      hunks(data.files[file], changes)).join("");
+}
+
+function showTicks() {
+  const bars = new Set(items.filter(ticked).map(it => it.bar)).size;
+  $("#save").textContent = `Download patch (${bars} bar${bars === 1 ? "" : "s"})`;
+  $("#save").disabled = !bars;
+  const byId = new Map(items.map(it => [it.id, it]));
+  document.querySelectorAll("input[data-id]").forEach(box => { box.checked = ticked(byId.get(box.dataset.id)); });
+  document.querySelectorAll("input[data-group]").forEach(box => {
+    const mine = items.filter(it => it.kind === box.dataset.group && canPatch(it)), k = mine.filter(ticked).length;
+    box.checked = k === mine.length;
+    box.indeterminate = k > 0 && k < mine.length;
+  });
+  try { localStorage.setItem("dcml-errata-ticks", JSON.stringify(ticks)); } catch {}
 }
 
 function picture(it, key, caption) {
@@ -175,12 +208,12 @@ function picture(it, key, caption) {
 
 function show(it, i) {
   const remark = n => [n.spelling ? "spelling only" : "", n.tied ? "the NBA ties it from the note before" : "",
-    it.kind === "error" && n.class !== "DCML error" ? n.class : ""].filter(Boolean).join("; ");
+    n.class === group(it).cls ? "" : n.class.replace("DCML ", "")].filter(Boolean).join("; ");
   const remarks = it.notes.some(remark);
   const rows = it.notes.map(n => `<tr><td class="was">${esc(n.dcml)}</td><td class="now">${esc(n.nba)}</td>` +
     (it.french ? `<td>${esc(n.a)}</td>` : "") + `<td>${esc(n.bga)}</td>${remarks ? `<td>${esc(remark(n))}</td>` : ""}` +
     `<td><code>${esc(n.label)}</code> <small>${esc(n.key)}</small></td><td>${esc(n.mc)}</td><td>${esc(n.mn)}</td><td>${esc(n.staff)}</td><td>${esc(n.voice)}</td><td>${esc(n.mn_onset)}</td></tr>`).join("");
-  const second = [...new Set(it.notes.filter(n => isError(n) && n.only_dcml).map(n => `<code>${esc(n.label)}</code>`))];
+  const second = [...new Set(own(it).filter(n => it.kind === "error" && n.only_dcml).map(n => `<code>${esc(n.label)}</code>`))];
   const step = (k, text) => items[k] ? `<a href="#${esc(items[k].id)}">${text}</a>` : "";
   $("#bar").innerHTML =
     `<h1 class="bar">BWV ${esc(it.bwv)} ${esc(it.mv)}, m. ${esc(it.mn)}` +
@@ -189,12 +222,13 @@ function show(it, i) {
     `${remarks ? "<th></th>" : ""}<th>label</th><th>mc</th><th>mn</th><th>staff</th><th>voice</th><th>mn_onset</th></tr>` +
     `${rows}</table></div>` +
     (it.more ? `<p class="more">Also different in the NBA, but not covered here: ${esc(it.more)}.</p>` : "") +
+    (it.remark ? `<p class="more">${esc(it.remark)}</p>` : "") +
     (second.length ? `<p class="more">The chord of the label ${second.join(" and of ")} contains DCML’s note but not the NBA’s.</p>` : "") +
-    (it.kind === "error" ? `<label class="tick">${tick(it)} Include in the patch</label>` : "") +
+    (canPatch(it) ? `<label class="tick">${tick(it)} Include in the patch</label>` : `<p class="more">${esc(it.no_patch)}</p>`) +
     `<div id="scores">${picture(it, "NBA", it.french ? "NBA V/8, Version B" : "NBA V/7")}` +
     `${it.french ? picture(it, "A", "NBA V/8, Version A") : ""}${picture(it, "BGA", "BGA 45/1")}` +
     `<figure><figcaption>DCML’s notes <small>above: with the NBA’s (blue); below: as they are (red)</small></figcaption>` +
-    `<a href="engr/${esc(it.id)}.svg" target="_blank"><img src="engr/${esc(it.id)}.svg" alt="DCML’s notes, m. ${esc(it.mn)}, with the NBA’s put in and as they are"></a></figure></div>` +
+    `<a href="engr/${esc(it.bar)}.svg" target="_blank"><img src="engr/${esc(it.bar)}.svg" alt="DCML’s notes, m. ${esc(it.mn)}, with the NBA’s put in and as they are"></a></figure></div>` +
     `<div id="step">${step(i - 1, "↑ previous")}${step(i + 1, "↓ next")}</div>`;
 }
 
@@ -203,7 +237,10 @@ function route() {
   const part = i < 0 && id && document.getElementById(id);
   $("#about").hidden = i >= 0;
   $("#bar").hidden = i < 0;
-  if (i >= 0) show(items[i], i);
+  if (i >= 0) {
+    show(items[i], i);
+    showTicks();
+  }
   document.querySelectorAll("#list a").forEach((a, k) => a.classList.toggle("cur", k === i));
   const cur = $("#list a.cur");
   if (cur) cur.scrollIntoView({block: "nearest"});
@@ -222,15 +259,11 @@ addEventListener("keydown", ev => {                  // (on a bar only: on the f
 });
 
 addEventListener("change", ev => {
-  const id = ev.target.dataset.id;
-  if (!id) return;
-  ev.target.checked ? unticked.delete(id) : unticked.add(id);
-  ticks();
+  const {id, group: kind} = ev.target.dataset;
+  if (id) ticks[id] = ev.target.checked;
+  if (kind) items.filter(it => it.kind === kind).forEach(it => { ticks[it.id] = ev.target.checked; });
+  showTicks();
 });
-document.querySelectorAll("[data-all]").forEach(b => b.addEventListener("click", () => {
-  unticked = new Set(b.dataset.all ? [] : errors().map(it => it.id));
-  ticks();
-}));
 $("#save").addEventListener("click", async () => {
   const data = await (await fetch("patches.json")).json();
   const url = URL.createObjectURL(new Blob([patch(data)], {type: "text/x-patch"}));
@@ -239,10 +272,11 @@ $("#save").addEventListener("click", async () => {
 });
 
 fetch("items.json").then(r => r.json()).then(d => {
-  items = GROUPS.flatMap(([kind]) => d.items.filter(it => it.kind === kind));
+  items = GROUPS.flatMap(({kind, cls}) => d.items.filter(it => it.notes.some(n => n.class === cls))
+    .map(it => ({...it, kind, bar: it.id, id: it.kind === kind ? it.id : `${it.id}-${kind}`})));
   list();
   counts();
-  ticks();
+  showTicks();
   route();
 });
 </script>
