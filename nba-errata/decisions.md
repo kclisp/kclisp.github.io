@@ -9,7 +9,7 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 
 ### The entries go by suite, the editor's two choices come last, and the copies have a table of their own
 - Decided: Kenny, 2026-12-25, that the page is reorganized ("you also might want to reorganize this page now that it's getting longer"); the arrangement: Claude; reviewed by Kenny: no.
-- Why: the entries stood in the order in which they were found, roughly the surest first, which twelve of them no longer show. A reader comes with a bar of a suite in mind. So: the errors in the English Suites, those in the French Suites, then BWV 808 m. 6 and BWV 810 m. 12, which aren't errors but choices of the editor's; the list at the top has the same order and groups.
+- Why: the entries stood in the order in which they were found, roughly the surest first, which a dozen of them no longer show. A reader comes with a bar of a suite in mind. So: the errors in the English Suites, those in the French Suites, then BWV 808 m. 6 and BWV 810 m. 12, which aren't errors but choices of the editor's; the list at the top has the same order and groups.
 - Each entry says our view first and the evidence after it, so that it can be skimmed. The two bars of the BWV 811 Prelude are two entries. The old address `#p811` leads to m. 2.
 - Who wrote each copy and when, the shelfmarks and the image numbers were spread over the entries and one long paragraph of the references. They are now in the table "The copies"; writers and dates are Bach Digital's.
 - Rejected: folding the evidence away, since the pictures are what the page is for; an order by certainty, which the column "Our view" already gives.
@@ -52,6 +52,13 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Decided: Kenny, 2026-12-25, that the corpus takes the D4 ("ok"); whether it goes on this page: not yet decided by Kenny. The draft: Claude.
 - Why: Dürr's own report on V/8 (p. 53) calls the rest an error of the first printing; the D4 is in Vogler's, Gerber's and Mempel's copies [checked by Claude, scans]. The report was read in Google Books' excerpts, from Kenny's searches. The page quotes five words of it and shows no picture of it.
 - Applies to: section `#p816`, one row of the table, the subtitle, the introduction.
+
+### BWV 816 Courante, m. 1, is drafted for the page as an error
+- Decided: Kenny, 2026-12-25, that Bach's own copy doesn't speak for the NBA here ("I believe Bach's was deemed an 'earlier' version. we follow B"), against Claude, who had called the place doubtful for its quarters; and, for the corpus, the eighths ("yes"). That this puts it on the page is Claude's reading. The wording: Claude, after comparing notes with the corpus session; reviewed by Kenny: no.
+- Why: P 420, P 1221 and Leipzig Peters Ms. 8/7 have eighths with rests after them, and quarters at m. 17 [checked, scans]. V/8's own text of the earlier version prints B4 and D5 as eighths and only the G3 as a quarter [checked, p. 42], so the later version's quarters don't come from there. In the excerpt of p. 53 that we have, the table goes from "1 | 21" to "2 | 16" [checked].
+- Why apart from the D4 before m. 17: the editor admits that one. Of this one we have seen no remark.
+- The third copy: Bach Digital and Dürr give it to Mempel(l), Henle's commentary to Preller. That it is the same copy: at m. 30 it has the F♯5 that Henle reports of "Preller's" [checked, scan].
+- Applies to: section `#p816a`, one row of the table, the counts.
 
 ### Each heading gives the piece and the bar first, then the fix
 - Decided: Kenny, 2026-12-25, that it says the fix ("the headlines for the sections should probably say the fix?"); the piece and the bar first: Claude, 2026-12-24, when Kenny asked to "review the headings". The wording: Claude; reviewed by Kenny: no.
