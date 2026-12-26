@@ -1,175 +1,161 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="5370 5356 4515 3407">
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,5775.88 9491.34,5775.88" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,5858.56 9491.34,5858.56" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,5941.23 9491.34,5941.23" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6023.91 9491.34,6023.91" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6106.59 9491.34,6106.59" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6507.86 9491.34,6507.86" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6590.53 9491.34,6590.53" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6673.21 9491.34,6673.21" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6755.89 9491.34,6755.89" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6838.57 9491.34,6838.57" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,7279.96 9491.34,7279.96" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,7362.64 9491.34,7362.64" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,7445.32 9491.34,7445.32" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,7528 9491.34,7528" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,7610.67 9491.34,7610.67" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8011.94 9491.34,8011.94" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8094.62 9491.34,8094.62" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8177.3 9491.34,8177.3" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8259.97 9491.34,8259.97" />
-<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8342.65 9491.34,8342.65" />
-<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="5758.88,5771.33 5758.88,6507.86" />
-<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="9483.9,5771.33 9483.9,6507.86" />
-<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="9483.9,6503.31 9483.9,6843.11" />
-<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="5758.88,6503.31 5758.88,6843.11" />
-<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="9483.9,7275.42 9483.9,8011.94" />
-<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="5758.88,7275.42 5758.88,8011.94" />
-<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="5758.88,8007.4 5758.88,8347.2" />
-<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="9483.9,8007.4 9483.9,8347.2" />
-<path stroke="#000000" stroke-width="4.13" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" d="M6378.38,5632.84 C6463.12,5544.44 6717.35,5544.44 6802.1,5632.84 C6717.35,5570.89 6463.12,5570.89 6378.38,5632.84"/>
-<path stroke="#000000" stroke-width="4.13" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" d="M6378.38,7136.93 C6463.12,7048.52 6717.35,7048.52 6802.1,7136.93 C6717.35,7074.98 6463.12,7074.98 6378.38,7136.93"/>
-<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6282.64,5693.2 6444.7,5693.2" />
-<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6722.89,5693.2 6884.95,5693.2" />
-<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6282.64,6425.18 6444.7,6425.18" />
-<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6502.77,6425.18 6664.82,6425.18" />
-<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6722.89,7197.29 6884.95,7197.29" />
-<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6282.64,7197.29 6444.7,7197.29" />
-<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6502.77,7929.27 6664.82,7929.27" />
-<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6282.64,7929.27 6444.7,7929.27" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9028.96,5831.11 9028.96,6244.47" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7121.19,5831.11 7121.19,6127.26" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7267.94,5872.45 7267.94,6143.61" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7488.07,5913.78 7488.07,6168.13" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7807.41,5928 7807.41,5610.52" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8027.53,5845.33 8027.53,5610.52" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8247.66,6010.68 8247.66,5610.52" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8467.79,6052.02 8467.79,5610.52" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8588.7,6037.8 8588.7,6271.69" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8808.83,5955.12 8808.83,6258.08" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6974.44,5789.77 6974.44,6110.91" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9249.08,5872.45 9249.08,6230.86" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5403.15,6052.02 5403.15,5651.86" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5623.28,6093.36 5623.28,5651.86" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5873.8,6079.14 5873.8,6271.37" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6314.06,5707.09 6314.06,6210.51" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6754.31,5707.09 6754.31,6086.38" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9028.96,6687.1 9028.96,6900.38" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5873.8,6687.1 5873.8,6920.99" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8588.7,6645.76 8588.7,6879.84" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6754.31,6480.41 6754.31,6735.38" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6093.93,6521.75 6093.93,6907.38" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6314.06,6397.73 6314.06,6893.77" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6534.18,6439.07 6534.18,6880.16" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7267.94,6521.75 7267.94,6755.73" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7708.19,6563.09 7708.19,6838.76" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8148.45,6604.42 8148.45,6859.3" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7807.41,7432.09 7807.41,7114.61" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5403.15,7556.11 5403.15,7155.95" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8027.53,7349.41 8027.53,7114.61" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8588.7,7541.88 8588.7,7775.77" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8247.66,7514.77 8247.66,7114.61" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5623.28,7597.44 5623.28,7155.95" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8467.79,7556.11 8467.79,7114.61" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6754.31,7211.18 6754.31,7590.46" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6974.44,7293.85 6974.44,7614.99" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6314.06,7211.18 6314.06,7714.59" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7267.94,7376.53 7267.94,7647.69" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7488.07,7417.87 7488.07,7672.22" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9249.08,7376.53 9249.08,7734.94" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5873.8,7583.22 5873.8,7775.46" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8808.83,7459.21 8808.83,7762.16" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9028.96,7335.19 9028.96,7748.55" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6754.31,7984.49 6754.31,8239.47" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8588.7,8149.85 8588.7,8383.93" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6534.18,7943.15 6534.18,8384.25" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6314.06,7901.82 6314.06,8397.85" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7708.19,8067.17 7708.19,8342.84" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9028.96,8191.19 9028.96,8404.47" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8148.45,8108.51 8148.45,8363.38" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6093.93,8025.83 6093.93,8411.46" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7267.94,8025.83 7267.94,8259.81" />
-<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5873.8,8191.19 5873.8,8425.07" />
-<path fill="#000000" d="M6309.92,5707.11 C6309.92,5721.34 6320.19,5737.22 6347,5737.22 C6381.42,5737.22 6417.5,5709.09 6417.5,5679.97 C6417.5,5660.44 6400.94,5649.51 6380.42,5649.51 C6348.31,5649.51 6309.92,5676.65 6309.92,5707.11"/>
-<path fill="#000000" d="M8144.31,6037.82 C8144.31,6052.05 8154.58,6067.93 8181.39,6067.93 C8215.81,6067.93 8251.89,6039.8 8251.89,6010.68 C8251.89,5991.14 8235.33,5980.22 8214.81,5980.22 C8182.7,5980.22 8144.31,6007.36 8144.31,6037.82"/>
-<path fill="#000000" d="M9244.95,5872.46 C9244.95,5886.7 9255.21,5902.57 9282.03,5902.57 C9316.45,5902.57 9352.53,5874.45 9352.53,5845.32 C9352.53,5825.79 9335.96,5814.87 9315.45,5814.87 C9283.34,5814.87 9244.95,5842.01 9244.95,5872.46"/>
-<path fill="#000000" d="M9024.82,5831.12 C9024.82,5845.36 9035.09,5861.23 9061.9,5861.23 C9096.32,5861.23 9132.4,5833.11 9132.4,5803.98 C9132.4,5784.45 9115.84,5773.53 9095.32,5773.53 C9063.21,5773.53 9024.82,5800.67 9024.82,5831.12"/>
-<path fill="#000000" d="M8804.69,5955.14 C8804.69,5969.37 8814.96,5985.25 8841.77,5985.25 C8876.19,5985.25 8912.27,5957.12 8912.27,5928 C8912.27,5908.47 8895.71,5897.55 8875.19,5897.55 C8843.09,5897.55 8804.69,5924.69 8804.69,5955.14"/>
-<path fill="#000000" d="M8584.57,6037.82 C8584.57,6052.05 8594.83,6067.93 8621.65,6067.93 C8656.07,6067.93 8692.15,6039.8 8692.15,6010.68 C8692.15,5991.14 8675.58,5980.22 8655.07,5980.22 C8622.96,5980.22 8584.57,6007.36 8584.57,6037.82"/>
-<path fill="#000000" d="M8364.44,6079.16 C8364.44,6093.39 8374.71,6109.26 8401.52,6109.26 C8435.94,6109.26 8472.02,6081.14 8472.02,6052.01 C8472.02,6032.48 8455.46,6021.56 8434.94,6021.56 C8402.83,6021.56 8364.44,6048.7 8364.44,6079.16"/>
-<path fill="#000000" d="M7924.19,5872.46 C7924.19,5886.7 7934.45,5902.57 7961.26,5902.57 C7995.69,5902.57 8031.76,5874.45 8031.76,5845.32 C8031.76,5825.79 8015.2,5814.87 7994.69,5814.87 C7962.58,5814.87 7924.19,5842.01 7924.19,5872.46"/>
-<path fill="#000000" d="M7704.06,5955.14 C7704.06,5969.37 7714.33,5985.25 7741.14,5985.25 C7775.56,5985.25 7811.64,5957.12 7811.64,5928 C7811.64,5908.47 7795.08,5897.55 7774.56,5897.55 C7742.45,5897.55 7704.06,5924.69 7704.06,5955.14"/>
-<path fill="#000000" d="M7483.93,5913.8 C7483.93,5928.04 7494.2,5943.91 7521.01,5943.91 C7555.43,5943.91 7591.51,5915.79 7591.51,5886.66 C7591.51,5867.13 7574.95,5856.21 7554.43,5856.21 C7522.32,5856.21 7483.93,5883.35 7483.93,5913.8"/>
-<path fill="#000000" d="M7263.81,5872.46 C7263.81,5886.7 7274.07,5902.57 7300.88,5902.57 C7335.31,5902.57 7371.38,5874.45 7371.38,5845.32 C7371.38,5825.79 7354.82,5814.87 7334.31,5814.87 C7302.2,5814.87 7263.81,5842.01 7263.81,5872.46"/>
-<path fill="#000000" d="M6750.18,5707.11 C6750.18,5721.34 6760.44,5737.22 6787.25,5737.22 C6821.68,5737.22 6857.75,5709.09 6857.75,5679.97 C6857.75,5660.44 6841.19,5649.51 6820.68,5649.51 C6788.57,5649.51 6750.18,5676.65 6750.18,5707.11"/>
-<path fill="#000000" d="M5519.93,6120.49 C5519.93,6134.73 5530.2,6150.6 5557.01,6150.6 C5591.43,6150.6 5627.51,6122.48 5627.51,6093.35 C5627.51,6073.82 5610.95,6062.9 5590.43,6062.9 C5558.32,6062.9 5519.93,6090.04 5519.93,6120.49"/>
-<path fill="#000000" d="M5299.8,6079.16 C5299.8,6093.39 5310.07,6109.26 5336.88,6109.26 C5371.3,6109.26 5407.38,6081.14 5407.38,6052.01 C5407.38,6032.48 5390.82,6021.56 5370.3,6021.56 C5338.19,6021.56 5299.8,6048.7 5299.8,6079.16"/>
-<path fill="#000000" d="M5869.67,6079.16 C5869.67,6093.39 5879.93,6109.26 5906.75,6109.26 C5941.17,6109.26 5977.25,6081.14 5977.25,6052.01 C5977.25,6032.48 5960.68,6021.56 5940.17,6021.56 C5908.06,6021.56 5869.67,6048.7 5869.67,6079.16"/>
-<path fill="#000000" d="M8144.31,6604.44 C8144.31,6618.68 8154.58,6634.55 8181.39,6634.55 C8215.81,6634.55 8251.89,6606.43 8251.89,6577.3 C8251.89,6557.77 8235.33,6546.85 8214.81,6546.85 C8182.7,6546.85 8144.31,6573.99 8144.31,6604.44"/>
-<path fill="#000000" d="M9024.82,6687.12 C9024.82,6701.35 9035.09,6717.23 9061.9,6717.23 C9096.32,6717.23 9132.4,6689.1 9132.4,6659.98 C9132.4,6640.45 9115.84,6629.52 9095.32,6629.52 C9063.21,6629.52 9024.82,6656.67 9024.82,6687.12"/>
-<path fill="#000000" d="M8584.57,6645.78 C8584.57,6660.01 8594.83,6675.89 8621.65,6675.89 C8656.07,6675.89 8692.15,6647.76 8692.15,6618.64 C8692.15,6599.11 8675.58,6588.19 8655.07,6588.19 C8622.96,6588.19 8584.57,6615.33 8584.57,6645.78"/>
-<path fill="#000000" d="M6750.18,6480.43 C6750.18,6494.66 6760.44,6510.53 6787.25,6510.53 C6821.68,6510.53 6857.75,6482.41 6857.75,6453.28 C6857.75,6433.75 6841.19,6422.83 6820.68,6422.83 C6788.57,6422.83 6750.18,6449.97 6750.18,6480.43"/>
-<path fill="#000000" d="M6530.05,6439.09 C6530.05,6453.32 6540.31,6469.2 6567.13,6469.2 C6601.55,6469.2 6637.63,6441.07 6637.63,6411.95 C6637.63,6392.41 6621.06,6381.49 6600.55,6381.49 C6568.44,6381.49 6530.05,6408.63 6530.05,6439.09"/>
-<path fill="#000000" d="M6309.92,6397.75 C6309.92,6411.98 6320.19,6427.86 6347,6427.86 C6381.42,6427.86 6417.5,6399.73 6417.5,6370.61 C6417.5,6351.08 6400.94,6340.15 6380.42,6340.15 C6348.31,6340.15 6309.92,6367.3 6309.92,6397.75"/>
-<path fill="#000000" d="M5299.8,6645.78 C5299.8,6660.01 5310.07,6675.89 5336.88,6675.89 C5371.3,6675.89 5407.38,6647.76 5407.38,6618.64 C5407.38,6599.11 5390.82,6588.19 5370.3,6588.19 C5338.19,6588.19 5299.8,6615.33 5299.8,6645.78"/>
-<path fill="#000000" d="M6089.79,6521.76 C6089.79,6536 6100.06,6551.87 6126.87,6551.87 C6161.29,6551.87 6197.37,6523.75 6197.37,6494.62 C6197.37,6475.09 6180.81,6464.17 6160.29,6464.17 C6128.19,6464.17 6089.79,6491.31 6089.79,6521.76"/>
-<path fill="#000000" d="M5869.67,6687.12 C5869.67,6701.35 5879.93,6717.23 5906.75,6717.23 C5941.17,6717.23 5977.25,6689.1 5977.25,6659.98 C5977.25,6640.45 5960.68,6629.52 5940.17,6629.52 C5908.06,6629.52 5869.67,6656.67 5869.67,6687.12"/>
-<path fill="#000000" d="M7704.06,6563.1 C7704.06,6577.34 7714.33,6593.21 7741.14,6593.21 C7775.56,6593.21 7811.64,6565.09 7811.64,6535.96 C7811.64,6516.43 7795.08,6505.51 7774.56,6505.51 C7742.45,6505.51 7704.06,6532.65 7704.06,6563.1"/>
-<path fill="#000000" d="M7263.81,6521.76 C7263.81,6536 7274.07,6551.87 7300.88,6551.87 C7335.31,6551.87 7371.38,6523.75 7371.38,6494.62 C7371.38,6475.09 7354.82,6464.17 7334.31,6464.17 C7302.2,6464.17 7263.81,6491.31 7263.81,6521.76"/>
-<path fill="#000000" d="M7704.06,7459.22 C7704.06,7473.46 7714.33,7489.33 7741.14,7489.33 C7775.56,7489.33 7811.64,7461.21 7811.64,7432.08 C7811.64,7412.55 7795.08,7401.63 7774.56,7401.63 C7742.45,7401.63 7704.06,7428.77 7704.06,7459.22"/>
-<path fill="#000000" d="M7483.93,7417.89 C7483.93,7432.12 7494.2,7447.99 7521.01,7447.99 C7555.43,7447.99 7591.51,7419.87 7591.51,7390.74 C7591.51,7371.21 7574.95,7360.29 7554.43,7360.29 C7522.32,7360.29 7483.93,7387.43 7483.93,7417.89"/>
-<path fill="#000000" d="M7263.81,7376.55 C7263.81,7390.78 7274.07,7406.66 7300.88,7406.66 C7335.31,7406.66 7371.38,7378.53 7371.38,7349.41 C7371.38,7329.88 7354.82,7318.95 7334.31,7318.95 C7302.2,7318.95 7263.81,7346.09 7263.81,7376.55"/>
-<path fill="#000000" d="M6750.18,7211.19 C6750.18,7225.43 6760.44,7241.3 6787.25,7241.3 C6821.68,7241.3 6857.75,7213.18 6857.75,7184.05 C6857.75,7164.52 6841.19,7153.6 6820.68,7153.6 C6788.57,7153.6 6750.18,7180.74 6750.18,7211.19"/>
-<path fill="#000000" d="M6309.92,7211.19 C6309.92,7225.43 6320.19,7241.3 6347,7241.3 C6381.42,7241.3 6417.5,7213.18 6417.5,7184.05 C6417.5,7164.52 6400.94,7153.6 6380.42,7153.6 C6348.31,7153.6 6309.92,7180.74 6309.92,7211.19"/>
-<path fill="#000000" d="M5299.8,7583.24 C5299.8,7597.47 5310.07,7613.35 5336.88,7613.35 C5371.3,7613.35 5407.38,7585.22 5407.38,7556.1 C5407.38,7536.57 5390.82,7525.65 5370.3,7525.65 C5338.19,7525.65 5299.8,7552.79 5299.8,7583.24"/>
-<path fill="#000000" d="M5519.93,7624.58 C5519.93,7638.81 5530.2,7654.69 5557.01,7654.69 C5591.43,7654.69 5627.51,7626.56 5627.51,7597.44 C5627.51,7577.91 5610.95,7566.98 5590.43,7566.98 C5558.32,7566.98 5519.93,7594.13 5519.93,7624.58"/>
-<path fill="#000000" d="M5869.67,7583.24 C5869.67,7597.47 5879.93,7613.35 5906.75,7613.35 C5941.17,7613.35 5977.25,7585.22 5977.25,7556.1 C5977.25,7536.57 5960.68,7525.65 5940.17,7525.65 C5908.06,7525.65 5869.67,7552.79 5869.67,7583.24"/>
-<path fill="#000000" d="M9244.95,7376.55 C9244.95,7390.78 9255.21,7406.66 9282.03,7406.66 C9316.45,7406.66 9352.53,7378.53 9352.53,7349.41 C9352.53,7329.88 9335.96,7318.95 9315.45,7318.95 C9283.34,7318.95 9244.95,7346.09 9244.95,7376.55"/>
-<path fill="#000000" d="M9024.82,7335.21 C9024.82,7349.44 9035.09,7365.32 9061.9,7365.32 C9096.32,7365.32 9132.4,7337.19 9132.4,7308.07 C9132.4,7288.54 9115.84,7277.61 9095.32,7277.61 C9063.21,7277.61 9024.82,7304.76 9024.82,7335.21"/>
-<path fill="#000000" d="M8804.69,7459.22 C8804.69,7473.46 8814.96,7489.33 8841.77,7489.33 C8876.19,7489.33 8912.27,7461.21 8912.27,7432.08 C8912.27,7412.55 8895.71,7401.63 8875.19,7401.63 C8843.09,7401.63 8804.69,7428.77 8804.69,7459.22"/>
-<path fill="#000000" d="M8584.57,7541.9 C8584.57,7556.14 8594.83,7572.01 8621.65,7572.01 C8656.07,7572.01 8692.15,7543.89 8692.15,7514.76 C8692.15,7495.23 8675.58,7484.31 8655.07,7484.31 C8622.96,7484.31 8584.57,7511.45 8584.57,7541.9"/>
-<path fill="#000000" d="M8364.44,7583.24 C8364.44,7597.47 8374.71,7613.35 8401.52,7613.35 C8435.94,7613.35 8472.02,7585.22 8472.02,7556.1 C8472.02,7536.57 8455.46,7525.65 8434.94,7525.65 C8402.83,7525.65 8364.44,7552.79 8364.44,7583.24"/>
-<path fill="#000000" d="M8144.31,7541.9 C8144.31,7556.14 8154.58,7572.01 8181.39,7572.01 C8215.81,7572.01 8251.89,7543.89 8251.89,7514.76 C8251.89,7495.23 8235.33,7484.31 8214.81,7484.31 C8182.7,7484.31 8144.31,7511.45 8144.31,7541.9"/>
-<path fill="#000000" d="M7924.19,7376.55 C7924.19,7390.78 7934.45,7406.66 7961.26,7406.66 C7995.69,7406.66 8031.76,7378.53 8031.76,7349.41 C8031.76,7329.88 8015.2,7318.95 7994.69,7318.95 C7962.58,7318.95 7924.19,7346.09 7924.19,7376.55"/>
-<path fill="#000000" d="M9024.82,8191.2 C9024.82,8205.44 9035.09,8221.31 9061.9,8221.31 C9096.32,8221.31 9132.4,8193.19 9132.4,8164.06 C9132.4,8144.53 9115.84,8133.61 9095.32,8133.61 C9063.21,8133.61 9024.82,8160.75 9024.82,8191.2"/>
-<path fill="#000000" d="M8584.57,8149.86 C8584.57,8164.1 8594.83,8179.97 8621.65,8179.97 C8656.07,8179.97 8692.15,8151.85 8692.15,8122.72 C8692.15,8103.19 8675.58,8092.27 8655.07,8092.27 C8622.96,8092.27 8584.57,8119.41 8584.57,8149.86"/>
-<path fill="#000000" d="M8144.31,8108.53 C8144.31,8122.76 8154.58,8138.64 8181.39,8138.64 C8215.81,8138.64 8251.89,8110.51 8251.89,8081.39 C8251.89,8061.85 8235.33,8050.93 8214.81,8050.93 C8182.7,8050.93 8144.31,8078.07 8144.31,8108.53"/>
-<path fill="#000000" d="M6089.79,8025.85 C6089.79,8040.08 6100.06,8055.96 6126.87,8055.96 C6161.29,8055.96 6197.37,8027.83 6197.37,7998.71 C6197.37,7979.18 6180.81,7968.25 6160.29,7968.25 C6128.19,7968.25 6089.79,7995.4 6089.79,8025.85"/>
-<path fill="#000000" d="M6309.92,7901.83 C6309.92,7916.07 6320.19,7931.94 6347,7931.94 C6381.42,7931.94 6417.5,7903.82 6417.5,7874.69 C6417.5,7855.16 6400.94,7844.24 6380.42,7844.24 C6348.31,7844.24 6309.92,7871.38 6309.92,7901.83"/>
-<path fill="#000000" d="M6530.05,7943.17 C6530.05,7957.41 6540.31,7973.28 6567.13,7973.28 C6601.55,7973.28 6637.63,7945.16 6637.63,7916.03 C6637.63,7896.5 6621.06,7885.58 6600.55,7885.58 C6568.44,7885.58 6530.05,7912.72 6530.05,7943.17"/>
-<path fill="#000000" d="M7704.06,8067.19 C7704.06,8081.42 7714.33,8097.3 7741.14,8097.3 C7775.56,8097.3 7811.64,8069.17 7811.64,8040.05 C7811.64,8020.52 7795.08,8009.59 7774.56,8009.59 C7742.45,8009.59 7704.06,8036.73 7704.06,8067.19"/>
-<path fill="#000000" d="M7263.81,8025.85 C7263.81,8040.08 7274.07,8055.96 7300.88,8055.96 C7335.31,8055.96 7371.38,8027.83 7371.38,7998.71 C7371.38,7979.18 7354.82,7968.25 7334.31,7968.25 C7302.2,7968.25 7263.81,7995.4 7263.81,8025.85"/>
-<path fill="#000000" d="M6750.18,7984.51 C6750.18,7998.74 6760.44,8014.62 6787.25,8014.62 C6821.68,8014.62 6857.75,7986.49 6857.75,7957.37 C6857.75,7937.84 6841.19,7926.92 6820.68,7926.92 C6788.57,7926.92 6750.18,7954.06 6750.18,7984.51"/>
-<path fill="#000000" d="M5869.67,8191.2 C5869.67,8205.44 5879.93,8221.31 5906.75,8221.31 C5941.17,8221.31 5977.25,8193.19 5977.25,8164.06 C5977.25,8144.53 5960.68,8133.61 5940.17,8133.61 C5908.06,8133.61 5869.67,8160.75 5869.67,8191.2"/>
-<path fill="#000000" d="M5299.8,8149.86 C5299.8,8164.1 5310.07,8179.97 5336.88,8179.97 C5371.3,8179.97 5407.38,8151.85 5407.38,8122.72 C5407.38,8103.19 5390.82,8092.27 5370.3,8092.27 C5338.19,8092.27 5299.8,8119.41 5299.8,8149.86"/>
-<path fill-rule="evenodd" d="M8584.57,6251.23 L9253.22,6209.89 L9253.22,6251.31 L8584.57,6292.65 L8584.57,6251.23 "/>
-<path fill-rule="evenodd" d="M8584.57,6189.23 L9253.22,6147.89 L9253.22,6189.3 L8584.57,6230.64 L8584.57,6189.23 "/>
-<path fill-rule="evenodd" d="M7803.27,5589.86 L8471.92,5589.86 L8471.92,5631.19 L7803.27,5631.19 L7803.27,5589.86 "/>
-<path fill-rule="evenodd" d="M7803.27,5651.86 L8471.92,5651.86 L8471.92,5693.2 L7803.27,5693.2 L7803.27,5651.86 "/>
-<path fill-rule="evenodd" d="M6750.18,6065.12 L7492.2,6147.8 L7492.2,6189.39 L6750.18,6106.72 L6750.18,6065.12 "/>
-<path fill-rule="evenodd" d="M6750.18,6003.11 L7492.2,6085.79 L7492.2,6127.38 L6750.18,6044.71 L6750.18,6003.11 "/>
-<path fill-rule="evenodd" d="M6970.3,5965.63 L7125.32,5982.9 L7125.32,6024.5 L6970.3,6007.23 L6970.3,5965.63 "/>
-<path fill-rule="evenodd" d="M5869.67,6251.08 L6318.19,6189.07 L6318.19,6230.8 L5869.67,6292.81 L5869.67,6251.08 "/>
-<path fill-rule="evenodd" d="M4958.76,5631.19 L5627.41,5631.19 L5627.41,5672.53 L4958.76,5672.53 L4958.76,5631.19 "/>
-<path fill-rule="evenodd" d="M4958.76,5693.2 L5627.41,5693.2 L5627.41,5734.54 L4958.76,5734.54 L4958.76,5693.2 "/>
-<path fill-rule="evenodd" d="M7704.06,6817.87 L9033.09,6879.88 L9033.09,6921.27 L7704.06,6859.26 L7704.06,6817.87 "/>
-<path fill-rule="evenodd" d="M6750.18,6714.53 L7272.07,6735.2 L7272.07,6776.57 L6750.18,6755.91 L6750.18,6714.53 "/>
-<path fill-rule="evenodd" d="M5869.67,6900.53 L6538.32,6859.2 L6538.32,6900.61 L5869.67,6941.95 L5869.67,6900.53 "/>
-<path fill-rule="evenodd" d="M5869.67,6838.53 L6538.32,6797.19 L6538.32,6838.61 L5869.67,6879.94 L5869.67,6838.53 "/>
-<path fill-rule="evenodd" d="M4958.76,7135.28 L5627.41,7135.28 L5627.41,7176.62 L4958.76,7176.62 L4958.76,7135.28 "/>
-<path fill-rule="evenodd" d="M4958.76,7197.29 L5627.41,7197.29 L5627.41,7238.62 L4958.76,7238.62 L4958.76,7197.29 "/>
-<path fill-rule="evenodd" d="M6750.18,7569.21 L7492.2,7651.88 L7492.2,7693.48 L6750.18,7610.8 L6750.18,7569.21 "/>
-<path fill-rule="evenodd" d="M6750.18,7507.2 L7492.2,7589.88 L7492.2,7631.47 L6750.18,7548.79 L6750.18,7507.2 "/>
-<path fill-rule="evenodd" d="M7803.27,7093.94 L8471.92,7093.94 L8471.92,7135.28 L7803.27,7135.28 L7803.27,7093.94 "/>
-<path fill-rule="evenodd" d="M7803.27,7155.95 L8471.92,7155.95 L8471.92,7197.29 L7803.27,7197.29 L7803.27,7155.95 "/>
-<path fill-rule="evenodd" d="M8584.57,7755.32 L9253.22,7713.98 L9253.22,7755.4 L8584.57,7796.74 L8584.57,7755.32 "/>
-<path fill-rule="evenodd" d="M8584.57,7693.31 L9253.22,7651.97 L9253.22,7693.39 L8584.57,7734.73 L8584.57,7693.31 "/>
-<path fill-rule="evenodd" d="M5869.67,7755.16 L6318.19,7693.15 L6318.19,7734.88 L5869.67,7796.89 L5869.67,7755.16 "/>
-<path fill-rule="evenodd" d="M7704.06,8321.96 L9033.09,8383.97 L9033.09,8425.35 L7704.06,8363.34 L7704.06,8321.96 "/>
-<path fill-rule="evenodd" d="M6750.18,8218.62 L7272.07,8239.29 L7272.07,8280.66 L6750.18,8259.99 L6750.18,8218.62 "/>
-<path fill-rule="evenodd" d="M5869.67,8404.62 L6538.32,8363.28 L6538.32,8404.7 L5869.67,8446.04 L5869.67,8404.62 "/>
-<path fill-rule="evenodd" d="M5869.67,8342.61 L6538.32,8301.27 L6538.32,8342.69 L5869.67,8384.03 L5869.67,8342.61 "/>
-<path fill="#1565c0" d="M7117.05,5831.12 C7117.05,5845.36 7127.32,5861.23 7154.13,5861.23 C7188.55,5861.23 7224.63,5833.11 7224.63,5803.98 C7224.63,5784.45 7208.07,5773.53 7187.55,5773.53 C7155.44,5773.53 7117.05,5800.67 7117.05,5831.12"/>
-<path fill="#1565c0" d="M6970.3,5789.79 C6970.3,5804.02 6980.57,5819.89 7007.38,5819.89 C7041.8,5819.89 7077.88,5791.77 7077.88,5762.64 C7077.88,5743.11 7061.32,5732.19 7040.8,5732.19 C7008.69,5732.19 6970.3,5759.33 6970.3,5789.79"/>
-<path fill="#d32f2f" d="M6970.3,7293.87 C6970.3,7308.1 6980.57,7323.98 7007.38,7323.98 C7041.8,7323.98 7077.88,7295.85 7077.88,7266.73 C7077.88,7247.2 7061.32,7236.28 7040.8,7236.28 C7008.69,7236.28 6970.3,7263.42 6970.3,7293.87"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5699 5918 3845 3550">
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6289.37 9491.34,6289.37" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6372.05 9491.34,6372.05" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6454.72 9491.34,6454.72" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6537.4 9491.34,6537.4" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,6620.08 9491.34,6620.08" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,7157.48 9491.34,7157.48" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,7240.16 9491.34,7240.16" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,7322.83 9491.34,7322.83" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,7405.51 9491.34,7405.51" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,7488.19 9491.34,7488.19" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8025.59 9491.34,8025.59" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8108.27 9491.34,8108.27" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8190.94 9491.34,8190.94" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8273.62 9491.34,8273.62" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8356.3 9491.34,8356.3" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8893.7 9491.34,8893.7" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,8976.38 9491.34,8976.38" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,9059.06 9491.34,9059.06" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,9141.73 9491.34,9141.73" />
+<polyline fill="none" stroke="#000000" stroke-width="9.09" stroke-linejoin="bevel" points="1408.11,9224.41 9491.34,9224.41" />
+<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="5758.88,6284.82 5758.88,7157.48" />
+<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="9483.9,6284.82 9483.9,7157.48" />
+<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="9483.9,7152.93 9483.9,7492.74" />
+<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="5758.88,7152.93 5758.88,7492.74" />
+<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="5758.88,8021.04 5758.88,8893.7" />
+<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="9483.9,8021.04 9483.9,8893.7" />
+<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="5758.88,8889.15 5758.88,9228.96" />
+<polyline fill="none" stroke="#000000" stroke-width="14.88" stroke-linejoin="bevel" points="9483.9,8889.15 9483.9,9228.96" />
+<path stroke="#000000" stroke-width="4.13" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" d="M6378.38,6146.33 C6463.12,6057.93 6717.35,6057.93 6802.1,6146.33 C6717.35,6084.38 6463.12,6084.38 6378.38,6146.33"/>
+<path stroke="#000000" stroke-width="4.13" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" d="M6378.38,7882.55 C6463.12,7794.15 6717.35,7794.15 6802.1,7882.55 C6717.35,7820.6 6463.12,7820.6 6378.38,7882.55"/>
+<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6722.89,6206.69 6884.95,6206.69" />
+<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6282.64,6206.69 6444.7,6206.69" />
+<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6282.64,7074.8 6444.7,7074.8" />
+<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6502.77,7074.8 6664.82,7074.8" />
+<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6722.89,7942.91 6884.95,7942.91" />
+<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6282.64,7942.91 6444.7,7942.91" />
+<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6282.64,8811.02 6444.7,8811.02" />
+<polyline fill="none" stroke="#000000" stroke-width="13.23" stroke-linejoin="bevel" points="6502.77,8811.02 6664.82,8811.02" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6754.31,6220.58 6754.31,6599.87" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6974.44,6303.26 6974.44,6624.4" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7121.19,6344.6 7121.19,6640.75" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7267.94,6385.94 7267.94,6657.1" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5873.8,6592.63 5873.8,6784.86" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6314.06,6220.58 6314.06,6724" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7488.07,6427.28 7488.07,6681.63" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8247.66,6524.17 8247.66,6124.02" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7807.41,6441.5 7807.41,6124.02" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8027.53,6358.82 8027.53,6124.02" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8588.7,6551.29 8588.7,6785.18" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9028.96,6344.6 9028.96,6757.96" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8808.83,6468.61 8808.83,6771.57" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9249.08,6385.94 9249.08,6744.35" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8467.79,6565.51 8467.79,6124.02" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6534.18,7088.69 6534.18,7529.78" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8588.7,7295.39 8588.7,7529.46" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6314.06,7047.35 6314.06,7543.39" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8148.45,7254.05 8148.45,7508.92" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5873.8,7336.72 5873.8,7570.61" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6093.93,7171.37 6093.93,7557" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9028.96,7336.72 9028.96,7550" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6754.31,7130.03 6754.31,7385.01" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7267.94,7171.37 7267.94,7405.35" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7708.19,7212.71 7708.19,7488.38" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9249.08,8122.16 9249.08,8480.57" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5873.8,8328.85 5873.8,8521.08" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8467.79,8301.73 8467.79,7860.24" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9028.96,8080.82 9028.96,8494.18" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8808.83,8204.83 8808.83,8507.79" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8588.7,8287.51 8588.7,8521.4" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6754.31,7956.8 6754.31,8336.09" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7488.07,8163.5 7488.07,8417.85" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7807.41,8177.72 7807.41,7860.24" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8027.53,8095.04 8027.53,7860.24" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6314.06,7956.8 6314.06,8460.22" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8247.66,8260.39 8247.66,7860.24" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7267.94,8122.16 7267.94,8393.32" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6974.44,8039.48 6974.44,8360.62" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8588.7,9031.61 8588.7,9265.68" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6314.06,8783.57 6314.06,9279.61" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7708.19,8948.93 7708.19,9224.6" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="9028.96,9072.94 9028.96,9286.22" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6534.18,8824.91 6534.18,9266" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="7267.94,8907.59 7267.94,9141.57" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6754.31,8866.25 6754.31,9121.23" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="8148.45,8990.27 8148.45,9245.14" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="6093.93,8907.59 6093.93,9293.22" />
+<polyline fill="none" stroke="#000000" stroke-width="8.27" stroke-linejoin="bevel" points="5873.8,9072.94 5873.8,9306.83" />
+<path fill="#000000" d="M7263.81,6385.95 C7263.81,6400.19 7274.07,6416.06 7300.88,6416.06 C7335.31,6416.06 7371.38,6387.94 7371.38,6358.81 C7371.38,6339.28 7354.82,6328.36 7334.31,6328.36 C7302.2,6328.36 7263.81,6355.5 7263.81,6385.95"/>
+<path fill="#000000" d="M6750.18,6220.6 C6750.18,6234.83 6760.44,6250.71 6787.25,6250.71 C6821.68,6250.71 6857.75,6222.58 6857.75,6193.46 C6857.75,6173.93 6841.19,6163.01 6820.68,6163.01 C6788.57,6163.01 6750.18,6190.15 6750.18,6220.6"/>
+<path fill="#000000" d="M9024.82,6344.61 C9024.82,6358.85 9035.09,6374.72 9061.9,6374.72 C9096.32,6374.72 9132.4,6346.6 9132.4,6317.47 C9132.4,6297.94 9115.84,6287.02 9095.32,6287.02 C9063.21,6287.02 9024.82,6314.16 9024.82,6344.61"/>
+<path fill="#000000" d="M7483.93,6427.29 C7483.93,6441.53 7494.2,6457.4 7521.01,6457.4 C7555.43,6457.4 7591.51,6429.28 7591.51,6400.15 C7591.51,6380.62 7574.95,6369.7 7554.43,6369.7 C7522.32,6369.7 7483.93,6396.84 7483.93,6427.29"/>
+<path fill="#000000" d="M9244.95,6385.95 C9244.95,6400.19 9255.21,6416.06 9282.03,6416.06 C9316.45,6416.06 9352.53,6387.94 9352.53,6358.81 C9352.53,6339.28 9335.96,6328.36 9315.45,6328.36 C9283.34,6328.36 9244.95,6355.5 9244.95,6385.95"/>
+<path fill="#000000" d="M5869.67,6592.65 C5869.67,6606.88 5879.93,6622.76 5906.75,6622.76 C5941.17,6622.76 5977.25,6594.63 5977.25,6565.51 C5977.25,6545.97 5960.68,6535.05 5940.17,6535.05 C5908.06,6535.05 5869.67,6562.19 5869.67,6592.65"/>
+<path fill="#000000" d="M8364.44,6592.65 C8364.44,6606.88 8374.71,6622.76 8401.52,6622.76 C8435.94,6622.76 8472.02,6594.63 8472.02,6565.51 C8472.02,6545.97 8455.46,6535.05 8434.94,6535.05 C8402.83,6535.05 8364.44,6562.19 8364.44,6592.65"/>
+<path fill="#000000" d="M8144.31,6551.31 C8144.31,6565.54 8154.58,6581.42 8181.39,6581.42 C8215.81,6581.42 8251.89,6553.29 8251.89,6524.17 C8251.89,6504.64 8235.33,6493.71 8214.81,6493.71 C8182.7,6493.71 8144.31,6520.85 8144.31,6551.31"/>
+<path fill="#000000" d="M7924.19,6385.95 C7924.19,6400.19 7934.45,6416.06 7961.26,6416.06 C7995.69,6416.06 8031.76,6387.94 8031.76,6358.81 C8031.76,6339.28 8015.2,6328.36 7994.69,6328.36 C7962.58,6328.36 7924.19,6355.5 7924.19,6385.95"/>
+<path fill="#000000" d="M7704.06,6468.63 C7704.06,6482.87 7714.33,6498.74 7741.14,6498.74 C7775.56,6498.74 7811.64,6470.62 7811.64,6441.49 C7811.64,6421.96 7795.08,6411.04 7774.56,6411.04 C7742.45,6411.04 7704.06,6438.18 7704.06,6468.63"/>
+<path fill="#000000" d="M8804.69,6468.63 C8804.69,6482.87 8814.96,6498.74 8841.77,6498.74 C8876.19,6498.74 8912.27,6470.62 8912.27,6441.49 C8912.27,6421.96 8895.71,6411.04 8875.19,6411.04 C8843.09,6411.04 8804.69,6438.18 8804.69,6468.63"/>
+<path fill="#000000" d="M6309.92,6220.6 C6309.92,6234.83 6320.19,6250.71 6347,6250.71 C6381.42,6250.71 6417.5,6222.58 6417.5,6193.46 C6417.5,6173.93 6400.94,6163.01 6380.42,6163.01 C6348.31,6163.01 6309.92,6190.15 6309.92,6220.6"/>
+<path fill="#000000" d="M8584.57,6551.31 C8584.57,6565.54 8594.83,6581.42 8621.65,6581.42 C8656.07,6581.42 8692.15,6553.29 8692.15,6524.17 C8692.15,6504.64 8675.58,6493.71 8655.07,6493.71 C8622.96,6493.71 8584.57,6520.85 8584.57,6551.31"/>
+<path fill="#000000" d="M7263.81,7171.39 C7263.81,7185.62 7274.07,7201.5 7300.88,7201.5 C7335.31,7201.5 7371.38,7173.37 7371.38,7144.25 C7371.38,7124.71 7354.82,7113.79 7334.31,7113.79 C7302.2,7113.79 7263.81,7140.93 7263.81,7171.39"/>
+<path fill="#000000" d="M8584.57,7295.4 C8584.57,7309.64 8594.83,7325.51 8621.65,7325.51 C8656.07,7325.51 8692.15,7297.39 8692.15,7268.26 C8692.15,7248.73 8675.58,7237.81 8655.07,7237.81 C8622.96,7237.81 8584.57,7264.95 8584.57,7295.4"/>
+<path fill="#000000" d="M6089.79,7171.39 C6089.79,7185.62 6100.06,7201.5 6126.87,7201.5 C6161.29,7201.5 6197.37,7173.37 6197.37,7144.25 C6197.37,7124.71 6180.81,7113.79 6160.29,7113.79 C6128.19,7113.79 6089.79,7140.93 6089.79,7171.39"/>
+<path fill="#000000" d="M5869.67,7336.74 C5869.67,7350.98 5879.93,7366.85 5906.75,7366.85 C5941.17,7366.85 5977.25,7338.73 5977.25,7309.6 C5977.25,7290.07 5960.68,7279.15 5940.17,7279.15 C5908.06,7279.15 5869.67,7306.29 5869.67,7336.74"/>
+<path fill="#000000" d="M6309.92,7047.37 C6309.92,7061.61 6320.19,7077.48 6347,7077.48 C6381.42,7077.48 6417.5,7049.36 6417.5,7020.23 C6417.5,7000.7 6400.94,6989.78 6380.42,6989.78 C6348.31,6989.78 6309.92,7016.92 6309.92,7047.37"/>
+<path fill="#000000" d="M9024.82,7336.74 C9024.82,7350.98 9035.09,7366.85 9061.9,7366.85 C9096.32,7366.85 9132.4,7338.73 9132.4,7309.6 C9132.4,7290.07 9115.84,7279.15 9095.32,7279.15 C9063.21,7279.15 9024.82,7306.29 9024.82,7336.74"/>
+<path fill="#000000" d="M7704.06,7212.73 C7704.06,7226.96 7714.33,7242.83 7741.14,7242.83 C7775.56,7242.83 7811.64,7214.71 7811.64,7185.58 C7811.64,7166.05 7795.08,7155.13 7774.56,7155.13 C7742.45,7155.13 7704.06,7182.27 7704.06,7212.73"/>
+<path fill="#000000" d="M6530.05,7088.71 C6530.05,7102.94 6540.31,7118.82 6567.13,7118.82 C6601.55,7118.82 6637.63,7090.69 6637.63,7061.57 C6637.63,7042.04 6621.06,7031.12 6600.55,7031.12 C6568.44,7031.12 6530.05,7058.26 6530.05,7088.71"/>
+<path fill="#000000" d="M6750.18,7130.05 C6750.18,7144.28 6760.44,7160.16 6787.25,7160.16 C6821.68,7160.16 6857.75,7132.03 6857.75,7102.91 C6857.75,7083.38 6841.19,7072.45 6820.68,7072.45 C6788.57,7072.45 6750.18,7099.59 6750.18,7130.05"/>
+<path fill="#000000" d="M8144.31,7254.06 C8144.31,7268.3 8154.58,7284.17 8181.39,7284.17 C8215.81,7284.17 8251.89,7256.05 8251.89,7226.92 C8251.89,7207.39 8235.33,7196.47 8214.81,7196.47 C8182.7,7196.47 8144.31,7223.61 8144.31,7254.06"/>
+<path fill="#000000" d="M6309.92,7956.82 C6309.92,7971.05 6320.19,7986.93 6347,7986.93 C6381.42,7986.93 6417.5,7958.8 6417.5,7929.68 C6417.5,7910.15 6400.94,7899.23 6380.42,7899.23 C6348.31,7899.23 6309.92,7926.37 6309.92,7956.82"/>
+<path fill="#000000" d="M5869.67,8328.87 C5869.67,8343.1 5879.93,8358.98 5906.75,8358.98 C5941.17,8358.98 5977.25,8330.85 5977.25,8301.73 C5977.25,8282.2 5960.68,8271.27 5940.17,8271.27 C5908.06,8271.27 5869.67,8298.41 5869.67,8328.87"/>
+<path fill="#000000" d="M8804.69,8204.85 C8804.69,8219.09 8814.96,8234.96 8841.77,8234.96 C8876.19,8234.96 8912.27,8206.84 8912.27,8177.71 C8912.27,8158.18 8895.71,8147.26 8875.19,8147.26 C8843.09,8147.26 8804.69,8174.4 8804.69,8204.85"/>
+<path fill="#000000" d="M8584.57,8287.53 C8584.57,8301.76 8594.83,8317.64 8621.65,8317.64 C8656.07,8317.64 8692.15,8289.51 8692.15,8260.39 C8692.15,8240.86 8675.58,8229.93 8655.07,8229.93 C8622.96,8229.93 8584.57,8257.08 8584.57,8287.53"/>
+<path fill="#000000" d="M8364.44,8328.87 C8364.44,8343.1 8374.71,8358.98 8401.52,8358.98 C8435.94,8358.98 8472.02,8330.85 8472.02,8301.73 C8472.02,8282.2 8455.46,8271.27 8434.94,8271.27 C8402.83,8271.27 8364.44,8298.41 8364.44,8328.87"/>
+<path fill="#000000" d="M8144.31,8287.53 C8144.31,8301.76 8154.58,8317.64 8181.39,8317.64 C8215.81,8317.64 8251.89,8289.51 8251.89,8260.39 C8251.89,8240.86 8235.33,8229.93 8214.81,8229.93 C8182.7,8229.93 8144.31,8257.08 8144.31,8287.53"/>
+<path fill="#000000" d="M7924.19,8122.17 C7924.19,8136.41 7934.45,8152.28 7961.26,8152.28 C7995.69,8152.28 8031.76,8124.16 8031.76,8095.03 C8031.76,8075.5 8015.2,8064.58 7994.69,8064.58 C7962.58,8064.58 7924.19,8091.72 7924.19,8122.17"/>
+<path fill="#000000" d="M9024.82,8080.84 C9024.82,8095.07 9035.09,8110.94 9061.9,8110.94 C9096.32,8110.94 9132.4,8082.82 9132.4,8053.69 C9132.4,8034.16 9115.84,8023.24 9095.32,8023.24 C9063.21,8023.24 9024.82,8050.38 9024.82,8080.84"/>
+<path fill="#000000" d="M9244.95,8122.17 C9244.95,8136.41 9255.21,8152.28 9282.03,8152.28 C9316.45,8152.28 9352.53,8124.16 9352.53,8095.03 C9352.53,8075.5 9335.96,8064.58 9315.45,8064.58 C9283.34,8064.58 9244.95,8091.72 9244.95,8122.17"/>
+<path fill="#000000" d="M7704.06,8204.85 C7704.06,8219.09 7714.33,8234.96 7741.14,8234.96 C7775.56,8234.96 7811.64,8206.84 7811.64,8177.71 C7811.64,8158.18 7795.08,8147.26 7774.56,8147.26 C7742.45,8147.26 7704.06,8174.4 7704.06,8204.85"/>
+<path fill="#000000" d="M7483.93,8163.51 C7483.93,8177.75 7494.2,8193.62 7521.01,8193.62 C7555.43,8193.62 7591.51,8165.5 7591.51,8136.37 C7591.51,8116.84 7574.95,8105.92 7554.43,8105.92 C7522.32,8105.92 7483.93,8133.06 7483.93,8163.51"/>
+<path fill="#000000" d="M7263.81,8122.17 C7263.81,8136.41 7274.07,8152.28 7300.88,8152.28 C7335.31,8152.28 7371.38,8124.16 7371.38,8095.03 C7371.38,8075.5 7354.82,8064.58 7334.31,8064.58 C7302.2,8064.58 7263.81,8091.72 7263.81,8122.17"/>
+<path fill="#000000" d="M6750.18,7956.82 C6750.18,7971.05 6760.44,7986.93 6787.25,7986.93 C6821.68,7986.93 6857.75,7958.8 6857.75,7929.68 C6857.75,7910.15 6841.19,7899.23 6820.68,7899.23 C6788.57,7899.23 6750.18,7926.37 6750.18,7956.82"/>
+<path fill="#000000" d="M8584.57,9031.62 C8584.57,9045.86 8594.83,9061.73 8621.65,9061.73 C8656.07,9061.73 8692.15,9033.61 8692.15,9004.48 C8692.15,8984.95 8675.58,8974.03 8655.07,8974.03 C8622.96,8974.03 8584.57,9001.17 8584.57,9031.62"/>
+<path fill="#000000" d="M6750.18,8866.27 C6750.18,8880.5 6760.44,8896.38 6787.25,8896.38 C6821.68,8896.38 6857.75,8868.25 6857.75,8839.13 C6857.75,8819.6 6841.19,8808.67 6820.68,8808.67 C6788.57,8808.67 6750.18,8835.82 6750.18,8866.27"/>
+<path fill="#000000" d="M6530.05,8824.93 C6530.05,8839.16 6540.31,8855.04 6567.13,8855.04 C6601.55,8855.04 6637.63,8826.91 6637.63,8797.79 C6637.63,8778.26 6621.06,8767.34 6600.55,8767.34 C6568.44,8767.34 6530.05,8794.48 6530.05,8824.93"/>
+<path fill="#000000" d="M9024.82,9072.96 C9024.82,9087.2 9035.09,9103.07 9061.9,9103.07 C9096.32,9103.07 9132.4,9074.95 9132.4,9045.82 C9132.4,9026.29 9115.84,9015.37 9095.32,9015.37 C9063.21,9015.37 9024.82,9042.51 9024.82,9072.96"/>
+<path fill="#000000" d="M6309.92,8783.59 C6309.92,8797.83 6320.19,8813.7 6347,8813.7 C6381.42,8813.7 6417.5,8785.58 6417.5,8756.45 C6417.5,8736.92 6400.94,8726 6380.42,8726 C6348.31,8726 6309.92,8753.14 6309.92,8783.59"/>
+<path fill="#000000" d="M7263.81,8907.61 C7263.81,8921.84 7274.07,8937.72 7300.88,8937.72 C7335.31,8937.72 7371.38,8909.59 7371.38,8880.47 C7371.38,8860.94 7354.82,8850.01 7334.31,8850.01 C7302.2,8850.01 7263.81,8877.15 7263.81,8907.61"/>
+<path fill="#000000" d="M7704.06,8948.95 C7704.06,8963.18 7714.33,8979.05 7741.14,8979.05 C7775.56,8979.05 7811.64,8950.93 7811.64,8921.8 C7811.64,8902.27 7795.08,8891.35 7774.56,8891.35 C7742.45,8891.35 7704.06,8918.49 7704.06,8948.95"/>
+<path fill="#000000" d="M8144.31,8990.28 C8144.31,9004.52 8154.58,9020.39 8181.39,9020.39 C8215.81,9020.39 8251.89,8992.27 8251.89,8963.14 C8251.89,8943.61 8235.33,8932.69 8214.81,8932.69 C8182.7,8932.69 8144.31,8959.83 8144.31,8990.28"/>
+<path fill="#000000" d="M6089.79,8907.61 C6089.79,8921.84 6100.06,8937.72 6126.87,8937.72 C6161.29,8937.72 6197.37,8909.59 6197.37,8880.47 C6197.37,8860.94 6180.81,8850.01 6160.29,8850.01 C6128.19,8850.01 6089.79,8877.15 6089.79,8907.61"/>
+<path fill="#000000" d="M5869.67,9072.96 C5869.67,9087.2 5879.93,9103.07 5906.75,9103.07 C5941.17,9103.07 5977.25,9074.95 5977.25,9045.82 C5977.25,9026.29 5960.68,9015.37 5940.17,9015.37 C5908.06,9015.37 5869.67,9042.51 5869.67,9072.96"/>
+<path fill-rule="evenodd" d="M5869.67,6764.57 L6318.19,6702.56 L6318.19,6744.29 L5869.67,6806.3 L5869.67,6764.57 "/>
+<path fill-rule="evenodd" d="M6750.18,6578.61 L7492.2,6661.29 L7492.2,6702.88 L6750.18,6620.21 L6750.18,6578.61 "/>
+<path fill-rule="evenodd" d="M6750.18,6516.6 L7492.2,6599.28 L7492.2,6640.88 L6750.18,6558.2 L6750.18,6516.6 "/>
+<path fill-rule="evenodd" d="M6970.3,6479.12 L7125.32,6496.4 L7125.32,6537.99 L6970.3,6520.72 L6970.3,6479.12 "/>
+<path fill-rule="evenodd" d="M8584.57,6764.72 L9253.22,6723.39 L9253.22,6764.8 L8584.57,6806.14 L8584.57,6764.72 "/>
+<path fill-rule="evenodd" d="M8584.57,6702.72 L9253.22,6661.38 L9253.22,6702.8 L8584.57,6744.13 L8584.57,6702.72 "/>
+<path fill-rule="evenodd" d="M7803.27,6103.35 L8471.92,6103.35 L8471.92,6144.69 L7803.27,6144.69 L7803.27,6103.35 "/>
+<path fill-rule="evenodd" d="M7803.27,6165.35 L8471.92,6165.35 L8471.92,6206.69 L7803.27,6206.69 L7803.27,6165.35 "/>
+<path fill-rule="evenodd" d="M7704.06,7467.5 L9033.09,7529.51 L9033.09,7570.89 L7704.06,7508.88 L7704.06,7467.5 "/>
+<path fill-rule="evenodd" d="M5869.67,7550.16 L6538.32,7508.82 L6538.32,7550.24 L5869.67,7591.57 L5869.67,7550.16 "/>
+<path fill-rule="evenodd" d="M5869.67,7488.15 L6538.32,7446.81 L6538.32,7488.23 L5869.67,7529.57 L5869.67,7488.15 "/>
+<path fill-rule="evenodd" d="M6750.18,7364.16 L7272.07,7384.83 L7272.07,7426.2 L6750.18,7405.53 L6750.18,7364.16 "/>
+<path fill-rule="evenodd" d="M8584.57,8500.94 L9253.22,8459.61 L9253.22,8501.02 L8584.57,8542.36 L8584.57,8500.94 "/>
+<path fill-rule="evenodd" d="M8584.57,8438.94 L9253.22,8397.6 L9253.22,8439.02 L8584.57,8480.35 L8584.57,8438.94 "/>
+<path fill-rule="evenodd" d="M7803.27,7839.57 L8471.92,7839.57 L8471.92,7880.91 L7803.27,7880.91 L7803.27,7839.57 "/>
+<path fill-rule="evenodd" d="M7803.27,7901.57 L8471.92,7901.57 L8471.92,7942.91 L7803.27,7942.91 L7803.27,7901.57 "/>
+<path fill-rule="evenodd" d="M6750.18,8314.83 L7492.2,8397.51 L7492.2,8439.1 L6750.18,8356.43 L6750.18,8314.83 "/>
+<path fill-rule="evenodd" d="M6750.18,8252.82 L7492.2,8335.5 L7492.2,8377.1 L6750.18,8294.42 L6750.18,8252.82 "/>
+<path fill-rule="evenodd" d="M5869.67,8500.79 L6318.19,8438.78 L6318.19,8480.51 L5869.67,8542.52 L5869.67,8500.79 "/>
+<path fill-rule="evenodd" d="M5869.67,9286.38 L6538.32,9245.04 L6538.32,9286.46 L5869.67,9327.8 L5869.67,9286.38 "/>
+<path fill-rule="evenodd" d="M5869.67,9224.37 L6538.32,9183.03 L6538.32,9224.45 L5869.67,9265.79 L5869.67,9224.37 "/>
+<path fill-rule="evenodd" d="M6750.18,9100.38 L7272.07,9121.05 L7272.07,9162.42 L6750.18,9141.75 L6750.18,9100.38 "/>
+<path fill-rule="evenodd" d="M7704.06,9203.72 L9033.09,9265.73 L9033.09,9307.11 L7704.06,9245.1 L7704.06,9203.72 "/>
+<path fill="#1565c0" d="M7117.05,6344.61 C7117.05,6358.85 7127.32,6374.72 7154.13,6374.72 C7188.55,6374.72 7224.63,6346.6 7224.63,6317.47 C7224.63,6297.94 7208.07,6287.02 7187.55,6287.02 C7155.44,6287.02 7117.05,6314.16 7117.05,6344.61"/>
+<path fill="#1565c0" d="M6970.3,6303.28 C6970.3,6317.51 6980.57,6333.39 7007.38,6333.39 C7041.8,6333.39 7077.88,6305.26 7077.88,6276.14 C7077.88,6256.6 7061.32,6245.68 7040.8,6245.68 C7008.69,6245.68 6970.3,6272.82 6970.3,6303.28"/>
+<path fill="#d32f2f" d="M6970.3,8039.5 C6970.3,8053.73 6980.57,8069.61 7007.38,8069.61 C7041.8,8069.61 7077.88,8041.48 7077.88,8012.36 C7077.88,7992.82 7061.32,7981.9 7040.8,7981.9 C7008.69,7981.9 6970.3,8009.04 6970.3,8039.5"/>
 </svg>
