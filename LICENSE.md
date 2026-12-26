@@ -7,7 +7,7 @@ This repository uses two licenses.
 
 Quotations from the works cited on the pages are not covered by either license; they remain under their authors' copyright.
 
-The pictures of manuscripts in `nba-errata/manuscripts/` are details of scans by the Staatsbibliothek zu Berlin, which releases them under the Public Domain Mark 1.0: https://creativecommons.org/publicdomain/mark/1.0/. They are in the public domain here too.
+The pictures of manuscripts in `nba-errata/manuscripts/`, except the files ending in `-Gerber.jpg`, are details of scans by the Staatsbibliothek zu Berlin, which releases them under the Public Domain Mark 1.0: https://creativecommons.org/publicdomain/mark/1.0/. They are in the public domain here too. The files ending in `-Gerber.jpg` are details of scans by the Bach-Archiv Leipzig (Sammlung Bach-Archiv Leipzig), which releases them under CC BY-SA 4.0; cropped, otherwise unchanged, and under the same license here.
 
 In `dcml-errata/`, the pictures of printed editions (`img/`) are cut from scans on IMSLP and are not covered by either license. The engravings (`engr/`), the patches (`patches.json`) and the harmony labels in `items.json` come from DCML’s [bach_en_fr_suites](https://github.com/DCMLab/bach_en_fr_suites), which is licensed under CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/
 

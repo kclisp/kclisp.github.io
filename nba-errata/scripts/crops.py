@@ -4,6 +4,8 @@
 
 The scans are the Staatsbibliothek zu Berlin's (Public Domain Mark 1.0), one file for each image number below, at full size:
 https://content.staatsbibliothek-berlin.de/dc/<number>/full/full/0/default.jpg. Fetch them one at a time, with long pauses: the server blocks an address after a quick run of requests.
+Gerber's copies of the English Suites (leipzig_...) are the Bach-Archiv Leipzig's (CC BY-SA 4.0), saved from its viewer; the last number is the image's in
+https://digitalesammlungen.bach-leipzig.de/catalog/4-Bibliothek/r/<number>.
 """
 import os
 import sys
@@ -27,6 +29,9 @@ CROPS = {                                                       # name -> (image
     "806-AmB489": ("833527568-0010", 975, 1610, 1320, 1950),
     "808-P1072": ("819554944-0019", 1050, 2240, 1575, 2740), "808-NMus365": ("856891185-0026", 1216, 300, 1904, 810), "808-AmB489": ("833527568-0027", 968, 245, 1584, 615),
     "808-33-P1072": ("819554944-0020", 70, 190, 610, 720), "808-33-NMus365": ("856891185-0026", 2250, 1180, 2870, 1720), "808-33-AmB489": ("833527568-0027", 380, 1560, 900, 1980),
+    "808-33-Gerber": ("leipzig_6871_107629", 1390, 955, 1735, 1345), "806-Gerber": ("leipzig_8067_113269", 228, 2320, 448, 2575),
+    "808-Gerber": ("leipzig_6871_107629", 690, 360, 1070, 670),
+    "811-2-Gerber": ("leipzig_8068_113284", 640, 420, 1120, 720), "811-20-Gerber": ("leipzig_8068_113284", 740, 1370, 1110, 1670), "810-Gerber": ("leipzig_raraI12_48995", 1150, 630, 1385, 895),
     "808-186-P1072": ("819554944-0021", 1890, 2690, 2600, 3180),
     "810-P1072": ("819554944-0036", 110, 2400, 470, 2700), "810-NMus365": ("856891185-0041", 790, 794, 1110, 1100), "810-AmB489": ("833527568-0049", 1925, 1612, 2135, 1885),
 }
