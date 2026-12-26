@@ -70,6 +70,13 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Checked by Claude: P 1221, P 224, P 225, P 418 and P 420 at both bars; V/8 pp. 5 and 67; the BGA p. 91; HN 1593 p. 89. Yale's m. 3 was read by the corpus session; its m. 6 hasn't been looked at.
 - Applies to: section `#p812s`, one row of the table, the counts.
 
+### BWV 815 Gigue, m. 20, is listed among the editor's choices
+- Decided: Kenny, 2026-12-26 ("2 32nds and a sixteenth is fine"), asked by Claude whether the bar should follow Kayser and Gerber in the corpus and go on this page as a fifth editor's choice. It came up in his review of the DCML differences ("check sources"). The wording: Claude; reviewed by Kenny: no.
+- Why: P 420 has a sixteenth and two 32nds, the NBA's rhythm; P 418 and P 1221 have two 32nds and a sixteenth, as do V/8's earlier version (p. 38) and the BGA (p. 111) [checked by Claude]. HN 1593 (p. 95) reports the first rhythm for P 420 and, before a correction, for the UdK copy, and calls it "probably an oversight".
+- Why not among the errors: the reading has a source, and one that Dürr could trust.
+- Not listed, though the same two readings stand against each other: BWV 815 Sarabande m. 22, where the UdK copy keeps Vogler's rhythm, by HN 1593 [not seen].
+- Applies to: section `#p815`, one row of the table, the counts, the front page's line.
+
 ### The page stays one page
 - Decided: not yet by Kenny, who asked ("maybe each error should be in its own page?", 2026-12-25). Claude advised against it: the entries are short, share the copies' table, the notes and the references, and each has an address of its own. For it speaks that a search would find a bar by its title.
 - Then: the pictures of the manuscripts load only as the reader reaches them, since the page's pictures come to about 4 MB.
@@ -85,6 +92,7 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 ### BWV 813 Allemande, m. 16, is on the page as a probable error of the editor's
 - Decided: Kenny, 2026-12-26 ("813 allemande eighth F# is fine"), asked by Claude whether the F♯4 should become an eighth in the corpus and go on this page as a likely error that names the copies not seen. The bar came up in his review of the DCML differences ("check sources"). The wording: Claude; reviewed by Kenny: no.
 - Why: P 418 (the text on the paste-over) and P 420 have an eighth and an eighth rest; P 225 has neither note nor rest; P 1221 has another ending, with a D4 quarter [checked by Claude, scans]. The BGA (p. 94) has the eighth and the rest, and HN 1593 (p. 90) prints an eighth's sign where it reports the gap in P 225 [checked].
+- Bach's own copy (P 224) has no pages with this movement: folio 6 verso has the start of BWV 812's Gigue, folio 7 the end of BWV 813's Courante (images 6 and 7) [checked by Claude]. That a leaf is missing between them is inferred.
 - Why "probably" and "the editor's": V/8 prints the quarter in both versions (pp. 11 and 73), without the rest [checked], so a source of the earlier version may have it. We have seen no copy of that version with this movement, nor the UdK copy, nor the report's remarks on the bar.
 - That Dürr took the later version's ending from Kayser is inferred: the left hand of m. 16 (sixteenths on beats 2 and 4), the F4's dotted eighth and the sign over m. 15's A♭4 are in P 418 and not in P 420 or P 225 [checked].
 - Not listed: m. 15's F4, held 7/16 in the NBA. The length is Kayser's; the tie isn't written in his copy, but is in P 420 and P 225.

@@ -135,6 +135,12 @@ def example_812_sarabande(bar, eighth):
     return dict(key=-1, time=(3, 4), first=bar, bars=[[(1, "up", upper % eighth), (1, "down", alto), (2, "up", tenor), (2, "down", bass)]])
 
 
+def example_815(last):
+    """BWV 815 Gigue, m. 20; last: the right hand's last three notes."""
+    return dict(key=-3, time=(6, 8), first=20, bars=[
+        [(1, None, f"[C5:8 D5:8 Eb5:8] F4:4 {last}"), (2, None, "[Bb3:8 A3:8 G3:8] [A3:8 G3:8 F3:8]")]])
+
+
 def example_816(upbeat):
     """BWV 816 Courante, the upbeat to m. 17 (it completes m. 16) and m. 17; upbeat: the left hand's sixteenth. rest: the band goes behind the first rest."""
     return dict(key=1, time=(3, 4), first=16, upbeat=F(1, 4), rest=upbeat[0] == "r", bars=[
@@ -162,6 +168,7 @@ EXAMPLES = {
     "816-nba": example_816("r:16"), "816-sources": example_816("D4:16!"),
     "813-nba": example_813("[A4:8! G4:32! F#4*:32! G4:16~!]"), "813-sources": example_813("[A4:16! G4:32! F#4*:32! G4:8~!]"),
     "813-16-nba": example_813_16("F#4:4!"), "813-16-sources": example_813_16("F#4:8! r:8"),
+    "815-nba": example_815("[C5:16! D5:32! Eb5:32!]"), "815-others": example_815("[C5:32! D5:32! Eb5:16!]"),
     "811-2-nba": example_811_2(False), "811-2-sources": example_811_2(True),
     "811-20-nba": example_811_20("E4:4.!"), "811-20-sources": example_811_20("E4:4! A3:8!"),
     "806-nba": example_806("B3:4!"), "806-sources": example_806("x:4"),
