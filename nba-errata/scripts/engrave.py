@@ -94,6 +94,20 @@ def example_806(last):
         [(1, None, "G#4:4. F#4:8 E4:4 [B4:8 C#5:16 D5:16] C#5:4. B4:8"), (2, "up", f"B3:2. G#3:4 A3:4 {last}"), (2, "down", "E3:4 F#3:4 G#3:4 E3:4 A3:4 B3:4!")]])
 
 
+def example_807a(tie):
+    """BWV 807, the Agréments of the Sarabande, mm. 21-22; tie: whether the G5 is held over the bar line (drawn by finish()). Left out: the lowest voice's rest in m. 21."""
+    return dict(key=0, tie=tie and "above", time=(3, 4), first=21, bars=[
+        [(1, "up", "[G5:8. A5:32 Bb5:32] G5:2!"), (1, "down", "r:4 r:8 [F5*:8 E5:8 D5:8]"), (2, None, "E3:4 F3:4 G3:4")],
+        [(1, "up", "[G5:16! E5:16 G5:16 F5:16] C#5+G5:2"), (1, "down", "r@F4:8 Bb4:8 [A4:8 G4:8 F4:8 E4:8]"), (1, "up", "C#5:4 x:2"), (2, None, "A3:4 r:4 r:4")]])
+
+
+def example_812(chord):
+    """BWV 812 Courante, m. 14; chord: the lower notes under the D5, and what is left of their half note."""
+    return dict(key=-1, time=(3, 2), first=14, bars=[[
+        (1, "up", "Eb5:4 [D5:8 C5:8] D5:4. G4:8 F#4*:4. G4:8"), (1, "down", f"C5:2 {chord} x:2"),
+        (2, None, "C3:2~ [C3:8 A2:8 Bb2:8 D3:8] [Eb3:8 C3:8 A3:8 Bb3:8]")]])
+
+
 EXAMPLES = {
     "807-nba": example_807("A3"), "807-sources": example_807("G3"), "807-parallel": example_807_parallel(),
     "808-nba": example_808("G2+Bb2+D3:8?"), "808-sources": example_808("G2+Bb2+D3+G3!:8"),
@@ -101,6 +115,8 @@ EXAMPLES = {
     "811-2-nba": example_811_2(False), "811-2-sources": example_811_2(True),
     "811-20-nba": example_811_20("E4:4.!"), "811-20-sources": example_811_20("E4:4! A3:8!"),
     "806-nba": example_806("B3:4!"), "806-sources": example_806("x:4"),
+    "807a-nba": example_807a(True), "807a-sources": example_807a(False),
+    "812-nba": example_812("F#4+A4:4! x:4"), "812-sources": example_812("F#4+A4:4.! x:8"),
     "810-nba": example_810(True), "810-others": example_810(False),
     "814-nba": example_814("[A3:8! F#3:16~!]"), "814-sources": example_814("[A3:16! F#3:8~!]"),
 }
@@ -191,14 +207,14 @@ def musicxml(ex):
 
 
 def finish(svg, name, tie):
-    """The band behind the marked notes, a tie between the first two of them if asked for, the size in pixels (one scale for all), the title."""
+    """The band behind the marked notes, a tie between the first two of them if asked for (below them, or "above"), the size in pixels (one scale for all), the title."""
     xs, ys, heads = [], [], []
     for m in re.finditer(rf'<path class="Note"[^>]*fill="(?:{BLUE}|{BLACK})"[^>]* d="([^"]*)"', svg):
         assert "transform" not in m[0]
         v = [tuple(map(float, q)) for q in re.findall(r"(-?[\d.]+),(-?[\d.]+)", m[1])]
         xs += [x for x, _ in v]
         ys += [y for _, y in v]
-        heads.append((min(x for x, _ in v), max(x for x, _ in v), max(y for _, y in v)))
+        heads.append((min(x for x, _ in v), max(x for x, _ in v), min(y for _, y in v), max(y for _, y in v)))
     w, h = map(float, re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', svg).groups())
     lines = [float(y) for y in re.findall(r'class="StaffLines"[^>]*points="[\d.]+,([\d.]+)', svg)]
     sp = (lines[4] - lines[0]) / 4                               # (a staff space)
@@ -207,9 +223,11 @@ def finish(svg, name, tie):
     svg, n = re.subn(r'(<path class="" fill="#ffffff"[^>]*/>)', lambda m: m[1] + band, svg, count=1)
     assert n == 1, name
     if tie:
-        (a, b, y), (c, d, _) = sorted(heads)[:2]
-        a, d, y, m = (a + b) / 2 + .1 * sp, (c + d) / 2 - .1 * sp, y + .25 * sp, (a + d) / 2 + (b - c) / 4
-        svg = svg.replace("</svg>", f'<path d="M{a:.0f},{y:.0f} Q{m:.0f},{y + 1.7 * sp:.0f} {d:.0f},{y:.0f} Q{m:.0f},{y + 1.25 * sp:.0f} {a:.0f},{y:.0f} Z" fill="{BLUE}"/></svg>')
+        (a, b, top, y), (c, d, _, _) = sorted(heads)[:2]
+        a, d, y, m, up = (a + b) / 2 + .1 * sp, (c + d) / 2 - .1 * sp, y + .25 * sp, (a + d) / 2 + (b - c) / 4, 1
+        if tie == "above":                                       # (from the right of the first note's stem)
+            a, y, up = b + .25 * sp, top - .25 * sp, -1
+        svg = svg.replace("</svg>", f'<path d="M{a:.0f},{y:.0f} Q{m:.0f},{y + up * 1.7 * sp:.0f} {d:.0f},{y:.0f} Q{m:.0f},{y + up * 1.25 * sp:.0f} {a:.0f},{y:.0f} Z" fill="{BLUE}"/></svg>')
     k = PX / sp
     svg = re.sub(r'width="[\d.]+mm" height="[\d.]+mm"', f'width="{w * k:.0f}" height="{h * k:.0f}"', svg, count=1)
     return re.sub(r"<title>.*?</title>", f"<title>{name}</title>", svg), (round(w * k), round(h * k))

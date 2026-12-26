@@ -28,6 +28,15 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Not listed: the G♯3 and the doubled A3 of 806 m. 21 and the held A3 of 811 m. 20, which have a source.
 - Applies to: sections `#p811` and `#p806`, three rows of the table, the subtitle, the introduction.
 
+### Two more were added on the evening of 2026-12-25: BWV 807 Agréments m. 22, BWV 812 Courante m. 14
+- Decided: Kenny, 2026-12-25 ("yes. agresments too. go", after Claude named the places as candidates for this page and asked about the corpus). That "agresments too" means this page is Claude's reading: the corpus had already dropped the tie. The wording and the views: Claude; reviewed by Kenny: no.
+- Why 807: none of the five copies looked at has the tie, nor have the BGA or Henle's edition of 1971. The critical report (p. 130) says that additions after the plain Sarabande are in small print or dashed; this tie is solid and not mentioned, and its parallel in mm. 23-24 is dashed [checked by Claude: report pp. 129-131, V/7 pp. 31-32]. Its table of arcs has "m. 21: as the NBA only in E" (Penzel); that is the slur over beat 1, by Henle's newer commentary (p. 130).
+- Why 812: the dots are in all five copies from Bach's circle that we looked at, and in the BGA. The critical report for V/8 has not been seen.
+- Why "probably the editor's" and not "misprint" for 812: Version A prints rests in small type that fit the plain quarters.
+- The rule "none of the sources checked has the NBA's reading" is loosened for 812: the first hand of the copy at Yale (Music Deposit 88) has it. The page says so, and the subtitle now says "goes against the sources we checked".
+- Not listed, because the NBA's reading has a source and is a choice: 812 Sarabande m. 3 (the B♭4, in Gerber's copy), 808 Prelude m. 33 (the quarter G4, in Gerber's copy; the report says it is meant for the end of the repeat), the tie of the plain 807 Sarabande, m. 22 (Am.B 489's group). Claude had first proposed the first two for the page. The corpus follows the NBA at none of the three.
+- Applies to: sections `#p807a` and `#p812`, two rows of the table, the subtitle, the introduction.
+
 ### Each heading gives the piece and the bar first, then what is wrong
 - Decided: Claude, 2026-12-24, when Kenny asked to "review the headings"; reviewed by Kenny: no.
 - Why: a reader looks for a bar in a score. The first headings ("A3 for G3", "A figure turned around") said neither where nor, for 813, what. The list at the end is "References", since "sources" on this page means the manuscripts.
