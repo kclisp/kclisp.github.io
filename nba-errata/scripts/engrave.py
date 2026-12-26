@@ -63,6 +63,14 @@ def example_813(beat3):
         (2, None, "[D3:8 D2:8] r:8 F#3:8 [G3:8 C3:8] [D3:8 D2:8]")]])
 
 
+def example_813_16(beat3):
+    """The same, m. 16; beat3: the lower voice's third beat."""
+    return dict(key=-2, time=(4, 4), first=16, bars=[[
+        (1, "up", "[Ab4:16 B4:32 C5:32 D5:8~] [D5:16 G4:16 C5:8~] [C5:16 A4:32 Bb4:32 C5:16 F#4*:16] [G4:8 Bb4:8]"),
+        (1, "down", f"[F4:8. F4:16] [Eb4:8. A4:16] {beat3} r:16 [D4:8 Db4:16]"),
+        (2, None, "[B2:8 G2:8] [C3:16 D3:16 Eb3:16 C3:16] [D3:8 A2:8] [Bb2:16 D3:16 G3:16 F3*:16]")]])
+
+
 def example_814(beat2):
     """BWV 814 Sarabande, m. 8; beat2: the A3 F#3 on the second beat. Left out: the A3's second stem, a dotted eighth tied into beat 3, and the A3 there."""
     return dict(key=2, time=(3, 4), first=8, bars=[[
@@ -153,6 +161,7 @@ EXAMPLES = {
     "816-1-nba": example_816_1("4"), "816-1-sources": example_816_1("8"),
     "816-nba": example_816("r:16"), "816-sources": example_816("D4:16!"),
     "813-nba": example_813("[A4:8! G4:32! F#4*:32! G4:16~!]"), "813-sources": example_813("[A4:16! G4:32! F#4*:32! G4:8~!]"),
+    "813-16-nba": example_813_16("F#4:4!"), "813-16-sources": example_813_16("F#4:8! r:8"),
     "811-2-nba": example_811_2(False), "811-2-sources": example_811_2(True),
     "811-20-nba": example_811_20("E4:4.!"), "811-20-sources": example_811_20("E4:4! A3:8!"),
     "806-nba": example_806("B3:4!"), "806-sources": example_806("x:4"),

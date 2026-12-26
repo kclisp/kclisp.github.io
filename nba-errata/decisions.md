@@ -82,6 +82,14 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - The third copy: Bach Digital and Dürr give it to Mempel(l), Henle's commentary to Preller. That it is the same copy: at m. 30 it has the F♯5 that Henle reports of "Preller's" [checked, scan].
 - Applies to: section `#p816a`, one row of the table, the counts.
 
+### BWV 813 Allemande, m. 16, is on the page as a probable error of the editor's
+- Decided: Kenny, 2026-12-26 ("813 allemande eighth F# is fine"), asked by Claude whether the F♯4 should become an eighth in the corpus and go on this page as a likely error that names the copies not seen. The bar came up in his review of the DCML differences ("check sources"). The wording: Claude; reviewed by Kenny: no.
+- Why: P 418 (the text on the paste-over) and P 420 have an eighth and an eighth rest; P 225 has neither note nor rest; P 1221 has another ending, with a D4 quarter [checked by Claude, scans]. The BGA (p. 94) has the eighth and the rest, and HN 1593 (p. 90) prints an eighth's sign where it reports the gap in P 225 [checked].
+- Why "probably" and "the editor's": V/8 prints the quarter in both versions (pp. 11 and 73), without the rest [checked], so a source of the earlier version may have it. We have seen no copy of that version with this movement, nor the UdK copy, nor the report's remarks on the bar.
+- That Dürr took the later version's ending from Kayser is inferred: the left hand of m. 16 (sixteenths on beats 2 and 4), the F4's dotted eighth and the sign over m. 15's A♭4 are in P 418 and not in P 420 or P 225 [checked].
+- Not listed: m. 15's F4, held 7/16 in the NBA. The length is Kayser's; the tie isn't written in his copy, but is in P 420 and P 225.
+- Applies to: section `#p813b`, one row of the table, the counts, the front page's line.
+
 ### Each heading gives the piece and the bar first, then the fix
 - Decided: Kenny, 2026-12-25, that it says the fix ("the headlines for the sections should probably say the fix?"); the piece and the bar first: Claude, 2026-12-24, when Kenny asked to "review the headings". The wording: Claude; reviewed by Kenny: no.
 - Why: a reader looks for a bar in a score, and then wants to know what to write there. The first headings ("A3 for G3", "A figure turned around") said neither where nor, for 813, what. The list at the end is "References", since "sources" on this page means the manuscripts.
