@@ -24,6 +24,17 @@ Decisions that apply to the whole repository. Each page's own decisions are in i
 - Rejected: a repository per page (Claude's first suggestion): its per-page cost. Separate histories, issue trackers and collaborators don't matter for static pages.
 - Applies to: the repository layout; each page folder's `index.html` redirects to its `site/`.
 
+### The corrected English and French Suites have a repository of their own; the hub links to its front page
+- Decided:
+  - Kenny, 2026-12-26: the repository, its name and its publication ("let's publish the repo first"); that a reader shouldn't land on its README; the hub's entry ("go", to its wording and the front page). Reviewed by Kenny: no.
+  - Claude, 2026-12-26: the front page as the landing place. Reviewed by Kenny: yes ("you can build the front page").
+- Why:
+  - It is a set of scores to download and cite, 82 MB, under DCML's licence (CC BY-NC-SA 4.0), which isn't this repository's.
+  - The README describes the files for someone who has decided to download them; a visitor from the hub wants to see the music and what was changed.
+- Not done: the review by fresh reviewer agents that the pages here get before they join the hub (below). The page says that it is a draft.
+- Rejected: linking to the README (Claude's first proposal), and to the comparison page, which covers one suite of twelve.
+- Applies to: the first entry in `index.html`. The page and its generator are not in this repository.
+
 ### The hub lists the pages newest first, by date of publication
 - Decided: Kenny, 2026-12-24 ("let's just make it reverse-chronological?"); reviewed by Kenny: no.
 - Why: no reason recorded. Kenny had objected that Claude's first criterion was "somewhat harder to measure by"; a date needs no judgement.
