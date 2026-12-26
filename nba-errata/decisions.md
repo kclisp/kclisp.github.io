@@ -28,19 +28,21 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Not listed: the G♯3 and the doubled A3 of 806 m. 21 and the held A3 of 811 m. 20, which have a source.
 - Applies to: sections `#p811` and `#p806`, three rows of the table, the subtitle, the introduction.
 
-### Two more were added on the evening of 2026-12-25: BWV 807 Agréments m. 22, BWV 812 Courante m. 14
-- Decided: Kenny, 2026-12-25 ("yes. agresments too. go", after Claude named the places as candidates for this page and asked about the corpus). That "agresments too" means this page is Claude's reading: the corpus had already dropped the tie. The wording and the views: Claude; reviewed by Kenny: no.
+### Three more were added on the evening of 2026-12-25: BWV 807 Agréments m. 22, BWV 808 Prelude m. 33, BWV 812 Courante m. 14
+- Decided: Kenny, 2026-12-25 ("yes. agresments too. go", after Claude named the places as candidates for this page and asked about the corpus). That "agresments too" means this page is Claude's reading: the corpus had already dropped the tie. 808 m. 33: Kenny, the same evening ("808 prelude m. 33 is probably a misprint? durr said that it only applied to the end?"), against Claude, who had left it out as a reading with a source. The wording and the other views: Claude; reviewed by Kenny: no.
 - Why 807: none of the five copies looked at has the tie, nor have the BGA or Henle's edition of 1971. The critical report (p. 130) says that additions after the plain Sarabande are in small print or dashed; this tie is solid and not mentioned, and its parallel in mm. 23-24 is dashed [checked by Claude: report pp. 129-131, V/7 pp. 31-32]. Its table of arcs has "m. 21: as the NBA only in E" (Penzel); that is the slur over beat 1, by Henle's newer commentary (p. 130).
+- Why 808: the report (p. 136) gives the quarter and the eighth rest to Gerber's copy alone, "für T. 213 geltend"; V/7 prints the quarter in m. 33 as well, without the rest. Not in Kayser, Bammler, Am.B 489 or the Brussels copy, which writes the repeat out [checked by Claude].
+- The plain Sarabande of 807, m. 22: the tie is "nur in D" (p. 129), one of six groups. By p. 124 fifteen copies have the suite (F 1 is missing from that list, but its title is quoted there): six in D, which go back to Am.B 489 (p. 61), and nine in the others. Seen: Am.B 489 has it; Kayser, Bammler, Krebs and Fasch don't.
 - Why 812: the dots are in all five copies from Bach's circle that we looked at, and in the BGA. The critical report for V/8 has not been seen.
 - Why "probably the editor's" and not "misprint" for 812: Version A prints rests in small type that fit the plain quarters.
 - The rule "none of the sources checked has the NBA's reading" is loosened for 812: the first hand of the copy at Yale (Music Deposit 88) has it. The page says so, and the subtitle now says "goes against the sources we checked".
-- Not listed, because the NBA's reading has a source and is a choice: 812 Sarabande m. 3 (the B♭4, in Gerber's copy), 808 Prelude m. 33 (the quarter G4, in Gerber's copy; the report says it is meant for the end of the repeat), the tie of the plain 807 Sarabande, m. 22 (Am.B 489's group). Claude had first proposed the first two for the page. The corpus follows the NBA at none of the three.
-- Applies to: sections `#p807a` and `#p812`, two rows of the table, the subtitle, the introduction.
+- Not listed, because the NBA's reading has a source and is a choice: 812 Sarabande m. 3 (the B♭4, in Gerber's copy) and the tie of the plain 807 Sarabande, m. 22 (Am.B 489's group; the page mentions it under the Agréments). The corpus follows the NBA at neither.
+- Applies to: sections `#p807a`, `#p808b` and `#p812`, three rows of the table, the subtitle, the introduction.
 
-### Each heading gives the piece and the bar first, then what is wrong
-- Decided: Claude, 2026-12-24, when Kenny asked to "review the headings"; reviewed by Kenny: no.
-- Why: a reader looks for a bar in a score. The first headings ("A3 for G3", "A figure turned around") said neither where nor, for 813, what. The list at the end is "References", since "sources" on this page means the manuscripts.
-- Rejected: none discussed.
+### Each heading gives the piece and the bar first, then the fix
+- Decided: Kenny, 2026-12-25, that it says the fix ("the headlines for the sections should probably say the fix?"); the piece and the bar first: Claude, 2026-12-24, when Kenny asked to "review the headings". The wording: Claude; reviewed by Kenny: no.
+- Why: a reader looks for a bar in a score, and then wants to know what to write there. The first headings ("A3 for G3", "A figure turned around") said neither where nor, for 813, what. The list at the end is "References", since "sources" on this page means the manuscripts.
+- Rejected: saying what is wrong ("a missing tie", "two note values swapped"), as the headings did until 2026-12-25.
 - Applies to: the h2 headings and the bullets' labels.
 
 ### The page doesn't say that it isn't a full proofreading

@@ -48,6 +48,13 @@ def example_808(chord):
         [(1, None, "[A5:16 G5:16 F#5:16 E5:16 D5:16 C5:16]"), (2, None, "D2+F#2+A2+D3:4 r:8")]])
 
 
+def example_808_33(first, bar):
+    """The same, mm. 32-33 or their repeat, mm. 212-213; bar: the last bar's voices in the upper staff."""
+    return dict(key=-2, time=(3, 8), first=first, bars=[
+        [(1, "up", "[Bb4:16 A4:16 A4:8. G4:16]"), (1, "down", "G4:8 F#4:4"), (2, None, "[C3:8 D3:8 D2:8]")],
+        bar + [(2, None, "G2:4 r:8")]])
+
+
 def example_813(beat3):
     """BWV 813 Allemande, m. 7; beat3: the lower voice's third beat."""
     return dict(key=-2, time=(4, 4), first=7, bars=[[
@@ -111,6 +118,9 @@ def example_812(chord):
 EXAMPLES = {
     "807-nba": example_807("A3"), "807-sources": example_807("G3"), "807-parallel": example_807_parallel(),
     "808-nba": example_808("G2+Bb2+D3:8?"), "808-sources": example_808("G2+Bb2+D3+G3!:8"),
+    "808-33-nba": example_808_33(32, [(1, "up", "[G4:16! A4:16 Bb4:16 G4:16 F#4:16 G4:16]"), (1, "down", "G4:4! x:8")]),
+    "808-33-sources": example_808_33(32, [(1, None, "[G4:16! A4:16 Bb4:16 G4:16 F#4:16 G4:16]")]),
+    "808-213-nba": example_808_33(212, [(1, "up", "G4:4! r@B4:8"), (1, "down", "G4:4! x:8")]),
     "813-nba": example_813("[A4:8! G4:32! F#4*:32! G4:16~!]"), "813-sources": example_813("[A4:16! G4:32! F#4*:32! G4:8~!]"),
     "811-2-nba": example_811_2(False), "811-2-sources": example_811_2(True),
     "811-20-nba": example_811_20("E4:4.!"), "811-20-sources": example_811_20("E4:4! A3:8!"),
