@@ -4,7 +4,7 @@
 
 The scans are the Staatsbibliothek zu Berlin's (Public Domain Mark 1.0), one file for each image number below, at full size:
 https://content.staatsbibliothek-berlin.de/dc/<number>/full/full/0/default.jpg. Fetch them one at a time, with long pauses: the server blocks an address after a quick run of requests.
-Gerber's copies of the English Suites (leipzig_...) are the Bach-Archiv Leipzig's (CC BY-SA 4.0), saved from its viewer; the last number is the image's in
+Gerber's copies of the English Suites and Mempel's of BWV 816 (leipzig_...) are the Bach-Archiv Leipzig's (CC BY-SA 4.0), saved from its viewer; the last number is the image's in
 https://digitalesammlungen.bach-leipzig.de/catalog/4-Bibliothek/r/<number>.
 """
 import os
@@ -25,7 +25,7 @@ CROPS = {                                                       # name -> (image
     "807a-AmB489": ("833527568-0023", 1080, 850, 1700, 1100), "807a-NMus10484": ("1008957739-0031", 1100, 640, 2130, 1160),
     "812-P224": ("862847516-0001", 1187, 338, 1773, 847), "812-P225": ("862771390-0089", 2157, 1245, 2901, 1780), "812-P418": ("770599850-0008", 988, 1635, 1533, 2078),
     "812-P420": ("817461868-0006", 1275, 1474, 1869, 1936), "812-P1221": ("821056670-0006", 1128, 1661, 1711, 2066),
-    "816-P420": ("817461868-0022", 1130, 1930, 1950, 2430), "816-P1221": ("821056670-0042", 560, 1680, 1130, 2060),
+    "816-P420": ("817461868-0022", 1130, 1930, 1950, 2430), "816-P1221": ("821056670-0042", 560, 1680, 1130, 2060), "816-Mempel": ("leipzig_6462_53793", 325, 1455, 775, 1815),
     "806-AmB489": ("833527568-0010", 975, 1610, 1320, 1950),
     "808-P1072": ("819554944-0019", 1050, 2240, 1575, 2740), "808-NMus365": ("856891185-0026", 1216, 300, 1904, 810), "808-AmB489": ("833527568-0027", 968, 245, 1584, 615),
     "808-33-P1072": ("819554944-0020", 70, 190, 610, 720), "808-33-NMus365": ("856891185-0026", 2250, 1180, 2870, 1720), "808-33-AmB489": ("833527568-0027", 380, 1560, 900, 1980),

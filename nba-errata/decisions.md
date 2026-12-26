@@ -7,6 +7,14 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 
 ## The page
 
+### The entries go by suite, the editor's two choices come last, and the copies have a table of their own
+- Decided: Kenny, 2026-12-25, that the page is reorganized ("you also might want to reorganize this page now that it's getting longer"); the arrangement: Claude; reviewed by Kenny: no.
+- Why: the entries stood in the order in which they were found, roughly the surest first, which twelve of them no longer show. A reader comes with a bar of a suite in mind. So: the errors in the English Suites, those in the French Suites, then BWV 808 m. 6 and BWV 810 m. 12, which aren't errors but choices of the editor's; the list at the top has the same order and groups.
+- Each entry says our view first and the evidence after it, so that it can be skimmed. The two bars of the BWV 811 Prelude are two entries. The old address `#p811` leads to m. 2.
+- Who wrote each copy and when, the shelfmarks and the image numbers were spread over the entries and one long paragraph of the references. They are now in the table "The copies"; writers and dates are Bach Digital's.
+- Rejected: folding the evidence away, since the pictures are what the page is for; an order by certainty, which the column "Our view" already gives.
+- Applies to: the whole page.
+
 ### There is a page on suspected NBA errors, on this site, before the report on the DCML corpus
 - Decided: Kenny, 2026-12-24. Whether to publish such a list: Kenny's question; one page on this site instead of a repository of its own: Claude's proposal; this page before the DCML report ("the NBA one is shorter"): Kenny, against Claude's proposal of the other order.
 - Why: Claude's reasons, given when Kenny decided: the NBA is the text people trust; a few searches found no errata list for V/7 and V/8, and neither volume is on Bärenreiter's list for the revised NBA. Four entries don't need a repository.
@@ -18,7 +26,7 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Why: the title has to cover 808 m. 6 too, a documented change by the editor and not a mistake he missed. It is on the list because no source has the reading.
 - Then: Claude's first draft said that 813 might be a deliberate mending of Kayser's copy, which is a sixteenth short there. Kenny's point settled it: in the print a pair of thirty-seconds comes 26 more times in the movement, always on the beat's second sixteenth (counted from the corpus and again on pp. 72-73 of V/8), and the print's own spacing has G4 over the bass's C3, on the half beat. At 814 the reviewer (a fresh Claude agent) pointed to the dot on Kayser's held F♯3, which would allow the NBA's rhythm; but the NBA prints that F♯3 as a plain eighth, so the dot can't be its reason, and as printed there is a gap of a sixteenth before the next F♯3. The page gives both facts.
 - Rejected: "misprints" in the title (Claude's first title); listing places where Dürr follows one later copy against the others (808 Prelude mm. 9, 11, 114; 807 Sarabande mm. 4, 21-24): those readings have a source.
-- Applies to: the title, the table's last column, the four "view" lines.
+- Applies to: the title, the table's last column, the "view" lines.
 
 ### Three more errors were added on 2026-12-25: BWV 811 Prelude mm. 2 and 20, BWV 806 Courante II m. 21
 - Decided: Kenny, 2026-12-25, that the NBA is wrong at each ("I agree that NBA has mistakes here", on 811; "take the doubled B out", on 806) and that they go to this page ("send the NBA errors to the NBA session"). The wording and the views: Claude; reviewed by Kenny: no.
@@ -26,7 +34,7 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - The count on the page: two voices struck on one pitch whose next notes are again one pitch, another one, in the corrected corpus of all twelve suites (89 movements, about 500 shared notes, DCML's division into voices). Found: this bar twice, and three broken final chords (BWV 809 Allemande m. 24, BWV 810 Allemande mm. 12 and 24) [checked].
 - Why "error" and not "misprint" for 811 m. 20: the dot on the E4 and the A3 without the upper stem fit together, as if meant.
 - Not listed: the G♯3 and the doubled A3 of 806 m. 21 and the held A3 of 811 m. 20, which have a source.
-- Applies to: sections `#p811` and `#p806`, three rows of the table, the subtitle, the introduction.
+- Applies to: sections `#p811`, `#p811b` and `#p806`, three rows of the table, the subtitle, the introduction.
 
 ### Three more were added on the evening of 2026-12-25: BWV 807 Agréments m. 22, BWV 808 Prelude m. 33, BWV 812 Courante m. 14
 - Decided: Kenny, 2026-12-25 ("yes. agresments too. go", after Claude named the places as candidates for this page and asked about the corpus). That "agresments too" means this page is Claude's reading: the corpus had already dropped the tie. 808 m. 33: Kenny, the same evening ("808 prelude m. 33 is probably a misprint? durr said that it only applied to the end?"), against Claude, who had left it out as a reading with a source. The wording and the other views: Claude; reviewed by Kenny: no.
@@ -42,14 +50,14 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 
 ### BWV 816 Courante, the upbeat to m. 17, is drafted for the page
 - Decided: Kenny, 2026-12-25, that the corpus takes the D4 ("ok"); whether it goes on this page: not yet decided by Kenny. The draft: Claude.
-- Why: Dürr's own report on V/8 (p. 53) calls the rest an error of the first printing; the D4 is in Vogler's and Gerber's copies [checked by Claude, scans]. The report was read in Google Books' excerpts, from Kenny's searches. The page quotes five words of it and shows no picture of it.
+- Why: Dürr's own report on V/8 (p. 53) calls the rest an error of the first printing; the D4 is in Vogler's, Gerber's and Mempel's copies [checked by Claude, scans]. The report was read in Google Books' excerpts, from Kenny's searches. The page quotes five words of it and shows no picture of it.
 - Applies to: section `#p816`, one row of the table, the subtitle, the introduction.
 
 ### Each heading gives the piece and the bar first, then the fix
 - Decided: Kenny, 2026-12-25, that it says the fix ("the headlines for the sections should probably say the fix?"); the piece and the bar first: Claude, 2026-12-24, when Kenny asked to "review the headings". The wording: Claude; reviewed by Kenny: no.
 - Why: a reader looks for a bar in a score, and then wants to know what to write there. The first headings ("A3 for G3", "A figure turned around") said neither where nor, for 813, what. The list at the end is "References", since "sources" on this page means the manuscripts.
 - Rejected: saying what is wrong ("a missing tie", "two note values swapped"), as the headings did until 2026-12-25.
-- Applies to: the h2 headings and the bullets' labels.
+- Applies to: the entries' headings and the bullets' labels.
 
 ### The page doesn't say that it isn't a full proofreading
 - Decided: Kenny, 2026-12-24 ("probably not needed?"); Claude agreed.
@@ -60,13 +68,13 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Decided: Kenny, 2026-12-24, that the page keeps copies of the crops ("could we keep copies of the crops..?"); the rest Claude; reviewed by Kenny: no.
 - Why: the page first linked regions on the Staatsbibliothek's image server. That server blocked our address (HTTP 429) after a script of Claude's asked for 15 of them in 20 seconds, so the links could be neither checked nor opened here, and a page shouldn't depend on it. The library releases its digitised collections under the Public Domain Mark 1.0 (its own page on them, read 2026-12-24), so copies are allowed; it is credited all the same, with links to the whole manuscripts. The NBA is engraved so that the two readings differ in nothing but the notes in question.
 - Rejected: links to the image server (Claude's first choice); crops of the printed NBA, which would show the spacing argument directly: the text describes it and names the page, and says that the examples' spacing is ours.
-- Then (Kenny, 2026-12-25: "why not show gerber's (or any other) source?"): Gerber's copies of the English Suites are shown too. They had only been linked, because Claude had not looked up the terms; the Bach-Archiv Leipzig releases its Digital Collections under CC BY-SA 4.0, with the credit of the catalogue record ("Sammlung Bach-Archiv Leipzig") [checked on its page and on two records]. Still only linked: the Brussels copy (KBR asks for consent unless a scan is marked free, and we found no mark on this one) and the Yale copy (its record leaves the rights to the user).
+- Then (Kenny, 2026-12-25: "why not show gerber's (or any other) source?"): Gerber's copies of the English Suites are shown too. They had only been linked, because Claude had not looked up the terms; the Bach-Archiv Leipzig releases its Digital Collections under CC BY-SA 4.0, with the credit of the catalogue record ("Sammlung Bach-Archiv Leipzig") [checked on its page and on two records]. Mempel's copy of BWV 816 comes from there too, with its own record's credit, which names the owner (Leipziger Städtische Bibliotheken / Musikbibliothek Peters). Still only linked: the Brussels copy (KBR asks for consent unless a scan is marked free, and we found no mark on this one) and the Yale copy (its record leaves the rights to the user).
 - Applies to: `figures/`, `scripts/engrave.py`; `manuscripts/`, `scripts/crops.py`; `../LICENSE.md`.
 
 ### The tie in the Gigue of BWV 810, m. 12, is on the page as doubtful, apart from the four
 - Decided: Kenny, 2026-12-24, that it belongs here ("the questionable tie across voices that we noticed"); how it is put: Claude; reviewed by Kenny: no.
 - Why: it has a source, Kayser's copy, so it is neither a misprint nor against every source. What speaks against it: three other copies and the BGA lack it, Dürr reports it as Kayser's alone, the twin bar 20 has none, and no other tie found in the suites leads into the middle of a beamed voice. The page first said that the corpus kept it, under its rule of following the NBA. Then (Kenny, 2026-12-24) the corpus leaves it out, and the page says that.
-- Applies to: section `#p810`, the table's last row, the subtitle.
+- Applies to: section `#p810`, the table's last row, the introduction.
 
 ### The page is dark by default, with the scores on white
 - Decided: Kenny's standing preference for new pages; reviewed by Kenny: no, for this page.
