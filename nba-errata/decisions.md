@@ -45,7 +45,7 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Why 812: the dots are in all five copies from Bach's circle that we looked at, and in the BGA. Of the critical report for V/8 only fragments have been seen (Kenny's searches in Google Books, 2026-12-25), none on this bar.
 - Why "probably the editor's" and not "misprint" for 812: Version A prints rests in small type that fit the plain quarters.
 - The rule "none of the sources checked has the NBA's reading" is loosened for 812: the first hand of the copy at Yale (Music Deposit 88) has it. The page says so, and the subtitle now says "goes against the sources we checked".
-- Not listed, because the NBA's reading has a source and is a choice: 812 Sarabande m. 3 (the B♭4, in Gerber's copy) and the tie of the plain 807 Sarabande, m. 22 (Am.B 489's group; listed since, see above). The corpus follows the NBA at neither.
+- Not listed, because the NBA's reading has a source and is a choice: 812 Sarabande m. 3 (the B♭4, in Gerber's copy; listed since, see above) and the tie of the plain 807 Sarabande, m. 22 (Am.B 489's group; listed since, see above). The corpus follows the NBA at neither.
 - Applies to: sections `#p807a`, `#p808b` and `#p812`, three rows of the table, the subtitle, the introduction.
 
 ### BWV 816 Courante, the upbeat to m. 17, is on the page
@@ -57,8 +57,14 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Decided: Kenny, 2026-12-25 ("you can also put the measures with the F, right? we should probably mention the plain one too?"). The wording and the place: Claude; reviewed by Kenny: no.
 - Why: it is the same case as BWV 810 m. 12, which is listed: one of the sources seen has the tie, and the corpus leaves it out. Mm. 23-24 show the NBA's own difference between a solid and a dashed tie, on which the entry for the Agréments rests.
 - Checked by Claude: five copies of each movement, V/7 pp. 31-32, the BGA p. 25 and Henle 1971 pp. 29-30: no tie at the F5 in any copy; at the G5 only the arc in Am.B 489's plain Sarabande.
-- Not listed: BWV 812 Sarabande mm. 3 and 6, the same kind of place (Gerber's reading alone), which the corpus will leave too: Kenny has not been asked yet. The rests at the section ends of the Courantes of BWV 807 and 814: there the corpus follows a rule of its own for all last chords.
+- Not listed: the rests at the section ends of the Courantes of BWV 807 and 814: there the corpus follows a rule of its own for all last chords.
 - Applies to: sections `#p807a` and `#p807s`, one row of the table, the counts.
+
+### BWV 812 Sarabande, mm. 3 and 6, is listed among the editor's choices
+- Decided: Kenny, 2026-12-25 ("include the 812. go", after Claude named it as the same kind of place as the plain BWV 807 Sarabande). The wording: Claude; reviewed by Kenny: no.
+- Why: the two added sixteenths are in Gerber's copy alone, and the corpus leaves them out. The entry gives the best reason for them: in the report on V/7 (p. 77) Dürr gives Gerber's own readings weight because he was Bach's pupil at the time [checked by Claude in our photograph of the page]. That this holds for V/8 is our inference; its report hasn't been seen on these bars.
+- Checked by Claude: P 1221, P 224, P 225, P 418 and P 420 at both bars; V/8 pp. 5 and 67; the BGA p. 91; HN 1593 p. 89. Yale's m. 3 was read by the corpus session; its m. 6 hasn't been looked at.
+- Applies to: section `#p812s`, one row of the table, the counts.
 
 ### The page stays one page
 - Decided: not yet by Kenny, who asked ("maybe each error should be in its own page?", 2026-12-25). Claude advised against it: the entries are short, share the copies' table, the notes and the references, and each has an address of its own. For it speaks that a search would find a bar by its title.

@@ -120,6 +120,13 @@ def example_812(chord):
         (2, None, "C3:2~ [C3:8 A2:8 Bb2:8 D3:8] [Eb3:8 C3:8 A3:8 Bb3:8]")]])
 
 
+def example_812_sarabande(bar, eighth):
+    """BWV 812 Sarabande, m. 3 or 6; eighth: the eighth that the later version splits, m. 3's last or m. 6's second."""
+    upper, alto, tenor, bass = {3: ("[Bb4:8 A4:8 G4:8 E5:8 A4:8 %s]", "E4:4 E4:4 E4:4", "[G3:8 E3:8] A3:4 A3:4", "C#3:4 C#3:4 C#3:4"),
+                                6: ("[G4:8 %s A4:8 G4:8 F4*:8 E4:8]", "C#4:4 C#4:4 C#4:4", "A3:4 E3:4 [A3:8 G3:8]", "A2:4 A2:4 A2:4")}[bar]
+    return dict(key=-1, time=(3, 4), first=bar, bars=[[(1, "up", upper % eighth), (1, "down", alto), (2, "up", tenor), (2, "down", bass)]])
+
+
 def example_816(upbeat):
     """BWV 816 Courante, the upbeat to m. 17 (it completes m. 16) and m. 17; upbeat: the left hand's sixteenth. rest: the band goes behind the first rest."""
     return dict(key=1, time=(3, 4), first=16, upbeat=F(1, 4), rest=upbeat[0] == "r", bars=[
@@ -152,6 +159,8 @@ EXAMPLES = {
     "807a-nba": example_807_sarabande(True, ("solid", "dashed")), "807a-sources": example_807_sarabande(True, (None, None)),
     "807s-nba": example_807_sarabande(False, ("solid", "dashed")), "807s-others": example_807_sarabande(False, (None, None)),
     "812-nba": example_812("F#4+A4:4! x:4"), "812-sources": example_812("F#4+A4:4.! x:8"),
+    "812s-3-nba": example_812_sarabande(3, "Bb4:16! G4:16!"), "812s-3-others": example_812_sarabande(3, "G4:8!"),
+    "812s-6-nba": example_812_sarabande(6, "A4:16! Bb4:16!"), "812s-6-others": example_812_sarabande(6, "Bb4:8!"),
     "810-nba": example_810(True), "810-others": example_810(False),
     "814-nba": example_814("[A3:8! F#3:16~!]"), "814-sources": example_814("[A3:16! F#3:8~!]"),
 }
