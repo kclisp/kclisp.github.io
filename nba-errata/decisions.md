@@ -45,16 +45,28 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Why 812: the dots are in all five copies from Bach's circle that we looked at, and in the BGA. Of the critical report for V/8 only fragments have been seen (Kenny's searches in Google Books, 2026-12-25), none on this bar.
 - Why "probably the editor's" and not "misprint" for 812: Version A prints rests in small type that fit the plain quarters.
 - The rule "none of the sources checked has the NBA's reading" is loosened for 812: the first hand of the copy at Yale (Music Deposit 88) has it. The page says so, and the subtitle now says "goes against the sources we checked".
-- Not listed, because the NBA's reading has a source and is a choice: 812 Sarabande m. 3 (the B♭4, in Gerber's copy) and the tie of the plain 807 Sarabande, m. 22 (Am.B 489's group; the page mentions it under the Agréments). The corpus follows the NBA at neither.
+- Not listed, because the NBA's reading has a source and is a choice: 812 Sarabande m. 3 (the B♭4, in Gerber's copy) and the tie of the plain 807 Sarabande, m. 22 (Am.B 489's group; listed since, see above). The corpus follows the NBA at neither.
 - Applies to: sections `#p807a`, `#p808b` and `#p812`, three rows of the table, the subtitle, the introduction.
 
-### BWV 816 Courante, the upbeat to m. 17, is drafted for the page
-- Decided: Kenny, 2026-12-25, that the corpus takes the D4 ("ok"); whether it goes on this page: not yet decided by Kenny. The draft: Claude.
+### BWV 816 Courante, the upbeat to m. 17, is on the page
+- Decided: Kenny, 2026-12-25, that the corpus takes the D4 ("ok"); and, the same evening, that the page is published with it ("fine"). The wording: Claude; reviewed by Kenny: no.
 - Why: Dürr's own report on V/8 (p. 53) calls the rest an error of the first printing; the D4 is in Vogler's, Gerber's and Mempel's copies [checked by Claude, scans]. The report was read in Google Books' excerpts, from Kenny's searches. The page quotes five words of it and shows no picture of it.
 - Applies to: section `#p816`, one row of the table, the subtitle, the introduction.
 
-### BWV 816 Courante, m. 1, is drafted for the page as an error
-- Decided: Kenny, 2026-12-25, that Bach's own copy doesn't speak for the NBA here ("I believe Bach's was deemed an 'earlier' version. we follow B"), against Claude, who had called the place doubtful for its quarters; and, for the corpus, the eighths ("yes"). That this puts it on the page is Claude's reading. The wording: Claude, after comparing notes with the corpus session; reviewed by Kenny: no.
+### The tie of the plain BWV 807 Sarabande, m. 22, is listed among the editor's choices, and both movements are shown to m. 24
+- Decided: Kenny, 2026-12-25 ("you can also put the measures with the F, right? we should probably mention the plain one too?"). The wording and the place: Claude; reviewed by Kenny: no.
+- Why: it is the same case as BWV 810 m. 12, which is listed: one of the sources seen has the tie, and the corpus leaves it out. Mm. 23-24 show the NBA's own difference between a solid and a dashed tie, on which the entry for the Agréments rests.
+- Checked by Claude: five copies of each movement, V/7 pp. 31-32, the BGA p. 25 and Henle 1971 pp. 29-30: no tie at the F5 in any copy; at the G5 only the arc in Am.B 489's plain Sarabande.
+- Not listed: BWV 812 Sarabande mm. 3 and 6, the same kind of place (Gerber's reading alone), which the corpus will leave too: Kenny has not been asked yet. The rests at the section ends of the Courantes of BWV 807 and 814: there the corpus follows a rule of its own for all last chords.
+- Applies to: sections `#p807a` and `#p807s`, one row of the table, the counts.
+
+### The page stays one page
+- Decided: not yet by Kenny, who asked ("maybe each error should be in its own page?", 2026-12-25). Claude advised against it: the entries are short, share the copies' table, the notes and the references, and each has an address of its own. For it speaks that a search would find a bar by its title.
+- Then: the pictures of the manuscripts load only as the reader reaches them, since the page's pictures come to about 4 MB.
+- Applies to: the whole page.
+
+### BWV 816 Courante, m. 1, is on the page as an error
+- Decided: Kenny, 2026-12-25, that Bach's own copy doesn't speak for the NBA here ("I believe Bach's was deemed an 'earlier' version. we follow B"), against Claude, who had called the place doubtful for its quarters; and, for the corpus, the eighths ("yes"). That this puts it on the page was Claude's reading; published the same evening after Kenny's "fine". The wording: Claude, after comparing notes with the corpus session; reviewed by Kenny: no.
 - Why: P 420, P 1221 and Leipzig Peters Ms. 8/7 have eighths with rests after them, and quarters at m. 17 [checked, scans]. V/8's own text of the earlier version prints B4 and D5 as eighths and only the G3 as a quarter [checked, p. 42], so the later version's quarters don't come from there. In the excerpt of p. 53 that we have, the table goes from "1 | 21" to "2 | 16" [checked].
 - Why apart from the D4 before m. 17: the editor admits that one. Of this one we have seen no remark.
 - The third copy: Bach Digital and Dürr give it to Mempel(l), Henle's commentary to Preller. That it is the same copy: at m. 30 it has the F♯5 that Henle reports of "Preller's" [checked, scan].

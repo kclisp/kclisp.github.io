@@ -101,11 +101,16 @@ def example_806(last):
         [(1, None, "G#4:4. F#4:8 E4:4 [B4:8 C#5:16 D5:16] C#5:4. B4:8"), (2, "up", f"B3:2. G#3:4 A3:4 {last}"), (2, "down", "E3:4 F#3:4 G#3:4 E3:4 A3:4 B3:4!")]])
 
 
-def example_807a(tie):
-    """BWV 807, the Agréments of the Sarabande, mm. 21-22; tie: whether the G5 is held over the bar line (drawn by finish()). Left out: the lowest voice's rest in m. 21."""
-    return dict(key=0, tie=tie and "above", time=(3, 4), first=21, bars=[
-        [(1, "up", "[G5:8. A5:32 Bb5:32] G5:2!"), (1, "down", "r:4 r:8 [F5*:8 E5:8 D5:8]"), (2, None, "E3:4 F3:4 G3:4")],
-        [(1, "up", "[G5:16! E5:16 G5:16 F5:16] C#5+G5:2"), (1, "down", "r@F4:8 Bb4:8 [A4:8 G4:8 F4:8 E4:8]"), (1, "up", "C#5:4 x:2"), (2, None, "A3:4 r:4 r:4")]])
+def example_807_sarabande(agrements, ties):
+    """BWV 807 mm. 21-24, the Sarabande or its Agréments; ties: how the G5 (mm. 21-22) and the F5 (mm. 23-24) are held over the bar line, "solid", "dashed" or None (drawn by finish()).
+    Left out: the rest under m. 21. (The rests in mm. 22 and 24 come out about an octave above the pitch asked for.)"""
+    m21, m22, m23, m24 = (("[G5:8. A5:32 Bb5:32]", "[G5:16! E5:16 G5:16 F5:16]", "[F5:8. G5:32 A5:32]", "[F5:16! E5:16 D5:16 F5:32 E5:32]") if agrements else
+                          ("[G5:8 A5:8]", "[G5:8! F5:8]", "[F5:8 G5:8]", "[F5:8! E5:8]"))
+    return dict(key=0, pairs=ties, page=5200, time=(3, 4), first=21, bars=[       # (a wide page, or MuseScore stretches the line to fill it)
+        [(1, "up", m21 + " G5:2!"), (1, "down", "r:4 r:8 [F5*:8 E5:8 D5:8]"), (2, None, "E3:4 F3:4 G3:4")],
+        [(1, "up", m22 + " C#5+G5:2"), (1, "down", "r@F3:8 Bb4:8 [A4:8 G4:8 F4:8 E4:8]"), (1, "up", "C#5:4 x:2"), (2, None, "A3:4 r:4 r:4")],
+        [(1, "up", m23 + " F5:2!"), (1, "down", "r:4 r:8 [E5:8 D5:8 C5:8]"), (1, "down", "D4:4 x:2"), (2, None, "D3:4 E3:4 F3:4")],
+        [(1, "up", m24 + " B4+F5:2"), (1, "down", "r@A3:8 A4:8 [G4:8 F4:8 E4:8 D4:8]"), (1, "up", "B4:4 x:2"), (2, None, "G3:4 r:4 r:4")]])
 
 
 def example_812(chord):
@@ -144,7 +149,8 @@ EXAMPLES = {
     "811-2-nba": example_811_2(False), "811-2-sources": example_811_2(True),
     "811-20-nba": example_811_20("E4:4.!"), "811-20-sources": example_811_20("E4:4! A3:8!"),
     "806-nba": example_806("B3:4!"), "806-sources": example_806("x:4"),
-    "807a-nba": example_807a(True), "807a-sources": example_807a(False),
+    "807a-nba": example_807_sarabande(True, ("solid", "dashed")), "807a-sources": example_807_sarabande(True, (None, None)),
+    "807s-nba": example_807_sarabande(False, ("solid", "dashed")), "807s-others": example_807_sarabande(False, (None, None)),
     "812-nba": example_812("F#4+A4:4! x:4"), "812-sources": example_812("F#4+A4:4.! x:8"),
     "810-nba": example_810(True), "810-others": example_810(False),
     "814-nba": example_814("[A3:8! F#3:16~!]"), "814-sources": example_814("[A3:16! F#3:8~!]"),
@@ -196,7 +202,7 @@ def pitch(name):
 def musicxml(ex):
     bar_len = F(4 * ex["time"][0], ex["time"][1])
     s = ['<?xml version="1.0" encoding="UTF-8"?><score-partwise version="4.0"><defaults><scaling><millimeters>7</millimeters><tenths>40</tenths></scaling>'
-         '<page-layout><page-height>1600</page-height><page-width>2600</page-width></page-layout></defaults>'
+         f'<page-layout><page-height>1600</page-height><page-width>{ex.get("page", 2600)}</page-width></page-layout></defaults>'
          '<part-list><score-part id="P1"><part-name print-object="no"></part-name></score-part></part-list><part id="P1">']
     held = {}                                                    # (voice's place in the list -> pitches tied into its next note)
     for b, bar in enumerate(ex["bars"]):
@@ -236,8 +242,9 @@ def musicxml(ex):
     return "".join(s) + "</part></score-partwise>"
 
 
-def finish(svg, name, tie, rest=False):
-    """The band behind the marked notes, a tie between the first two of them if asked for (below them, or "above"), the size in pixels (one scale for all), the title."""
+def finish(svg, name, tie, rest=False, pairs=()):
+    """The band behind the marked notes, a tie between the first two of them if asked for (below them), the size in pixels (one scale for all), the title.
+    pairs: a band of its own for each two marked notes, with a "solid" or "dashed" tie above them, or None."""
     xs, ys, heads = [], [], []
     for m in re.finditer(rf'<path class="Note"[^>]*fill="(?:{BLUE}|{BLACK})"[^>]* d="([^"]*)"', svg):
         assert "transform" not in m[0]
@@ -251,16 +258,24 @@ def finish(svg, name, tie, rest=False):
     w, h = map(float, re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', svg).groups())
     lines = [float(y) for y in re.findall(r'class="StaffLines"[^>]*points="[\d.]+,([\d.]+)', svg)]
     sp = (lines[4] - lines[0]) / 4                               # (a staff space)
-    x0, x1, y0, y1 = min(xs) - .7 * sp, max(xs) + .7 * sp, max(0, min(ys) - 3.6 * sp), min(h, max(ys) + 3.6 * sp)
-    band = f'<rect x="{x0:.0f}" y="{y0:.0f}" width="{x1 - x0:.0f}" height="{y1 - y0:.0f}" rx="{.6 * sp:.0f}" fill="#ffe9a8"/>'
+    heads.sort()
+    assert not pairs or len(heads) == 2 * len(pairs), (name, len(heads))
+    band = ""
+    for sx, sy in [([a, d], [t, b, u, c]) for (a, _, t, b), (_, d, u, c) in zip(heads[::2], heads[1::2])] if pairs else [(xs, ys)]:
+        x0, x1, y0, y1 = min(sx) - .7 * sp, max(sx) + .7 * sp, max(0, min(sy) - 3.6 * sp), min(h, max(sy) + 3.6 * sp)
+        band += f'<rect x="{x0:.0f}" y="{y0:.0f}" width="{x1 - x0:.0f}" height="{y1 - y0:.0f}" rx="{.6 * sp:.0f}" fill="#ffe9a8"/>'
     svg, n = re.subn(r'(<path class="" fill="#ffffff"[^>]*/>)', lambda m: m[1] + band, svg, count=1)
     assert n == 1, name
     if tie:
-        (a, b, top, y), (c, d, _, _) = sorted(heads)[:2]
-        a, d, y, m, up = (a + b) / 2 + .1 * sp, (c + d) / 2 - .1 * sp, y + .25 * sp, (a + d) / 2 + (b - c) / 4, 1
-        if tie == "above":                                       # (from the right of the first note's stem)
-            a, y, up = b + .25 * sp, top - .25 * sp, -1
-        svg = svg.replace("</svg>", f'<path d="M{a:.0f},{y:.0f} Q{m:.0f},{y + up * 1.7 * sp:.0f} {d:.0f},{y:.0f} Q{m:.0f},{y + up * 1.25 * sp:.0f} {a:.0f},{y:.0f} Z" fill="{BLUE}"/></svg>')
+        (a, b, _, y), (c, d, _, _) = heads[:2]
+        a, d, y, m = (a + b) / 2 + .1 * sp, (c + d) / 2 - .1 * sp, y + .25 * sp, (a + d) / 2 + (b - c) / 4
+        svg = svg.replace("</svg>", f'<path d="M{a:.0f},{y:.0f} Q{m:.0f},{y + 1.7 * sp:.0f} {d:.0f},{y:.0f} Q{m:.0f},{y + 1.25 * sp:.0f} {a:.0f},{y:.0f} Z" fill="{BLUE}"/></svg>')
+    for how, (_, b, top, _), (c, d, _, _) in zip(pairs, heads[::2], heads[1::2]):
+        if how:                                                  # (from the right of the first note's stem)
+            a, d, y = b + .25 * sp, (c + d) / 2 - .1 * sp, top - .25 * sp
+            m, arc = (a + d) / 2, f"M{a:.0f},{y:.0f} Q{(a + d) / 2:.0f},{y - 1.7 * sp:.0f} {d:.0f},{y:.0f}"
+            look = f'd="{arc} Q{m:.0f},{y - 1.25 * sp:.0f} {a:.0f},{y:.0f} Z" fill="{BLUE}"' if how == "solid" else f'd="{arc}" fill="none" stroke="{BLUE}" stroke-width="{.2 * sp:.0f}" stroke-dasharray="{.5 * sp:.0f} {.4 * sp:.0f}"'
+            svg = svg.replace("</svg>", f"<path {look}/></svg>")
     k = PX / sp
     svg = re.sub(r'width="[\d.]+mm" height="[\d.]+mm"', f'width="{w * k:.0f}" height="{h * k:.0f}"', svg, count=1)
     return re.sub(r"<title>.*?</title>", f"<title>{name}</title>", svg), (round(w * k), round(h * k))
@@ -277,7 +292,7 @@ def main(mscore):
         subprocess.run([mscore, "-T", "6", "-j", os.path.join(tmp, "jobs.json")], check=True, env={**os.environ, "QT_QPA_PLATFORM": "offscreen"}, capture_output=True)
         for name in EXAMPLES:
             svg = open(os.path.join(tmp, name + "-1.svg")).read()
-            svg, size = finish(svg, name, EXAMPLES[name].get("tie"), EXAMPLES[name].get("rest"))
+            svg, size = finish(svg, name, EXAMPLES[name].get("tie"), EXAMPLES[name].get("rest"), EXAMPLES[name].get("pairs", ()))
             open(os.path.join(OUT, name + ".svg"), "w").write(svg)
             print(name, size)
 
