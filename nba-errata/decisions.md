@@ -39,6 +39,11 @@ Decisions that apply to this page. Those for the whole repository are in [../dec
 - Not listed, because the NBA's reading has a source and is a choice: 812 Sarabande m. 3 (the B♭4, in Gerber's copy) and the tie of the plain 807 Sarabande, m. 22 (Am.B 489's group; the page mentions it under the Agréments). The corpus follows the NBA at neither.
 - Applies to: sections `#p807a`, `#p808b` and `#p812`, three rows of the table, the subtitle, the introduction.
 
+### BWV 816 Courante, the upbeat to m. 17, is drafted for the page
+- Decided: Kenny, 2026-12-25, that the corpus takes the D4 ("ok"); whether it goes on this page: not yet decided by Kenny. The draft: Claude.
+- Why: Dürr's own report on V/8 (p. 53) calls the rest an error of the first printing; the D4 is in Vogler's and Gerber's copies [checked by Claude, scans]. The report was read in Google Books' excerpts, from Kenny's searches. The page quotes five words of it and shows no picture of it.
+- Applies to: section `#p816`, one row of the table, the subtitle, the introduction.
+
 ### Each heading gives the piece and the bar first, then the fix
 - Decided: Kenny, 2026-12-25, that it says the fix ("the headlines for the sections should probably say the fix?"); the piece and the bar first: Claude, 2026-12-24, when Kenny asked to "review the headings". The wording: Claude; reviewed by Kenny: no.
 - Why: a reader looks for a bar in a score, and then wants to know what to write there. The first headings ("A3 for G3", "A figure turned around") said neither where nor, for 813, what. The list at the end is "References", since "sources" on this page means the manuscripts.

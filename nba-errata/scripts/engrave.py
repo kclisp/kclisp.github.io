@@ -115,12 +115,21 @@ def example_812(chord):
         (2, None, "C3:2~ [C3:8 A2:8 Bb2:8 D3:8] [Eb3:8 C3:8 A3:8 Bb3:8]")]])
 
 
+def example_816(upbeat):
+    """BWV 816 Courante, the upbeat to m. 17 (it completes m. 16) and m. 17; upbeat: the left hand's sixteenth. rest: the band goes behind the first rest."""
+    return dict(key=1, time=(3, 4), first=16, upbeat=F(1, 4), rest=upbeat[0] == "r", bars=[
+        [(1, None, "F#5:16"), (2, None, upbeat)],
+        [(1, "up", "F#5:4 r:8 [D5:16 E5:16] [F#5:16 G5:16 A5:16 F#5:16]"), (1, "down", "A4+D5:4 x:2"),
+         (2, None, "[D4:8 C4*:16 B3:16] [A3:16 G3:16 F#3:16 E3:16] [D3:16 A3:16 C3:16 A3:16]")]])
+
+
 EXAMPLES = {
     "807-nba": example_807("A3"), "807-sources": example_807("G3"), "807-parallel": example_807_parallel(),
     "808-nba": example_808("G2+Bb2+D3:8?"), "808-sources": example_808("G2+Bb2+D3+G3!:8"),
     "808-33-nba": example_808_33(32, [(1, "up", "[G4:16! A4:16 Bb4:16 G4:16 F#4:16 G4:16]"), (1, "down", "G4:4! x:8")]),
     "808-33-sources": example_808_33(32, [(1, None, "[G4:16! A4:16 Bb4:16 G4:16 F#4:16 G4:16]")]),
     "808-213-nba": example_808_33(212, [(1, "up", "G4:4! r@B4:8"), (1, "down", "G4:4! x:8")]),
+    "816-nba": example_816("r:16"), "816-sources": example_816("D4:16!"),
     "813-nba": example_813("[A4:8! G4:32! F#4*:32! G4:16~!]"), "813-sources": example_813("[A4:16! G4:32! F#4*:32! G4:8~!]"),
     "811-2-nba": example_811_2(False), "811-2-sources": example_811_2(True),
     "811-20-nba": example_811_20("E4:4.!"), "811-20-sources": example_811_20("E4:4! A3:8!"),
@@ -181,15 +190,16 @@ def musicxml(ex):
          '<part-list><score-part id="P1"><part-name print-object="no"></part-name></score-part></part-list><part id="P1">']
     held = {}                                                    # (voice's place in the list -> pitches tied into its next note)
     for b, bar in enumerate(ex["bars"]):
-        s.append(f'<measure number="{ex["first"] + b}">')
+        s.append(f'<measure number="{ex["first"] + b}"{' implicit="yes"' if b == 0 and "upbeat" in ex else ""}>')
+        full = ex["upbeat"] if b == 0 and "upbeat" in ex else bar_len
         if b == 0:
             s.append(f'<attributes><divisions>{DIV}</divisions><key><fifths>{ex["key"]}</fifths></key><time{' symbol="common"' if ex["time"] == (4, 4) else ""}><beats>{ex["time"][0]}</beats><beat-type>{ex["time"][1]}</beat-type></time>'
                      '<staves>2</staves><clef number="1"><sign>G</sign><line>2</line></clef><clef number="2"><sign>F</sign><line>4</line></clef></attributes>')
         for v, (staff, stem, text) in enumerate(bar):
             if v:
-                s.append(f"<backup><duration>{int(bar_len * DIV)}</duration></backup>")
+                s.append(f"<backup><duration>{int(full * DIV)}</duration></backup>")
             notes = parse(text)
-            assert sum(n[2] for n in notes) == bar_len, (ex["first"] + b, text)
+            assert sum(n[2] for n in notes) == full, (ex["first"] + b, text)
             number = sum(1 for x in bar[:v] if x[0] == staff) + 1 + (4 if staff == 2 else 0)
             for (names, marked, d, k, dot, tie, _, blue), tags in zip(notes, beams(notes), strict=True):
                 dur, tail = int(d * DIV), f"<type>{TYPE[k]}</type>" + ("<dot/>" if dot else "")
@@ -216,7 +226,7 @@ def musicxml(ex):
     return "".join(s) + "</part></score-partwise>"
 
 
-def finish(svg, name, tie):
+def finish(svg, name, tie, rest=False):
     """The band behind the marked notes, a tie between the first two of them if asked for (below them, or "above"), the size in pixels (one scale for all), the title."""
     xs, ys, heads = [], [], []
     for m in re.finditer(rf'<path class="Note"[^>]*fill="(?:{BLUE}|{BLACK})"[^>]* d="([^"]*)"', svg):
@@ -225,6 +235,9 @@ def finish(svg, name, tie):
         xs += [x for x, _ in v]
         ys += [y for _, y in v]
         heads.append((min(x for x, _ in v), max(x for x, _ in v), min(y for _, y in v), max(y for _, y in v)))
+    if rest:                                                     # (the leftmost rest, for a note that is missing there)
+        v = min(([tuple(map(float, q)) for q in re.findall(r"(-?[\d.]+),(-?[\d.]+)", m[1])] for m in re.finditer(r'<path class="Rest"[^>]* d="([^"]*)"', svg)), key=min)
+        xs, ys = [x for x, _ in v], [y for _, y in v]
     w, h = map(float, re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', svg).groups())
     lines = [float(y) for y in re.findall(r'class="StaffLines"[^>]*points="[\d.]+,([\d.]+)', svg)]
     sp = (lines[4] - lines[0]) / 4                               # (a staff space)
@@ -254,7 +267,7 @@ def main(mscore):
         subprocess.run([mscore, "-T", "6", "-j", os.path.join(tmp, "jobs.json")], check=True, env={**os.environ, "QT_QPA_PLATFORM": "offscreen"}, capture_output=True)
         for name in EXAMPLES:
             svg = open(os.path.join(tmp, name + "-1.svg")).read()
-            svg, size = finish(svg, name, EXAMPLES[name].get("tie"))
+            svg, size = finish(svg, name, EXAMPLES[name].get("tie"), EXAMPLES[name].get("rest"))
             open(os.path.join(OUT, name + ".svg"), "w").write(svg)
             print(name, size)
 
